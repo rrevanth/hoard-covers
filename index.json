@@ -1,0 +1,2459 @@
+{
+ "ed7ff46e-8139-45fe-9d72-544e4808b1f7": {
+  "file": "ed7ff46e-8139-45fe-9d72-544e4808b1f7.webp",
+  "title": "Netflix",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "6e9828ff-e42d-41ea-a43a-fb840e370cdf": {
+  "file": "6e9828ff-e42d-41ea-a43a-fb840e370cdf.webp",
+  "title": "Prime Video",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "bf910934-ea16-49ea-a889-ae1fbad54e37": {
+  "file": "bf910934-ea16-49ea-a889-ae1fbad54e37.webp",
+  "title": "Disney+",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4db8a988-71ff-42a6-9702-9407b43a5a68": {
+  "file": "4db8a988-71ff-42a6-9702-9407b43a5a68.webp",
+  "title": "HBO Max",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f0018269-4a09-4a87-b6f7-baadf9a34477": {
+  "file": "f0018269-4a09-4a87-b6f7-baadf9a34477.webp",
+  "title": "Apple TV+",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "5d8f1b85-eb44-4208-a579-27b6f3a321e9": {
+  "file": "5d8f1b85-eb44-4208-a579-27b6f3a321e9.webp",
+  "title": "Paramount+",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "c7cb0577-f2b9-4212-b8fd-0b56646dbdad": {
+  "file": "c7cb0577-f2b9-4212-b8fd-0b56646dbdad.webp",
+  "title": "Hulu",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "321648f2-f66b-4a40-b9fb-ab3fae448ab0": {
+  "file": "321648f2-f66b-4a40-b9fb-ab3fae448ab0.webp",
+  "title": "Peacock",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "85867388-e94e-498a-91a6-f92c03e65e0b": {
+  "file": "85867388-e94e-498a-91a6-f92c03e65e0b.webp",
+  "title": "Shudder",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "31c3450a-bb0a-4fab-a115-22678d29325c": {
+  "file": "31c3450a-bb0a-4fab-a115-22678d29325c.webp",
+  "title": "Crunchyroll",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "153eb089-d38d-4e2f-ba56-cfe4e578637d": {
+  "file": "153eb089-d38d-4e2f-ba56-cfe4e578637d.webp",
+  "title": "MGM+",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4e88ebe6-a47e-41eb-88dd-d47b23256541": {
+  "file": "4e88ebe6-a47e-41eb-88dd-d47b23256541.webp",
+  "title": "Discovery+",
+  "collection": "Streaming",
+  "shape": "LANDSCAPE",
+  "posters": 7
+ },
+ "a10afc85-6038-4d14-9b8c-eec4c4b52f3b": {
+  "file": "a10afc85-6038-4d14-9b8c-eec4c4b52f3b.webp",
+  "title": "For You (Top 100 Today)",
+  "collection": "Trending",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d494dfa9-74d4-4c3d-a71f-542e50d1a3ad": {
+  "file": "d494dfa9-74d4-4c3d-a71f-542e50d1a3ad.webp",
+  "title": "Trending",
+  "collection": "Trending",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "3b7523d3-852b-4adf-a971-c9a7b0af51e7": {
+  "file": "3b7523d3-852b-4adf-a971-c9a7b0af51e7.webp",
+  "title": "Popular",
+  "collection": "Trending",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "faaf141b-c85d-427c-bb22-34ddf43c5af2": {
+  "file": "faaf141b-c85d-427c-bb22-34ddf43c5af2.webp",
+  "title": "IMDb Most Popular",
+  "collection": "Trending",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "b6a15cba-79ef-4efd-ac7e-f5bfa205090c": {
+  "file": "b6a15cba-79ef-4efd-ac7e-f5bfa205090c.webp",
+  "title": "Most Popular (Top 20)",
+  "collection": "Trending",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "339f20d5-8240-47c3-b03d-74d7dbab1589": {
+  "file": "339f20d5-8240-47c3-b03d-74d7dbab1589.webp",
+  "title": "Marvel",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4cb6be07-0fb2-48ad-83f7-d2d458ebf432": {
+  "file": "4cb6be07-0fb2-48ad-83f7-d2d458ebf432.webp",
+  "title": "DC",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "bd2dcac1-e54e-419f-b2d3-d07a3e3cd039": {
+  "file": "bd2dcac1-e54e-419f-b2d3-d07a3e3cd039.webp",
+  "title": "A24",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "307813fd-97ec-4e5b-a22a-fb1e8c9204a1": {
+  "file": "307813fd-97ec-4e5b-a22a-fb1e8c9204a1.webp",
+  "title": "Pixar",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "92bad0a3-f79e-4137-a698-85f66bba33c4": {
+  "file": "92bad0a3-f79e-4137-a698-85f66bba33c4.webp",
+  "title": "Disney Animated",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f754a7ec-3728-4b60-b97a-d9e0b079507a": {
+  "file": "f754a7ec-3728-4b60-b97a-d9e0b079507a.webp",
+  "title": "Studio Ghibli",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "44a1fd04-b5b1-439f-97d9-12d984545c93": {
+  "file": "44a1fd04-b5b1-439f-97d9-12d984545c93.webp",
+  "title": "Lucasfilm",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "1c9b9b3b-ac95-4cf5-9ea9-118c7b9f225e": {
+  "file": "1c9b9b3b-ac95-4cf5-9ea9-118c7b9f225e.webp",
+  "title": "Warner Bros",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a1fcfee3-53a2-417b-897f-727cd3642ebf": {
+  "file": "a1fcfee3-53a2-417b-897f-727cd3642ebf.webp",
+  "title": "Blumhouse",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "01c79cbe-2aaa-497f-a5ed-8600e751bc4f": {
+  "file": "01c79cbe-2aaa-497f-a5ed-8600e751bc4f.webp",
+  "title": "Universal Pictures",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "daca3a3b-9334-42b8-b693-97d65e7a7558": {
+  "file": "daca3a3b-9334-42b8-b693-97d65e7a7558.webp",
+  "title": "Sony Pictures",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "75f52d87-e60c-4a5a-88e4-b7ae0db68a02": {
+  "file": "75f52d87-e60c-4a5a-88e4-b7ae0db68a02.webp",
+  "title": "Paramount Pictures",
+  "collection": "Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "9bdeac9e-9ec1-48ff-bebf-e083c4be43b9": {
+  "file": "9bdeac9e-9ec1-48ff-bebf-e083c4be43b9.webp",
+  "title": "NBC",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "c9ec0e81-cadd-419e-9766-d9f1a9ce777a": {
+  "file": "c9ec0e81-cadd-419e-9766-d9f1a9ce777a.webp",
+  "title": "CBS",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4a9cd9ae-5ff3-478b-b35a-99ab21a5ef8c": {
+  "file": "4a9cd9ae-5ff3-478b-b35a-99ab21a5ef8c.webp",
+  "title": "ABC",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a5653bc4-8ef7-42a9-bba9-0c9223677e7f": {
+  "file": "a5653bc4-8ef7-42a9-bba9-0c9223677e7f.webp",
+  "title": "FOX",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "52c0b066-ff3b-46f4-b642-6e2afcf995b4": {
+  "file": "52c0b066-ff3b-46f4-b642-6e2afcf995b4.webp",
+  "title": "The CW",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "62365c68-4282-4340-b6c7-2db3990b7f91": {
+  "file": "62365c68-4282-4340-b6c7-2db3990b7f91.webp",
+  "title": "Showtime",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "c2e7650b-85a0-45e4-895b-62e7b8d2bc70": {
+  "file": "c2e7650b-85a0-45e4-895b-62e7b8d2bc70.webp",
+  "title": "TNT",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "15c961d7-e479-42dc-9c4b-2c202ce901ce": {
+  "file": "15c961d7-e479-42dc-9c4b-2c202ce901ce.webp",
+  "title": "USA Network",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e57f03c8-2b65-4a81-83df-5cac41fc051c": {
+  "file": "e57f03c8-2b65-4a81-83df-5cac41fc051c.webp",
+  "title": "Comedy Central",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "5b7b226c-981a-4d38-8707-f58b7a32176c": {
+  "file": "5b7b226c-981a-4d38-8707-f58b7a32176c.webp",
+  "title": "Cartoon Network",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "cc438126-7a0e-438a-abef-2053b987446b": {
+  "file": "cc438126-7a0e-438a-abef-2053b987446b.webp",
+  "title": "Disney Channel",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "db308378-8276-45f2-98ab-c5bc96af166a": {
+  "file": "db308378-8276-45f2-98ab-c5bc96af166a.webp",
+  "title": "BBC One",
+  "collection": "Networks",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4b7c9106-44e7-4d61-a654-8ebad1e4dae1": {
+  "file": "4b7c9106-44e7-4d61-a654-8ebad1e4dae1.webp",
+  "title": "Action",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "3d16edab-a549-47ee-9ff2-0b30095eb29d": {
+  "file": "3d16edab-a549-47ee-9ff2-0b30095eb29d.webp",
+  "title": "Comedy",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "50293375-6717-4d83-93bc-efb01c873ef5": {
+  "file": "50293375-6717-4d83-93bc-efb01c873ef5.webp",
+  "title": "Drama",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "fca336a1-6779-4418-b7cc-da7ab330210d": {
+  "file": "fca336a1-6779-4418-b7cc-da7ab330210d.webp",
+  "title": "Sci-Fi",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a2715bf5-5c8e-476a-8045-b6f5a06a8e05": {
+  "file": "a2715bf5-5c8e-476a-8045-b6f5a06a8e05.webp",
+  "title": "Horror",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ba0a62a8-8b8b-4da2-a388-105aa7a9a646": {
+  "file": "ba0a62a8-8b8b-4da2-a388-105aa7a9a646.webp",
+  "title": "Crime",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "3c9485e2-2dfc-4a54-a84e-58d58251af71": {
+  "file": "3c9485e2-2dfc-4a54-a84e-58d58251af71.webp",
+  "title": "Fantasy",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "107484c6-364b-4b9d-8a24-6752c905e029": {
+  "file": "107484c6-364b-4b9d-8a24-6752c905e029.webp",
+  "title": "Mystery",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d84f854c-81a7-419c-acee-e5d47d9f3233": {
+  "file": "d84f854c-81a7-419c-acee-e5d47d9f3233.webp",
+  "title": "Romance",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "1002729e-c2ad-4088-83c8-fbd778e4f91e": {
+  "file": "1002729e-c2ad-4088-83c8-fbd778e4f91e.webp",
+  "title": "Thrillers",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "2686e735-3d2f-4e71-af6f-119fdced8336": {
+  "file": "2686e735-3d2f-4e71-af6f-119fdced8336.webp",
+  "title": "Documentaries",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "12fd0451-5b69-4181-9f32-3d84a5753581": {
+  "file": "12fd0451-5b69-4181-9f32-3d84a5753581.webp",
+  "title": "Animated",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "af96f08b-cab3-46bb-880d-78dac3cb418f": {
+  "file": "af96f08b-cab3-46bb-880d-78dac3cb418f.webp",
+  "title": "Bollywood",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d814e549-e892-428f-bd5d-69680ba9170b": {
+  "file": "d814e549-e892-428f-bd5d-69680ba9170b.webp",
+  "title": "Westerns",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a377acb8-01f6-4455-9c82-d91c58c19e17": {
+  "file": "a377acb8-01f6-4455-9c82-d91c58c19e17.webp",
+  "title": "Sports",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "0150a485-9100-4328-abdf-b094778d2587": {
+  "file": "0150a485-9100-4328-abdf-b094778d2587.webp",
+  "title": "Musicals",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "7e9aa8bd-e8ad-4131-880a-43fa928ae125": {
+  "file": "7e9aa8bd-e8ad-4131-880a-43fa928ae125.webp",
+  "title": "K-Drama",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "af8edf5c-12b8-4df6-bc31-83ca8e58d492": {
+  "file": "af8edf5c-12b8-4df6-bc31-83ca8e58d492.webp",
+  "title": "Anime",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "7d6334ff-1c12-4e17-a3f4-d505cd156ccb": {
+  "file": "7d6334ff-1c12-4e17-a3f4-d505cd156ccb.webp",
+  "title": "Spy Thrillers",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "332c4636-14fd-4e7e-81db-f44aeed8de79": {
+  "file": "332c4636-14fd-4e7e-81db-f44aeed8de79.webp",
+  "title": "War",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4d25aa82-bff4-42b5-a3fd-d887689a8da3": {
+  "file": "4d25aa82-bff4-42b5-a3fd-d887689a8da3.webp",
+  "title": "Adventure",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "121387f9-8ae4-4456-8779-452564a5e8b4": {
+  "file": "121387f9-8ae4-4456-8779-452564a5e8b4.webp",
+  "title": "Family",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "8ee69177-66c8-485f-8396-e96f8b4c56d2": {
+  "file": "8ee69177-66c8-485f-8396-e96f8b4c56d2.webp",
+  "title": "History",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "86245693-6449-4053-9085-a9272529c8c8": {
+  "file": "86245693-6449-4053-9085-a9272529c8c8.webp",
+  "title": "Romantic Comedy",
+  "collection": "Genres",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "6ef14cc4-0869-51ba-9ae9-854b4dc5238a": {
+  "file": "6ef14cc4-0869-51ba-9ae9-854b4dc5238a.webp",
+  "title": "India",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "288f2dd6-7017-41ed-b341-98f1c888deea": {
+  "file": "288f2dd6-7017-41ed-b341-98f1c888deea.webp",
+  "title": "Japanese",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "65c9748f-e7ae-4479-8c9d-3a032ec13d40": {
+  "file": "65c9748f-e7ae-4479-8c9d-3a032ec13d40.webp",
+  "title": "Korean",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "20239fd9-c359-41ed-b894-066cd5530cef": {
+  "file": "20239fd9-c359-41ed-b894-066cd5530cef.webp",
+  "title": "French",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "9d790d5c-23d3-4393-acb4-6dee146684c3": {
+  "file": "9d790d5c-23d3-4393-acb4-6dee146684c3.webp",
+  "title": "Spanish",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e34e0038-3b1e-4ebe-ae9a-0dd8cf60f9f8": {
+  "file": "e34e0038-3b1e-4ebe-ae9a-0dd8cf60f9f8.webp",
+  "title": "Italian",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "df20e4f5-db15-42bd-ab87-f87cc5c4c7a4": {
+  "file": "df20e4f5-db15-42bd-ab87-f87cc5c4c7a4.webp",
+  "title": "Chinese",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "84ad5129-8982-4eac-929d-b8b84bab9621": {
+  "file": "84ad5129-8982-4eac-929d-b8b84bab9621.webp",
+  "title": "German",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "dee6889e-7735-4549-9d7e-2ba0c31f080a": {
+  "file": "dee6889e-7735-4549-9d7e-2ba0c31f080a.webp",
+  "title": "Portuguese",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "72242d2c-b8a6-4780-b4bf-c1408e8c8d0d": {
+  "file": "72242d2c-b8a6-4780-b4bf-c1408e8c8d0d.webp",
+  "title": "Russian",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a18df564-eefd-486c-8943-e228a821ce5b": {
+  "file": "a18df564-eefd-486c-8943-e228a821ce5b.webp",
+  "title": "Turkish",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "50cf2bd4-68ae-5e7b-aafa-98be259482b7": {
+  "file": "50cf2bd4-68ae-5e7b-aafa-98be259482b7.webp",
+  "title": "Thai",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "38c34706-be2a-5f1c-a5f7-a74652c5fc47": {
+  "file": "38c34706-be2a-5f1c-a5f7-a74652c5fc47.webp",
+  "title": "Arabic",
+  "collection": "World",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "17b8b9cb-fe45-4120-b6a3-3d1e36e93848": {
+  "file": "17b8b9cb-fe45-4120-b6a3-3d1e36e93848.webp",
+  "title": "Mindfuck",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "9ab6670e-c306-443e-a36c-147928c7635f": {
+  "file": "9ab6670e-c306-443e-a36c-147928c7635f.webp",
+  "title": "Plot Twists",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "64f80c61-1dca-4fd6-8440-edd097ab96bc": {
+  "file": "64f80c61-1dca-4fd6-8440-edd097ab96bc.webp",
+  "title": "Heist",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "00bef7bf-893b-41d5-9ae2-d492025fca39": {
+  "file": "00bef7bf-893b-41d5-9ae2-d492025fca39.webp",
+  "title": "Time Travel",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a49dcdb5-8fe5-4308-9785-fd816e12a0d5": {
+  "file": "a49dcdb5-8fe5-4308-9785-fd816e12a0d5.webp",
+  "title": "Superhero",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "b4d800af-c5fd-43e8-adb6-bb06c84036bd": {
+  "file": "b4d800af-c5fd-43e8-adb6-bb06c84036bd.webp",
+  "title": "Zombies",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "261cd22f-07cb-4410-b940-982eb0fdf1e4": {
+  "file": "261cd22f-07cb-4410-b940-982eb0fdf1e4.webp",
+  "title": "Apocalypse",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "df465ced-d57e-41cb-b282-e18f7664d060": {
+  "file": "df465ced-d57e-41cb-b282-e18f7664d060.webp",
+  "title": "Serial Killer",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "29c7c9a1-214d-4a34-9cbe-28a2d2b7eb89": {
+  "file": "29c7c9a1-214d-4a34-9cbe-28a2d2b7eb89.webp",
+  "title": "Whodunnit",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "8ebc392b-7234-41c4-861f-27239863e032": {
+  "file": "8ebc392b-7234-41c4-861f-27239863e032.webp",
+  "title": "Time Loop",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "144ce281-5659-4b30-aa52-1e3aa3c1024a": {
+  "file": "144ce281-5659-4b30-aa52-1e3aa3c1024a.webp",
+  "title": "Modern Horror",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "314d583b-23c8-4475-9034-21acf95fd461": {
+  "file": "314d583b-23c8-4475-9034-21acf95fd461.webp",
+  "title": "Horror Classics",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "cc4fcf03-94a5-4021-9b2c-563604166aaf": {
+  "file": "cc4fcf03-94a5-4021-9b2c-563604166aaf.webp",
+  "title": "Outer Space",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f02bc0ae-e4b5-4579-8793-e438d66b77f3": {
+  "file": "f02bc0ae-e4b5-4579-8793-e438d66b77f3.webp",
+  "title": "True Crime",
+  "collection": "Themes",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "0da6151b-2f32-463f-8637-ff29496d1e59": {
+  "file": "0da6151b-2f32-463f-8637-ff29496d1e59.webp",
+  "title": "2020s",
+  "collection": "Decades",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ddb778ca-2362-41a5-8082-9c13b13b2bb0": {
+  "file": "ddb778ca-2362-41a5-8082-9c13b13b2bb0.webp",
+  "title": "2010s",
+  "collection": "Decades",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f7cd3f4b-a338-43f2-ab3b-74dddca94ba3": {
+  "file": "f7cd3f4b-a338-43f2-ab3b-74dddca94ba3.webp",
+  "title": "2000s",
+  "collection": "Decades",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e66a72dd-86ee-4c99-afbd-ce6d61df32be": {
+  "file": "e66a72dd-86ee-4c99-afbd-ce6d61df32be.webp",
+  "title": "1990s",
+  "collection": "Decades",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ad3fa800-7eda-423e-aea4-9f7c4548c221": {
+  "file": "ad3fa800-7eda-423e-aea4-9f7c4548c221.webp",
+  "title": "1980s",
+  "collection": "Decades",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "2d8b5361-8c26-4463-b118-26272bf13e64": {
+  "file": "2d8b5361-8c26-4463-b118-26272bf13e64.webp",
+  "title": "1970s",
+  "collection": "Decades",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e833d893-3c20-460f-bcf2-e9db18653615": {
+  "file": "e833d893-3c20-460f-bcf2-e9db18653615.webp",
+  "title": "1960s",
+  "collection": "Decades",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "463d7ba9-f90a-480e-8acc-38cc87f49a4f": {
+  "file": "463d7ba9-f90a-480e-8acc-38cc87f49a4f.webp",
+  "title": "1950s & Before",
+  "collection": "Decades",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a9df2875-ed99-44b8-b5f6-293ee92bbac1": {
+  "file": "a9df2875-ed99-44b8-b5f6-293ee92bbac1.webp",
+  "title": "In Theaters",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e7d11618-54d1-4012-9634-aac08e080bf2": {
+  "file": "e7d11618-54d1-4012-9634-aac08e080bf2.webp",
+  "title": "Upcoming Movies",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "16eb8949-3c2d-4115-88b6-d9865824e3a6": {
+  "file": "16eb8949-3c2d-4115-88b6-d9865824e3a6.webp",
+  "title": "On The Air",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "18959f2b-341c-4126-b244-10f724f003ac": {
+  "file": "18959f2b-341c-4126-b244-10f724f003ac.webp",
+  "title": "Airing Today",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a9fbfb8b-5e31-4a22-95cb-a8884e0d7565": {
+  "file": "a9fbfb8b-5e31-4a22-95cb-a8884e0d7565.webp",
+  "title": "Digital Releases",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "37d463a6-80db-41d1-9a2d-a3f7ff957240": {
+  "file": "37d463a6-80db-41d1-9a2d-a3f7ff957240.webp",
+  "title": "Latest Releases",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "9d6fc50a-95e3-4994-b96d-2269b4c127b2": {
+  "file": "9d6fc50a-95e3-4994-b96d-2269b4c127b2.webp",
+  "title": "Blu-ray Releases",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e276d369-4dc3-4090-b310-d4b43dfd853d": {
+  "file": "e276d369-4dc3-4090-b310-d4b43dfd853d.webp",
+  "title": "Airing Shows",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "69d74a09-ec3a-44c1-b855-cc9ebf42c765": {
+  "file": "69d74a09-ec3a-44c1-b855-cc9ebf42c765.webp",
+  "title": "NYT Best of 2025",
+  "collection": "New & Latest",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "1de68dfe-9ee7-453b-b72a-d8dc652674d6": {
+  "file": "1de68dfe-9ee7-453b-b72a-d8dc652674d6.webp",
+  "title": "Top Rated",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e2cbdb3b-91fc-4721-bd2e-25ecf8f56d6e": {
+  "file": "e2cbdb3b-91fc-4721-bd2e-25ecf8f56d6e.webp",
+  "title": "Latest Release",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "37cb4d32-76f5-45cc-ab2b-ecb183dcee36": {
+  "file": "37cb4d32-76f5-45cc-ab2b-ecb183dcee36.webp",
+  "title": "Trending",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f9f57f18-ba80-443e-b486-b3b30a7c0245": {
+  "file": "f9f57f18-ba80-443e-b486-b3b30a7c0245.webp",
+  "title": "Most Popular",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "3da29080-37ef-43e9-9fe1-b67421aeb744": {
+  "file": "3da29080-37ef-43e9-9fe1-b67421aeb744.webp",
+  "title": "Upcoming",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "9bf50f56-4243-43d4-9af7-07512892d98a": {
+  "file": "9bf50f56-4243-43d4-9af7-07512892d98a.webp",
+  "title": "Airing Now",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f38ab081-49fd-43c2-9d9c-111115180213": {
+  "file": "f38ab081-49fd-43c2-9d9c-111115180213.webp",
+  "title": "Last Season",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "6502ce49-31e2-4319-b48c-231ec9feec15": {
+  "file": "6502ce49-31e2-4319-b48c-231ec9feec15.webp",
+  "title": "This Season",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "5e8aa171-2781-4aea-85dd-fc1f64e16c9b": {
+  "file": "5e8aa171-2781-4aea-85dd-fc1f64e16c9b.webp",
+  "title": "Next Season",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "aa53af4b-eef5-4ba0-92aa-e9fe256ee8b1": {
+  "file": "aa53af4b-eef5-4ba0-92aa-e9fe256ee8b1.webp",
+  "title": "Studio Ghibli",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "2d5b41a8-ece1-44c5-852a-2acf2a6e20d8": {
+  "file": "2d5b41a8-ece1-44c5-852a-2acf2a6e20d8.webp",
+  "title": "Crunchyroll Top 10",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "efd1f1eb-89b6-48db-9a12-619cebadcd13": {
+  "file": "efd1f1eb-89b6-48db-9a12-619cebadcd13.webp",
+  "title": "Hidive",
+  "collection": "Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a6ed5032-c235-4372-9512-c4ee673fc3ff": {
+  "file": "a6ed5032-c235-4372-9512-c4ee673fc3ff.webp",
+  "title": "One Piece",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "74a6b31b-d9f3-42a1-9a1c-9c3989df8ad1": {
+  "file": "74a6b31b-d9f3-42a1-9a1c-9c3989df8ad1.webp",
+  "title": "Pok\u00e9mon",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 5
+ },
+ "fa5fef3b-9d01-413f-9ab1-1f218f8c2814": {
+  "file": "fa5fef3b-9d01-413f-9ab1-1f218f8c2814.webp",
+  "title": "Gundam",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 3
+ },
+ "a9b611a2-12be-4cf9-acda-32b5ec333400": {
+  "file": "a9b611a2-12be-4cf9-acda-32b5ec333400.webp",
+  "title": "Dragon Ball",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "2412fad5-cddf-4b08-baff-9147f99d1a57": {
+  "file": "2412fad5-cddf-4b08-baff-9147f99d1a57.webp",
+  "title": "Naruto",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 11
+ },
+ "5302d41b-4bac-480c-9a3a-9716a4d9bc16": {
+  "file": "5302d41b-4bac-480c-9a3a-9716a4d9bc16.webp",
+  "title": "Demon Slayer",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "db1cc128-234b-412c-a403-47c188f2603b": {
+  "file": "db1cc128-234b-412c-a403-47c188f2603b.webp",
+  "title": "Evangelion",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "4e24dda1-0a23-4a50-ae08-e6dff2fc7a46": {
+  "file": "4e24dda1-0a23-4a50-ae08-e6dff2fc7a46.webp",
+  "title": "Ghost in the Shell",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 2
+ },
+ "03a211cb-25fc-4b50-b6d6-c481e9e20264": {
+  "file": "03a211cb-25fc-4b50-b6d6-c481e9e20264.webp",
+  "title": "Attack on Titan",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 5
+ },
+ "62205e33-0593-4ccd-80f6-abebf113d961": {
+  "file": "62205e33-0593-4ccd-80f6-abebf113d961.webp",
+  "title": "Bleach",
+  "collection": "Anime Franchises",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "a12d4dd6-d234-4f57-9a4e-58740fc79e75": {
+  "file": "a12d4dd6-d234-4f57-9a4e-58740fc79e75.webp",
+  "title": "Festival de Cannes",
+  "collection": "Film Festivals",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a8014dfb-bf40-4572-a70b-6d5a37aa11d9": {
+  "file": "a8014dfb-bf40-4572-a70b-6d5a37aa11d9.webp",
+  "title": "Venice Film Festival",
+  "collection": "Film Festivals",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "93af444b-279f-480a-a452-41bc5ed102d5": {
+  "file": "93af444b-279f-480a-a452-41bc5ed102d5.webp",
+  "title": "Berlinale",
+  "collection": "Film Festivals",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "50005ef9-8a97-40df-8483-e90ecd769d44": {
+  "file": "50005ef9-8a97-40df-8483-e90ecd769d44.webp",
+  "title": "Sundance Film Festival",
+  "collection": "Film Festivals",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "2167b990-db0f-4503-a8b1-bf7c7f1c0ada": {
+  "file": "2167b990-db0f-4503-a8b1-bf7c7f1c0ada.webp",
+  "title": "Locarno",
+  "collection": "Film Festivals",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "2a4039c8-abc6-4ac9-9a0a-bde449cc82e5": {
+  "file": "2a4039c8-abc6-4ac9-9a0a-bde449cc82e5.webp",
+  "title": "More Festivals",
+  "collection": "Film Festivals",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "5b2a4330-20a0-450f-9f3a-ba48e5c50db0": {
+  "file": "5b2a4330-20a0-450f-9f3a-ba48e5c50db0.webp",
+  "title": "Sports",
+  "collection": "Live TV",
+  "shape": "LANDSCAPE",
+  "posters": 2
+ },
+ "9225ce5a-0a5b-4e7a-b132-27508c3d8e09": {
+  "file": "9225ce5a-0a5b-4e7a-b132-27508c3d8e09.webp",
+  "title": "Live Events",
+  "collection": "Live TV",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "fc115e34-71db-478d-a4f7-584f940382bc": {
+  "file": "fc115e34-71db-478d-a4f7-584f940382bc.webp",
+  "title": "Indian TV",
+  "collection": "Live TV",
+  "shape": "POSTER",
+  "posters": 13
+ },
+ "6d51eb11-8715-43d8-b547-3fab9894149c": {
+  "file": "6d51eb11-8715-43d8-b547-3fab9894149c.webp",
+  "title": "Telugu",
+  "collection": "Live TV",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "470db862-5fec-4716-bd6e-fd7ca9f7355e": {
+  "file": "470db862-5fec-4716-bd6e-fd7ca9f7355e.webp",
+  "title": "Hindi",
+  "collection": "Live TV",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "da6df3f7-3faf-4a27-a296-f3936bb07070": {
+  "file": "da6df3f7-3faf-4a27-a296-f3936bb07070.webp",
+  "title": "English",
+  "collection": "Live TV",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "99debb32-345f-4969-9d8c-395428eed103": {
+  "file": "99debb32-345f-4969-9d8c-395428eed103.webp",
+  "title": "More Channels",
+  "collection": "Live TV",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "ef2dd4a1-cc61-4d97-b28b-1216e804b92b": {
+  "file": "ef2dd4a1-cc61-4d97-b28b-1216e804b92b.webp",
+  "title": "Movies & Shows",
+  "collection": "Pluto TV",
+  "shape": "POSTER",
+  "posters": 13
+ },
+ "75221b83-9add-4058-a91b-36b319fbb41f": {
+  "file": "75221b83-9add-4058-a91b-36b319fbb41f.webp",
+  "title": "Reality & Entertainment",
+  "collection": "Pluto TV",
+  "shape": "POSTER",
+  "posters": 12
+ },
+ "40207452-1d04-464f-a3f3-6706440894a0": {
+  "file": "40207452-1d04-464f-a3f3-6706440894a0.webp",
+  "title": "News & Learning",
+  "collection": "Pluto TV",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "6d7c5f9b-cb2f-499d-8693-f4beb02bd192": {
+  "file": "6d7c5f9b-cb2f-499d-8693-f4beb02bd192.webp",
+  "title": "Kids & Anime",
+  "collection": "Pluto TV",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "12c879bf-21ea-489c-b8a4-d1f2de36f6b3": {
+  "file": "12c879bf-21ea-489c-b8a4-d1f2de36f6b3.webp",
+  "title": "Music & More",
+  "collection": "Pluto TV",
+  "shape": "POSTER",
+  "posters": 12
+ },
+ "be0de4ff-2f56-4c25-a8e1-49e858ce4c74": {
+  "file": "be0de4ff-2f56-4c25-a8e1-49e858ce4c74.webp",
+  "title": "Watchlist",
+  "collection": "Discover - Anime",
+  "shape": "LANDSCAPE",
+  "posters": 1
+ },
+ "3793c78f-88a1-4e12-873b-9ce17179be6e": {
+  "file": "3793c78f-88a1-4e12-873b-9ce17179be6e.webp",
+  "title": "Upcoming",
+  "collection": "Discover - Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "598e2044-1529-4100-9255-ce24ab9266ca": {
+  "file": "598e2044-1529-4100-9255-ce24ab9266ca.webp",
+  "title": "Trending",
+  "collection": "Discover - Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4619c3aa-0c21-431d-8302-56de8d510e72": {
+  "file": "4619c3aa-0c21-431d-8302-56de8d510e72.webp",
+  "title": "Popular",
+  "collection": "Discover - Anime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-52216db3": {
+  "file": "folder-52216db3.webp",
+  "title": "Studio Ghibli",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-8508b05c": {
+  "file": "folder-8508b05c.webp",
+  "title": "Kyoto Animation",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-0a74d829": {
+  "file": "folder-0a74d829.webp",
+  "title": "Madhouse",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-194dea09": {
+  "file": "folder-194dea09.webp",
+  "title": "Bones",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-51ccbe00": {
+  "file": "folder-51ccbe00.webp",
+  "title": "ufotable",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-7b254eb9": {
+  "file": "folder-7b254eb9.webp",
+  "title": "WIT Studio",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-7a23db88": {
+  "file": "folder-7a23db88.webp",
+  "title": "MAPPA",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-ea8be17e": {
+  "file": "folder-ea8be17e.webp",
+  "title": "Production I.G",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-accfdb64": {
+  "file": "folder-accfdb64.webp",
+  "title": "Sunrise",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-19d8336d": {
+  "file": "folder-19d8336d.webp",
+  "title": "Trigger",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-5bf13be7": {
+  "file": "folder-5bf13be7.webp",
+  "title": "Science SARU",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-78151381": {
+  "file": "folder-78151381.webp",
+  "title": "CloverWorks",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-1009fe00": {
+  "file": "folder-1009fe00.webp",
+  "title": "A-1 Pictures",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-a5c5bdda": {
+  "file": "folder-a5c5bdda.webp",
+  "title": "Shaft",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-c09a6190": {
+  "file": "folder-c09a6190.webp",
+  "title": "Toei Animation",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-095a6147": {
+  "file": "folder-095a6147.webp",
+  "title": "Pierrot",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-65ede392": {
+  "file": "folder-65ede392.webp",
+  "title": "White Fox",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-5612f9f0": {
+  "file": "folder-5612f9f0.webp",
+  "title": "David Production",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-b3761dad": {
+  "file": "folder-b3761dad.webp",
+  "title": "Orange",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-47e166f9": {
+  "file": "folder-47e166f9.webp",
+  "title": "TMS Entertainment",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-6300a870": {
+  "file": "folder-6300a870.webp",
+  "title": "P.A. Works",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-3790938a": {
+  "file": "folder-3790938a.webp",
+  "title": "Bandai Namco Pictures",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-13c9ef6c": {
+  "file": "folder-13c9ef6c.webp",
+  "title": "Gainax",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-924feef2": {
+  "file": "folder-924feef2.webp",
+  "title": "Studio Deen",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-72f86715": {
+  "file": "folder-72f86715.webp",
+  "title": "Kadokawa",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-8c3c3499": {
+  "file": "folder-8c3c3499.webp",
+  "title": "Crunchyroll",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-f8b025de": {
+  "file": "folder-f8b025de.webp",
+  "title": "Funimation",
+  "collection": "Anime Studios",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-e471ad42": {
+  "file": "folder-e471ad42.webp",
+  "title": "Action",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "67488278-94f2-4a54-bc70-39dd550a83df": {
+  "file": "67488278-94f2-4a54-bc70-39dd550a83df.webp",
+  "title": "Adult Cast",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-b2e82a6e": {
+  "file": "folder-b2e82a6e.webp",
+  "title": "Adventure",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "7ce1f37b-a282-4df0-9f4c-a7ae0c641f60": {
+  "file": "7ce1f37b-a282-4df0-9f4c-a7ae0c641f60.webp",
+  "title": "Anthropomorphic",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "dd7e95b6-f5ac-407f-9e51-e231f153484b": {
+  "file": "dd7e95b6-f5ac-407f-9e51-e231f153484b.webp",
+  "title": "Avant Garde",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "9c2b4454-240a-4b43-9daf-656c337a0284": {
+  "file": "9c2b4454-240a-4b43-9daf-656c337a0284.webp",
+  "title": "Award Winning",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "1e31090d-ebb3-440b-95c6-e773ac91e088": {
+  "file": "1e31090d-ebb3-440b-95c6-e773ac91e088.webp",
+  "title": "Boys Love",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "453353fb-ca9b-46fb-a2b3-d45773063423": {
+  "file": "453353fb-ca9b-46fb-a2b3-d45773063423.webp",
+  "title": "CGDCT",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "fbf0c112-8cdd-4cb6-bee5-7006530ca227": {
+  "file": "fbf0c112-8cdd-4cb6-bee5-7006530ca227.webp",
+  "title": "Childcare",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "8b9efe82-9a8a-4293-b535-9fc3557d32ea": {
+  "file": "8b9efe82-9a8a-4293-b535-9fc3557d32ea.webp",
+  "title": "Combat Sports",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-dafff854": {
+  "file": "folder-dafff854.webp",
+  "title": "Comedy",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "57cbeb0b-25a0-475d-8c0c-182529a32c2f": {
+  "file": "57cbeb0b-25a0-475d-8c0c-182529a32c2f.webp",
+  "title": "Crossdressing",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ba337f68-fb39-44f5-a884-0f28e5bff41c": {
+  "file": "ba337f68-fb39-44f5-a884-0f28e5bff41c.webp",
+  "title": "Delinquents",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "26c0dcee-8b15-42f5-98d3-c83ff2a0e0c5": {
+  "file": "26c0dcee-8b15-42f5-98d3-c83ff2a0e0c5.webp",
+  "title": "Detective",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-cdd265e0": {
+  "file": "folder-cdd265e0.webp",
+  "title": "Drama",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "3a6c389c-95f3-40e9-9fb8-6f1e4239b68c": {
+  "file": "3a6c389c-95f3-40e9-9fb8-6f1e4239b68c.webp",
+  "title": "Ecchi",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "353d4745-323a-4013-a32b-aacc3dfb555b": {
+  "file": "353d4745-323a-4013-a32b-aacc3dfb555b.webp",
+  "title": "Educational",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "56fd3143-90bc-4fec-8172-7381a4b10987": {
+  "file": "56fd3143-90bc-4fec-8172-7381a4b10987.webp",
+  "title": "Erotica",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "8f0ec86a-8540-4f9e-b380-ddc18947b9fb": {
+  "file": "8f0ec86a-8540-4f9e-b380-ddc18947b9fb.webp",
+  "title": "Fantasy",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a9d230ad-4e51-456f-b55b-b93e63ad04b4": {
+  "file": "a9d230ad-4e51-456f-b55b-b93e63ad04b4.webp",
+  "title": "Gag Humor",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f1a8660f-2a41-4d23-bcda-b16404dda869": {
+  "file": "f1a8660f-2a41-4d23-bcda-b16404dda869.webp",
+  "title": "Girls Love",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "dbcdf96a-39a8-495a-9370-d0e40f1bc0d3": {
+  "file": "dbcdf96a-39a8-495a-9370-d0e40f1bc0d3.webp",
+  "title": "Gore",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "7a7b5ec9-6504-40f8-b9ad-b4fa993e461f": {
+  "file": "7a7b5ec9-6504-40f8-b9ad-b4fa993e461f.webp",
+  "title": "Gourmet",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f3c0aceb-5737-4e7e-91ae-8ffa6933a50b": {
+  "file": "f3c0aceb-5737-4e7e-91ae-8ffa6933a50b.webp",
+  "title": "Harem",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "84002ede-f8eb-43bb-b6b3-8e7e9a32afdc": {
+  "file": "84002ede-f8eb-43bb-b6b3-8e7e9a32afdc.webp",
+  "title": "Hentai",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "09da2315-af9f-4d50-8bc8-db7b0edc5636": {
+  "file": "09da2315-af9f-4d50-8bc8-db7b0edc5636.webp",
+  "title": "High Stakes Game",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "488b9ad7-08c9-4941-b9ea-244fcb57cfcc": {
+  "file": "488b9ad7-08c9-4941-b9ea-244fcb57cfcc.webp",
+  "title": "Historical",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-9e61d86a": {
+  "file": "folder-9e61d86a.webp",
+  "title": "Horror",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "5a3b6994-d5c1-4cce-8954-1f404275ff8b": {
+  "file": "5a3b6994-d5c1-4cce-8954-1f404275ff8b.webp",
+  "title": "Idols (Female)",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e1c82fb7-b9a5-437f-8ce1-1fdd390b9e01": {
+  "file": "e1c82fb7-b9a5-437f-8ce1-1fdd390b9e01.webp",
+  "title": "Idols (Male)",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-5152c27b": {
+  "file": "folder-5152c27b.webp",
+  "title": "Isekai",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "394b7c66-3688-4f1d-900b-3fcab7c17fc7": {
+  "file": "394b7c66-3688-4f1d-900b-3fcab7c17fc7.webp",
+  "title": "Iyashikei",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d5e39b0d-2aa0-4151-a273-e18c2e841219": {
+  "file": "d5e39b0d-2aa0-4151-a273-e18c2e841219.webp",
+  "title": "Josei",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "dbe0994f-461b-4970-b386-15121dd0379c": {
+  "file": "dbe0994f-461b-4970-b386-15121dd0379c.webp",
+  "title": "Kids",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "27345aab-618d-4212-9844-bdd735384b21": {
+  "file": "27345aab-618d-4212-9844-bdd735384b21.webp",
+  "title": "Love Polygon",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "8b14df0c-6168-40da-b1cd-edd8d66b7398": {
+  "file": "8b14df0c-6168-40da-b1cd-edd8d66b7398.webp",
+  "title": "Love Status Quo",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "11bb19b1-be98-47c8-931d-8e72ae8bbc13": {
+  "file": "11bb19b1-be98-47c8-931d-8e72ae8bbc13.webp",
+  "title": "Magical Sex Shift",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "0b150bae-4c7d-464e-98bb-61469a7484de": {
+  "file": "0b150bae-4c7d-464e-98bb-61469a7484de.webp",
+  "title": "Mahou Shoujo",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "80be82ea-17d4-4bed-8fc5-b61e065b712f": {
+  "file": "80be82ea-17d4-4bed-8fc5-b61e065b712f.webp",
+  "title": "Martial Arts",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-6c678dac": {
+  "file": "folder-6c678dac.webp",
+  "title": "Mecha",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a191a0da-3046-413e-9f38-e701017549b4": {
+  "file": "a191a0da-3046-413e-9f38-e701017549b4.webp",
+  "title": "Medical",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "8b7724d0-d902-42f0-bf54-a5434b89b9fd": {
+  "file": "8b7724d0-d902-42f0-bf54-a5434b89b9fd.webp",
+  "title": "Military",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ec0a9f73-c9f1-4739-b29a-5a8b69534a0b": {
+  "file": "ec0a9f73-c9f1-4739-b29a-5a8b69534a0b.webp",
+  "title": "Music",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "83d583b1-6340-42f5-9bd7-81668e0544e3": {
+  "file": "83d583b1-6340-42f5-9bd7-81668e0544e3.webp",
+  "title": "Mystery",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d5c93773-7cd9-42e9-b52b-76f8e665a7c8": {
+  "file": "d5c93773-7cd9-42e9-b52b-76f8e665a7c8.webp",
+  "title": "Mythology",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "20f8997b-0337-4767-bdf7-cd07aa10ade2": {
+  "file": "20f8997b-0337-4767-bdf7-cd07aa10ade2.webp",
+  "title": "Organized Crime",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "dc0ca990-f23c-41ec-8117-53006adfecc1": {
+  "file": "dc0ca990-f23c-41ec-8117-53006adfecc1.webp",
+  "title": "Otaku Culture",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "b45413e2-920f-490c-b0b9-d3ed33332563": {
+  "file": "b45413e2-920f-490c-b0b9-d3ed33332563.webp",
+  "title": "Parody",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "061f7037-8983-4df1-8714-ccbf38a65bed": {
+  "file": "061f7037-8983-4df1-8714-ccbf38a65bed.webp",
+  "title": "Performing Arts",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d42a2c7e-c68a-4f5a-a555-e647f97ebcf2": {
+  "file": "d42a2c7e-c68a-4f5a-a555-e647f97ebcf2.webp",
+  "title": "Pets",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "7f58be1c-e851-401c-a0cc-65c205c679f2": {
+  "file": "7f58be1c-e851-401c-a0cc-65c205c679f2.webp",
+  "title": "Psychological",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "307cb12e-0a2e-4296-85ce-59050ca68ebe": {
+  "file": "307cb12e-0a2e-4296-85ce-59050ca68ebe.webp",
+  "title": "Racing",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "718a3e3f-d3ad-4b99-bfa2-eddf7b0668be": {
+  "file": "718a3e3f-d3ad-4b99-bfa2-eddf7b0668be.webp",
+  "title": "Reincarnation",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "5edc94d3-7d91-4103-8c0a-6730b31f4f60": {
+  "file": "5edc94d3-7d91-4103-8c0a-6730b31f4f60.webp",
+  "title": "Reverse Harem",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d851d806-8f11-4cae-beb6-19d731069da2": {
+  "file": "d851d806-8f11-4cae-beb6-19d731069da2.webp",
+  "title": "Romance",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "0e35624d-ae55-48ea-89a4-651921396dee": {
+  "file": "0e35624d-ae55-48ea-89a4-651921396dee.webp",
+  "title": "Samurai",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "8724e2a6-992c-4e09-8030-6f9223f81a1b": {
+  "file": "8724e2a6-992c-4e09-8030-6f9223f81a1b.webp",
+  "title": "School",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "6f6205db-e5c3-483f-8195-4b4b6573f713": {
+  "file": "6f6205db-e5c3-483f-8195-4b4b6573f713.webp",
+  "title": "Sci-Fi",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-25a2dee5": {
+  "file": "folder-25a2dee5.webp",
+  "title": "Seinen",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "185f0be8-7c71-4dd4-936a-1f2edb21881b": {
+  "file": "185f0be8-7c71-4dd4-936a-1f2edb21881b.webp",
+  "title": "Shoujo",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-d9a8c060": {
+  "file": "folder-d9a8c060.webp",
+  "title": "Shounen",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ec2c15e5-b641-4b2a-967f-a5d3d2698572": {
+  "file": "ec2c15e5-b641-4b2a-967f-a5d3d2698572.webp",
+  "title": "Showbiz",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "folder-cb60bb7c": {
+  "file": "folder-cb60bb7c.webp",
+  "title": "Slice Of Life",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "947a3153-55c9-4834-a338-fae9e489eaf5": {
+  "file": "947a3153-55c9-4834-a338-fae9e489eaf5.webp",
+  "title": "Space",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e69d1372-33cc-4c60-a9e0-55f607b803cf": {
+  "file": "e69d1372-33cc-4c60-a9e0-55f607b803cf.webp",
+  "title": "Sports",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "35e8497e-faad-497a-b61c-d9315e450ca6": {
+  "file": "35e8497e-faad-497a-b61c-d9315e450ca6.webp",
+  "title": "Strategy Game",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "03c8ce78-5830-47ac-b3ca-ca396789ac53": {
+  "file": "03c8ce78-5830-47ac-b3ca-ca396789ac53.webp",
+  "title": "Super Power",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "95ef6276-cf50-4f7c-96e2-18607fa58f4f": {
+  "file": "95ef6276-cf50-4f7c-96e2-18607fa58f4f.webp",
+  "title": "Supernatural",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "23eef9ba-9f01-4fcd-8bdb-449a39bf4b71": {
+  "file": "23eef9ba-9f01-4fcd-8bdb-449a39bf4b71.webp",
+  "title": "Survival",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "27f167f7-b614-4990-8075-c461ce8f0e25": {
+  "file": "27f167f7-b614-4990-8075-c461ce8f0e25.webp",
+  "title": "Suspense",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "1b19bf37-37f0-4940-9864-d74b10c0ef6c": {
+  "file": "1b19bf37-37f0-4940-9864-d74b10c0ef6c.webp",
+  "title": "Team Sports",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a6983e26-a913-4337-83af-2589db0422ca": {
+  "file": "a6983e26-a913-4337-83af-2589db0422ca.webp",
+  "title": "Time Travel",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "b5730350-3124-440f-b694-418e4c4e91c8": {
+  "file": "b5730350-3124-440f-b694-418e4c4e91c8.webp",
+  "title": "Urban Fantasy",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "23f281f5-e6b8-490c-9482-ae23f39c18e7": {
+  "file": "23f281f5-e6b8-490c-9482-ae23f39c18e7.webp",
+  "title": "Vampire",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "89c50018-cb27-4fd4-ab7b-39a64faadab8": {
+  "file": "89c50018-cb27-4fd4-ab7b-39a64faadab8.webp",
+  "title": "Video Game",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d23e051a-65b3-4238-a792-ccca1dbf6bab": {
+  "file": "d23e051a-65b3-4238-a792-ccca1dbf6bab.webp",
+  "title": "Villainess",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "57b7b867-2601-410c-9ad7-45e6ac3ea4e4": {
+  "file": "57b7b867-2601-410c-9ad7-45e6ac3ea4e4.webp",
+  "title": "Visual Arts",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "35145e4c-47fe-4b35-89dd-74ef271bb2be": {
+  "file": "35145e4c-47fe-4b35-89dd-74ef271bb2be.webp",
+  "title": "Workplace",
+  "collection": "Anime by Genre",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "e67abdf5-5d91-4796-96c7-4d41f83dc467": {
+  "file": "e67abdf5-5d91-4796-96c7-4d41f83dc467.webp",
+  "title": "1980s",
+  "collection": "Anime by Decade",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "b3489c96-77a7-43eb-b965-4afc42f5695f": {
+  "file": "b3489c96-77a7-43eb-b965-4afc42f5695f.webp",
+  "title": "1990s",
+  "collection": "Anime by Decade",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d1e54897-defe-4c66-a64d-83ffe233d3e7": {
+  "file": "d1e54897-defe-4c66-a64d-83ffe233d3e7.webp",
+  "title": "2000s",
+  "collection": "Anime by Decade",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "6103d480-fad8-4ab0-b6cd-aedb32fb7046": {
+  "file": "6103d480-fad8-4ab0-b6cd-aedb32fb7046.webp",
+  "title": "2010s",
+  "collection": "Anime by Decade",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "9fcc9d62-cf77-4724-85c2-860115f703dd": {
+  "file": "9fcc9d62-cf77-4724-85c2-860115f703dd.webp",
+  "title": "2020s",
+  "collection": "Anime by Decade",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "034af0c2-262b-4764-a389-3cf8aa333d4f": {
+  "file": "034af0c2-262b-4764-a389-3cf8aa333d4f.webp",
+  "title": "Academy Awards",
+  "collection": "Awards",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "855746e0-39a7-4a54-a973-5056d19bf227": {
+  "file": "855746e0-39a7-4a54-a973-5056d19bf227.webp",
+  "title": "Golden Globes",
+  "collection": "Awards",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a63d45c1-8e4a-410d-9ed7-5d206247bebf": {
+  "file": "a63d45c1-8e4a-410d-9ed7-5d206247bebf.webp",
+  "title": "Festival de Cannes",
+  "collection": "Awards",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "3b7dc342-88bd-45ea-9c19-2ba4024fa227": {
+  "file": "3b7dc342-88bd-45ea-9c19-2ba4024fa227.webp",
+  "title": "BAFTA Awards",
+  "collection": "Awards",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "c4950c77-c6ae-4862-891e-8a305ca45263": {
+  "file": "c4950c77-c6ae-4862-891e-8a305ca45263.webp",
+  "title": "Primetime Emmy Awards",
+  "collection": "Awards",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "62186f82-820b-4361-83c5-b83efbbc8f96": {
+  "file": "62186f82-820b-4361-83c5-b83efbbc8f96.webp",
+  "title": "Venice Film Festival",
+  "collection": "Awards",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "88bedb1c-bcac-4110-8857-8f04b2dcf64a": {
+  "file": "88bedb1c-bcac-4110-8857-8f04b2dcf64a.webp",
+  "title": "Berlinale",
+  "collection": "Awards",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "c0cb988f-eb60-47ed-836d-69e3fd7fcf90": {
+  "file": "c0cb988f-eb60-47ed-836d-69e3fd7fcf90.webp",
+  "title": "IMDb Top 250 Movies",
+  "collection": "Canon & Best-Of",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "b123744e-39b0-49de-94ec-f8d1b4608ec1": {
+  "file": "b123744e-39b0-49de-94ec-f8d1b4608ec1.webp",
+  "title": "IMDb Top 250 Shows",
+  "collection": "Canon & Best-Of",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "14f9241a-f904-4286-89ae-29735cab514b": {
+  "file": "14f9241a-f904-4286-89ae-29735cab514b.webp",
+  "title": "Letterboxd Top 250",
+  "collection": "Canon & Best-Of",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "911a43dd-94f9-4774-ae19-b29e08d66132": {
+  "file": "911a43dd-94f9-4774-ae19-b29e08d66132.webp",
+  "title": "1001 Movies",
+  "collection": "Canon & Best-Of",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "eb603f44-bef1-42b0-8ccc-fc94324f3cf0": {
+  "file": "eb603f44-bef1-42b0-8ccc-fc94324f3cf0.webp",
+  "title": "Best Movies of 2024",
+  "collection": "Canon & Best-Of",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "6c5c3c7c-37c5-4df1-9248-e991c74e62a2": {
+  "file": "6c5c3c7c-37c5-4df1-9248-e991c74e62a2.webp",
+  "title": "Best Movies of 2025",
+  "collection": "Canon & Best-Of",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4d9f6cd4-fb69-4114-b7a0-8867d6ce2eb3": {
+  "file": "4d9f6cd4-fb69-4114-b7a0-8867d6ce2eb3.webp",
+  "title": "Best Shows of 2025",
+  "collection": "Canon & Best-Of",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ba740e3a-b201-4425-ae0f-0e355a787193": {
+  "file": "ba740e3a-b201-4425-ae0f-0e355a787193.webp",
+  "title": "Quentin Tarantino",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "64aba897-0d1b-4691-ba9d-53242fdb1ee9": {
+  "file": "64aba897-0d1b-4691-ba9d-53242fdb1ee9.webp",
+  "title": "Christopher Nolan",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "9a088b2b-4adb-4135-9799-68e67de38833": {
+  "file": "9a088b2b-4adb-4135-9799-68e67de38833.webp",
+  "title": "Steven Spielberg",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "3d392677-b2bb-450d-8453-4706ddb6dd9b": {
+  "file": "3d392677-b2bb-450d-8453-4706ddb6dd9b.webp",
+  "title": "Martin Scorsese",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "77220ee3-ebdf-4bf1-bdd2-af4d0104ddb2": {
+  "file": "77220ee3-ebdf-4bf1-bdd2-af4d0104ddb2.webp",
+  "title": "David Fincher",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a521e625-4d63-46c3-9756-1f10f971f9af": {
+  "file": "a521e625-4d63-46c3-9756-1f10f971f9af.webp",
+  "title": "Denis Villeneuve",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "baa1bcd4-e4f4-4259-b1c0-bb26d32d0b26": {
+  "file": "baa1bcd4-e4f4-4259-b1c0-bb26d32d0b26.webp",
+  "title": "Stanley Kubrick",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "561e791a-1821-454b-8519-fea19634a861": {
+  "file": "561e791a-1821-454b-8519-fea19634a861.webp",
+  "title": "Alfred Hitchcock",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "c9bdf184-d9de-47a7-b7e4-0981759d39cb": {
+  "file": "c9bdf184-d9de-47a7-b7e4-0981759d39cb.webp",
+  "title": "Wes Anderson",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "73250516-773e-4c3d-aec1-91e8d74e8e15": {
+  "file": "73250516-773e-4c3d-aec1-91e8d74e8e15.webp",
+  "title": "Tim Burton",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "b4db42ad-7d4a-416a-8a91-a9f2f99c7f21": {
+  "file": "b4db42ad-7d4a-416a-8a91-a9f2f99c7f21.webp",
+  "title": "Coen Brothers",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d2d6838d-5083-44a9-b765-3ebec5287e00": {
+  "file": "d2d6838d-5083-44a9-b765-3ebec5287e00.webp",
+  "title": "Guillermo del Toro",
+  "collection": "Directors",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "4e450d23-6c2c-46a0-a3f5-d80ff460719d": {
+  "file": "4e450d23-6c2c-46a0-a3f5-d80ff460719d.webp",
+  "title": "Tom Hanks",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "2a7d235c-5079-4df5-8104-49de17ce9927": {
+  "file": "2a7d235c-5079-4df5-8104-49de17ce9927.webp",
+  "title": "Leonardo DiCaprio",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "711de02e-0d6d-4e6e-a30c-aa03e3f85ad4": {
+  "file": "711de02e-0d6d-4e6e-a30c-aa03e3f85ad4.webp",
+  "title": "Denzel Washington",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "675e5950-b1e9-43f6-8151-14f1f04ace7d": {
+  "file": "675e5950-b1e9-43f6-8151-14f1f04ace7d.webp",
+  "title": "Brad Pitt",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "7aa77780-0b82-47e5-bcce-23e60c6676fd": {
+  "file": "7aa77780-0b82-47e5-bcce-23e60c6676fd.webp",
+  "title": "Tom Cruise",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "5ab5ed57-02e0-4594-bfb6-85dd0ff48fb2": {
+  "file": "5ab5ed57-02e0-4594-bfb6-85dd0ff48fb2.webp",
+  "title": "Robert De Niro",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "44441449-22ce-44a2-9197-e378f28b1773": {
+  "file": "44441449-22ce-44a2-9197-e378f28b1773.webp",
+  "title": "Adam Sandler",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "e8f467ea-e593-4aa8-925b-3c700b16927b": {
+  "file": "e8f467ea-e593-4aa8-925b-3c700b16927b.webp",
+  "title": "Angelina Jolie",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "1f623b6a-0932-4384-881c-0386e6db183d": {
+  "file": "1f623b6a-0932-4384-881c-0386e6db183d.webp",
+  "title": "Christian Bale",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "fec2315c-67a8-4650-b2c0-e8fcf29bbd91": {
+  "file": "fec2315c-67a8-4650-b2c0-e8fcf29bbd91.webp",
+  "title": "Clint Eastwood",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "689b5ab4-679b-4ea3-a961-239d245f0743": {
+  "file": "689b5ab4-679b-4ea3-a961-239d245f0743.webp",
+  "title": "Jim Carrey",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "36b9142d-be30-4cfb-8a82-c530cc2f5f86": {
+  "file": "36b9142d-be30-4cfb-8a82-c530cc2f5f86.webp",
+  "title": "Johnny Depp",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "54be46ae-42ef-4e9a-b7b8-6893fe3467f1": {
+  "file": "54be46ae-42ef-4e9a-b7b8-6893fe3467f1.webp",
+  "title": "Margot Robbie",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "3b3f89d7-6b21-4f1e-9660-9d6dc96e0492": {
+  "file": "3b3f89d7-6b21-4f1e-9660-9d6dc96e0492.webp",
+  "title": "Matt Damon",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "cb0e7825-eece-4594-a9ff-c21da7588c7c": {
+  "file": "cb0e7825-eece-4594-a9ff-c21da7588c7c.webp",
+  "title": "Morgan Freeman",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "4e903177-c1f2-48d5-aa09-8749bfa42c04": {
+  "file": "4e903177-c1f2-48d5-aa09-8749bfa42c04.webp",
+  "title": "Robert Downey Jr",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "4e7b5dc0-2a45-49c9-8a91-ab4b1492ee46": {
+  "file": "4e7b5dc0-2a45-49c9-8a91-ab4b1492ee46.webp",
+  "title": "Ryan Gosling",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "b00ea608-6aea-45da-a2c6-4c818940720e": {
+  "file": "b00ea608-6aea-45da-a2c6-4c818940720e.webp",
+  "title": "Ryan Reynolds",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "da054ca4-251b-4407-a5cb-f295090efa9c": {
+  "file": "da054ca4-251b-4407-a5cb-f295090efa9c.webp",
+  "title": "Seth Rogen",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "78ffd422-8b71-4d44-b70b-24302301970c": {
+  "file": "78ffd422-8b71-4d44-b70b-24302301970c.webp",
+  "title": "Will Ferrell",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "c002da2f-15db-46e7-bfa7-468de516eebf": {
+  "file": "c002da2f-15db-46e7-bfa7-468de516eebf.webp",
+  "title": "Will Smith",
+  "collection": "Actors",
+  "shape": "POSTER",
+  "posters": 14
+ },
+ "9b8112ba-f82d-4095-9b20-f6992dbd8eec": {
+  "file": "9b8112ba-f82d-4095-9b20-f6992dbd8eec.webp",
+  "title": "Marvel Cinematic Universe",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "bfe04682-7758-4c21-a090-5caae2937d17": {
+  "file": "bfe04682-7758-4c21-a090-5caae2937d17.webp",
+  "title": "Harry Potter",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 8
+ },
+ "a9cb8f00-17f0-4ae7-85c4-f0135d0e6a36": {
+  "file": "a9cb8f00-17f0-4ae7-85c4-f0135d0e6a36.webp",
+  "title": "Lord of the Rings",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 3
+ },
+ "85d6f65e-5f02-405e-b027-43c51ae6910b": {
+  "file": "85d6f65e-5f02-405e-b027-43c51ae6910b.webp",
+  "title": "Star Wars",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 9
+ },
+ "cd1330e8-a082-487b-bcf6-4449a254a872": {
+  "file": "cd1330e8-a082-487b-bcf6-4449a254a872.webp",
+  "title": "The Hobbit",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 3
+ },
+ "9e0ff8aa-cfd0-4680-94b6-39702308be77": {
+  "file": "9e0ff8aa-cfd0-4680-94b6-39702308be77.webp",
+  "title": "James Bond",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "dc8ad33f-1360-4051-bd1a-1c1eb9f8ea1b": {
+  "file": "dc8ad33f-1360-4051-bd1a-1c1eb9f8ea1b.webp",
+  "title": "Mission Impossible",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 8
+ },
+ "334009c8-a01f-41e0-8914-313aac76577c": {
+  "file": "334009c8-a01f-41e0-8914-313aac76577c.webp",
+  "title": "Indiana Jones",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 5
+ },
+ "3b5f107f-a360-46c5-b4a4-abd0334bab73": {
+  "file": "3b5f107f-a360-46c5-b4a4-abd0334bab73.webp",
+  "title": "Jurassic Park",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 8
+ },
+ "1e090a2c-4c41-4b7a-90cd-7ff272c6e5aa": {
+  "file": "1e090a2c-4c41-4b7a-90cd-7ff272c6e5aa.webp",
+  "title": "Fast & Furious",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 12
+ },
+ "90cddda1-8f87-4651-8b87-23f915f73b36": {
+  "file": "90cddda1-8f87-4651-8b87-23f915f73b36.webp",
+  "title": "John Wick",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "98f692c5-e5b7-49be-8e70-2b9c42ff2e24": {
+  "file": "98f692c5-e5b7-49be-8e70-2b9c42ff2e24.webp",
+  "title": "The Matrix",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "bf794c99-4555-4adc-ae05-d63ac0541ece": {
+  "file": "bf794c99-4555-4adc-ae05-d63ac0541ece.webp",
+  "title": "Spider-Man",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 3
+ },
+ "27bd5a00-f178-46d9-9573-8d93a3a5724b": {
+  "file": "27bd5a00-f178-46d9-9573-8d93a3a5724b.webp",
+  "title": "Superman",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "4d610ec8-a3a4-49e5-bb86-b72dcb6655bf": {
+  "file": "4d610ec8-a3a4-49e5-bb86-b72dcb6655bf.webp",
+  "title": "Batman",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "5c41b49a-1e55-4253-8906-48b49b518355": {
+  "file": "5c41b49a-1e55-4253-8906-48b49b518355.webp",
+  "title": "Star Trek",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 6
+ },
+ "b43a63ee-2f29-4f32-9c4b-8851ec188922": {
+  "file": "b43a63ee-2f29-4f32-9c4b-8851ec188922.webp",
+  "title": "Alien",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 4
+ },
+ "bff1fc9a-d5ae-4d49-9e97-8dca82038ea4": {
+  "file": "bff1fc9a-d5ae-4d49-9e97-8dca82038ea4.webp",
+  "title": "Terminator",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 6
+ },
+ "bfc679f0-1756-40fd-9544-027c0589cb4e": {
+  "file": "bfc679f0-1756-40fd-9544-027c0589cb4e.webp",
+  "title": "Dune",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 3
+ },
+ "c5a65e34-1f50-4857-9f71-8ab231bcd378": {
+  "file": "c5a65e34-1f50-4857-9f71-8ab231bcd378.webp",
+  "title": "Avatar",
+  "collection": "Film Collections",
+  "shape": "LANDSCAPE",
+  "posters": 5
+ },
+ "0c498d19-4516-4e43-bc0f-7cbd208061e6": {
+  "file": "0c498d19-4516-4e43-bc0f-7cbd208061e6.webp",
+  "title": "Yellowstone Universe",
+  "collection": "TV Collections",
+  "shape": "LANDSCAPE",
+  "posters": 10
+ },
+ "6b7a0868-913e-4b5e-a9b8-a019028effca": {
+  "file": "6b7a0868-913e-4b5e-a9b8-a019028effca.webp",
+  "title": "Walking Dead Universe",
+  "collection": "TV Collections",
+  "shape": "LANDSCAPE",
+  "posters": 3
+ },
+ "85c2da23-27b7-4a18-915d-6dd9cfd48593": {
+  "file": "85c2da23-27b7-4a18-915d-6dd9cfd48593.webp",
+  "title": "Star Wars TV",
+  "collection": "TV Collections",
+  "shape": "LANDSCAPE",
+  "posters": 1
+ },
+ "5918356b-fcb5-4811-8606-5f9767c68928": {
+  "file": "5918356b-fcb5-4811-8606-5f9767c68928.webp",
+  "title": "Marvel TV",
+  "collection": "TV Collections",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d3f3be24-9c37-4519-b72b-d79f252948c6": {
+  "file": "d3f3be24-9c37-4519-b72b-d79f252948c6.webp",
+  "title": "Star Trek TV",
+  "collection": "TV Collections",
+  "shape": "LANDSCAPE",
+  "posters": 5
+ },
+ "30f5ee27-df22-43f2-8914-7e50ab4c762a": {
+  "file": "30f5ee27-df22-43f2-8914-7e50ab4c762a.webp",
+  "title": "Short (Under 90 min)",
+  "collection": "Runtime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f838bafc-d564-4b76-9cda-3e8302723c18": {
+  "file": "f838bafc-d564-4b76-9cda-3e8302723c18.webp",
+  "title": "Standard (90-120 min)",
+  "collection": "Runtime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "82a02b5b-cbf7-4a56-99dd-1d3ff71c385c": {
+  "file": "82a02b5b-cbf7-4a56-99dd-1d3ff71c385c.webp",
+  "title": "Long (2-2.5 hrs)",
+  "collection": "Runtime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "199ecc18-f904-45e9-a7ec-8e501b2fe6d0": {
+  "file": "199ecc18-f904-45e9-a7ec-8e501b2fe6d0.webp",
+  "title": "Epic (150 min+)",
+  "collection": "Runtime",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d2c760fe-7fbb-4a63-8d1f-2b2b8f13c5f4": {
+  "file": "d2c760fe-7fbb-4a63-8d1f-2b2b8f13c5f4.webp",
+  "title": "Family Movies",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "d4827ee7-3779-4540-a7ff-a12de3645d6c": {
+  "file": "d4827ee7-3779-4540-a7ff-a12de3645d6c.webp",
+  "title": "Family Series",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ea2094cc-2209-4504-bd3f-c9e6dd0e97a0": {
+  "file": "ea2094cc-2209-4504-bd3f-c9e6dd0e97a0.webp",
+  "title": "Disney Kids",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a8fd3e15-90f2-4442-9d24-a545817942d0": {
+  "file": "a8fd3e15-90f2-4442-9d24-a545817942d0.webp",
+  "title": "Animated Series",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "f91faca1-480f-4f35-addb-d8043ede80ff": {
+  "file": "f91faca1-480f-4f35-addb-d8043ede80ff.webp",
+  "title": "Trending Kids Movies",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "b56d5537-9203-41f0-9455-fece279d4fc6": {
+  "file": "b56d5537-9203-41f0-9455-fece279d4fc6.webp",
+  "title": "Trending Kids Series",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "34a35ce5-e078-40c6-8394-4684e6cfcf6e": {
+  "file": "34a35ce5-e078-40c6-8394-4684e6cfcf6e.webp",
+  "title": "Nickelodeon",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "98c3b624-69f3-487e-a90e-d0126b9b838f": {
+  "file": "98c3b624-69f3-487e-a90e-d0126b9b838f.webp",
+  "title": "Nick Jr",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "82126c16-b27b-4ddf-95f3-3e0953094601": {
+  "file": "82126c16-b27b-4ddf-95f3-3e0953094601.webp",
+  "title": "DreamWorks Animated",
+  "collection": "Kids",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "ce53d91f-85fc-4124-b051-8fb763523b1e": {
+  "file": "ce53d91f-85fc-4124-b051-8fb763523b1e.webp",
+  "title": "Top Reality Shows",
+  "collection": "Reality",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "a133396a-a170-4166-aa3e-c504348537f2": {
+  "file": "a133396a-a170-4166-aa3e-c504348537f2.webp",
+  "title": "Latest Reality Shows",
+  "collection": "Reality",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ },
+ "97f0a2af-c770-4b65-8ea7-85636c6ee0cd": {
+  "file": "97f0a2af-c770-4b65-8ea7-85636c6ee0cd.webp",
+  "title": "Reality TV",
+  "collection": "Reality",
+  "shape": "LANDSCAPE",
+  "posters": 14
+ }
+}
