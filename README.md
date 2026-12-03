@@ -10,7 +10,7 @@ index.json                             collection -> folder -> files
 aiometadata-collections-template.json  collections + public catalogs, covers pointing here
 ```
 
-Use a cover directly: `https://cdn.jsdelivr.net/gh/rrevanth/hoard-covers@main/<shape>/<collection>/<folder>.webp` (jsDelivr CDN, served from this repo).
+Use a cover directly: `https://cdn.jsdelivr.net/gh/rrevanth/hoard-covers@v1/<shape>/<collection>/<folder>.webp` (jsDelivr CDN, served from this repo).
 
 ## Collections template
 `aiometadata-collections-template.json` has 24 collections and 581 catalogs (MDBList, TMDB discover, TVDB, MAL, AniList, Letterboxd).
