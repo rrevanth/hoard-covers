@@ -1,2940 +1,29 @@
 {
- "streaming": {
-  "title": "Streaming",
-  "folders": {
-   "netflix": {
-    "title": "Netflix",
-    "files": {
-     "landscape": "landscape/streaming/netflix.webp",
-     "poster": "poster/streaming/netflix.webp",
-     "square": "square/streaming/netflix.webp"
-    }
-   },
-   "prime-video": {
-    "title": "Prime Video",
-    "files": {
-     "landscape": "landscape/streaming/prime-video.webp",
-     "poster": "poster/streaming/prime-video.webp",
-     "square": "square/streaming/prime-video.webp"
-    }
-   },
-   "disney-plus": {
-    "title": "Disney+",
-    "files": {
-     "landscape": "landscape/streaming/disney-plus.webp"
-    }
-   },
-   "hbo-max": {
-    "title": "HBO Max",
-    "files": {
-     "landscape": "landscape/streaming/hbo-max.webp",
-     "poster": "poster/streaming/hbo-max.webp",
-     "square": "square/streaming/hbo-max.webp"
-    }
-   },
-   "apple-tv-plus": {
-    "title": "Apple TV+",
-    "files": {
-     "landscape": "landscape/streaming/apple-tv-plus.webp"
-    }
-   },
-   "paramount-plus": {
-    "title": "Paramount+",
-    "files": {
-     "landscape": "landscape/streaming/paramount-plus.webp"
-    }
-   },
-   "hulu": {
-    "title": "Hulu",
-    "files": {
-     "landscape": "landscape/streaming/hulu.webp",
-     "poster": "poster/streaming/hulu.webp",
-     "square": "square/streaming/hulu.webp"
-    }
-   },
-   "peacock": {
-    "title": "Peacock",
-    "files": {
-     "landscape": "landscape/streaming/peacock.webp",
-     "poster": "poster/streaming/peacock.webp",
-     "square": "square/streaming/peacock.webp"
-    }
-   },
-   "shudder": {
-    "title": "Shudder",
-    "files": {
-     "landscape": "landscape/streaming/shudder.webp",
-     "poster": "poster/streaming/shudder.webp",
-     "square": "square/streaming/shudder.webp"
-    }
-   },
-   "crunchyroll": {
-    "title": "Crunchyroll",
-    "files": {
-     "landscape": "landscape/streaming/crunchyroll.webp",
-     "poster": "poster/streaming/crunchyroll.webp",
-     "square": "square/streaming/crunchyroll.webp"
-    }
-   },
-   "mgm-plus": {
-    "title": "MGM+",
-    "files": {
-     "landscape": "landscape/streaming/mgm-plus.webp"
-    }
-   },
-   "discovery-plus": {
-    "title": "Discovery+",
-    "files": {
-     "landscape": "landscape/streaming/discovery-plus.webp"
-    }
-   },
-   "disney": {
-    "title": "Disney+",
-    "files": {
-     "landscape": "landscape/streaming/disney.webp",
-     "poster": "poster/streaming/disney.webp",
-     "square": "square/streaming/disney.webp"
-    }
-   },
-   "apple-tv": {
-    "title": "Apple TV+",
-    "files": {
-     "landscape": "landscape/streaming/apple-tv.webp",
-     "poster": "poster/streaming/apple-tv.webp",
-     "square": "square/streaming/apple-tv.webp"
-    }
-   },
-   "paramount": {
-    "title": "Paramount+",
-    "files": {
-     "landscape": "landscape/streaming/paramount.webp",
-     "poster": "poster/streaming/paramount.webp",
-     "square": "square/streaming/paramount.webp"
-    }
-   },
-   "mgm": {
-    "title": "MGM+",
-    "files": {
-     "landscape": "landscape/streaming/mgm.webp",
-     "poster": "poster/streaming/mgm.webp",
-     "square": "square/streaming/mgm.webp"
-    }
-   },
-   "discovery": {
-    "title": "Discovery+",
-    "files": {
-     "landscape": "landscape/streaming/discovery.webp",
-     "poster": "poster/streaming/discovery.webp",
-     "square": "square/streaming/discovery.webp"
-    }
-   },
-   "bbc-iplayer": {
-    "title": "BBC iPlayer",
-    "files": {
-     "landscape": "landscape/streaming/bbc-iplayer.webp",
-     "poster": "poster/streaming/bbc-iplayer.webp",
-     "square": "square/streaming/bbc-iplayer.webp"
-    }
-   },
-   "angel-studios": {
-    "title": "Angel Studios",
-    "files": {
-     "landscape": "landscape/streaming/angel-studios.webp",
-     "poster": "poster/streaming/angel-studios.webp",
-     "square": "square/streaming/angel-studios.webp"
-    }
-   }
-  }
- },
  "trending": {
   "title": "Trending",
   "folders": {
-   "for-you-top-100-today": {
-    "title": "For You (Top 100 Today)",
-    "files": {
-     "landscape": "landscape/trending/for-you-top-100-today.webp"
-    }
-   },
-   "trending": {
-    "title": "Trending",
-    "files": {
-     "landscape": "landscape/trending/trending.webp"
-    }
-   },
-   "popular": {
-    "title": "Popular",
-    "files": {
-     "landscape": "landscape/trending/popular.webp"
-    }
-   },
-   "imdb-most-popular": {
-    "title": "IMDb Most Popular",
-    "files": {
-     "landscape": "landscape/trending/imdb-most-popular.webp"
-    }
-   },
-   "most-popular-top-20": {
-    "title": "Most Popular (Top 20)",
-    "files": {
-     "landscape": "landscape/trending/most-popular-top-20.webp"
-    }
-   },
    "trending-now": {
     "title": "Trending Now",
     "files": {
-     "landscape": "landscape/trending/trending-now.webp",
      "poster": "poster/trending/trending-now.webp",
+     "landscape": "landscape/trending/trending-now.webp",
      "square": "square/trending/trending-now.webp"
     }
    },
    "most-popular": {
     "title": "Most Popular",
     "files": {
-     "landscape": "landscape/trending/most-popular.webp",
      "poster": "poster/trending/most-popular.webp",
+     "landscape": "landscape/trending/most-popular.webp",
      "square": "square/trending/most-popular.webp"
     }
    },
    "critically-acclaimed": {
     "title": "Critically Acclaimed",
     "files": {
-     "landscape": "landscape/trending/critically-acclaimed.webp",
      "poster": "poster/trending/critically-acclaimed.webp",
+     "landscape": "landscape/trending/critically-acclaimed.webp",
      "square": "square/trending/critically-acclaimed.webp"
-    }
-   }
-  }
- },
- "studios": {
-  "title": "Studios",
-  "folders": {
-   "marvel": {
-    "title": "Marvel",
-    "files": {
-     "landscape": "landscape/studios/marvel.webp",
-     "poster": "poster/studios/marvel.webp",
-     "square": "square/studios/marvel.webp"
-    }
-   },
-   "dc": {
-    "title": "DC",
-    "files": {
-     "landscape": "landscape/studios/dc.webp",
-     "poster": "poster/studios/dc.webp",
-     "square": "square/studios/dc.webp"
-    }
-   },
-   "a24": {
-    "title": "A24",
-    "files": {
-     "landscape": "landscape/studios/a24.webp",
-     "poster": "poster/studios/a24.webp",
-     "square": "square/studios/a24.webp"
-    }
-   },
-   "pixar": {
-    "title": "Pixar",
-    "files": {
-     "landscape": "landscape/studios/pixar.webp",
-     "poster": "poster/studios/pixar.webp",
-     "square": "square/studios/pixar.webp"
-    }
-   },
-   "disney-animated": {
-    "title": "Disney Animated",
-    "files": {
-     "landscape": "landscape/studios/disney-animated.webp",
-     "poster": "poster/studios/disney-animated.webp",
-     "square": "square/studios/disney-animated.webp"
-    }
-   },
-   "studio-ghibli": {
-    "title": "Studio Ghibli",
-    "files": {
-     "landscape": "landscape/studios/studio-ghibli.webp"
-    }
-   },
-   "lucasfilm": {
-    "title": "Lucasfilm",
-    "files": {
-     "landscape": "landscape/studios/lucasfilm.webp",
-     "poster": "poster/studios/lucasfilm.webp",
-     "square": "square/studios/lucasfilm.webp"
-    }
-   },
-   "warner-bros": {
-    "title": "Warner Bros",
-    "files": {
-     "landscape": "landscape/studios/warner-bros.webp",
-     "poster": "poster/studios/warner-bros.webp",
-     "square": "square/studios/warner-bros.webp"
-    }
-   },
-   "blumhouse": {
-    "title": "Blumhouse",
-    "files": {
-     "landscape": "landscape/studios/blumhouse.webp",
-     "poster": "poster/studios/blumhouse.webp",
-     "square": "square/studios/blumhouse.webp"
-    }
-   },
-   "universal-pictures": {
-    "title": "Universal Pictures",
-    "files": {
-     "landscape": "landscape/studios/universal-pictures.webp",
-     "poster": "poster/studios/universal-pictures.webp",
-     "square": "square/studios/universal-pictures.webp"
-    }
-   },
-   "sony-pictures": {
-    "title": "Sony Pictures",
-    "files": {
-     "landscape": "landscape/studios/sony-pictures.webp",
-     "poster": "poster/studios/sony-pictures.webp",
-     "square": "square/studios/sony-pictures.webp"
-    }
-   },
-   "paramount-pictures": {
-    "title": "Paramount Pictures",
-    "files": {
-     "landscape": "landscape/studios/paramount-pictures.webp",
-     "poster": "poster/studios/paramount-pictures.webp",
-     "square": "square/studios/paramount-pictures.webp"
-    }
-   },
-   "20th-century-studios": {
-    "title": "20th Century Studios",
-    "files": {
-     "landscape": "landscape/studios/20th-century-studios.webp",
-     "poster": "poster/studios/20th-century-studios.webp",
-     "square": "square/studios/20th-century-studios.webp"
-    }
-   },
-   "lionsgate": {
-    "title": "Lionsgate",
-    "files": {
-     "landscape": "landscape/studios/lionsgate.webp",
-     "poster": "poster/studios/lionsgate.webp",
-     "square": "square/studios/lionsgate.webp"
-    }
-   },
-   "indie-labels": {
-    "title": "Indie Labels",
-    "files": {
-     "landscape": "landscape/studios/indie-labels.webp",
-     "poster": "poster/studios/indie-labels.webp",
-     "square": "square/studios/indie-labels.webp"
-    }
-   }
-  }
- },
- "networks": {
-  "title": "Networks",
-  "folders": {
-   "nbc": {
-    "title": "NBC",
-    "files": {
-     "landscape": "landscape/networks/nbc.webp",
-     "poster": "poster/networks/nbc.webp",
-     "square": "square/networks/nbc.webp"
-    }
-   },
-   "cbs": {
-    "title": "CBS",
-    "files": {
-     "landscape": "landscape/networks/cbs.webp",
-     "poster": "poster/networks/cbs.webp",
-     "square": "square/networks/cbs.webp"
-    }
-   },
-   "abc": {
-    "title": "ABC",
-    "files": {
-     "landscape": "landscape/networks/abc.webp",
-     "poster": "poster/networks/abc.webp",
-     "square": "square/networks/abc.webp"
-    }
-   },
-   "fox": {
-    "title": "FOX",
-    "files": {
-     "landscape": "landscape/networks/fox.webp",
-     "poster": "poster/networks/fox.webp",
-     "square": "square/networks/fox.webp"
-    }
-   },
-   "the-cw": {
-    "title": "The CW",
-    "files": {
-     "landscape": "landscape/networks/the-cw.webp",
-     "poster": "poster/networks/the-cw.webp",
-     "square": "square/networks/the-cw.webp"
-    }
-   },
-   "showtime": {
-    "title": "Showtime",
-    "files": {
-     "landscape": "landscape/networks/showtime.webp",
-     "poster": "poster/networks/showtime.webp",
-     "square": "square/networks/showtime.webp"
-    }
-   },
-   "tnt": {
-    "title": "TNT",
-    "files": {
-     "landscape": "landscape/networks/tnt.webp",
-     "poster": "poster/networks/tnt.webp",
-     "square": "square/networks/tnt.webp"
-    }
-   },
-   "usa-network": {
-    "title": "USA Network",
-    "files": {
-     "landscape": "landscape/networks/usa-network.webp",
-     "poster": "poster/networks/usa-network.webp",
-     "square": "square/networks/usa-network.webp"
-    }
-   },
-   "comedy-central": {
-    "title": "Comedy Central",
-    "files": {
-     "landscape": "landscape/networks/comedy-central.webp",
-     "poster": "poster/networks/comedy-central.webp",
-     "square": "square/networks/comedy-central.webp"
-    }
-   },
-   "cartoon-network": {
-    "title": "Cartoon Network",
-    "files": {
-     "landscape": "landscape/networks/cartoon-network.webp",
-     "poster": "poster/networks/cartoon-network.webp",
-     "square": "square/networks/cartoon-network.webp"
-    }
-   },
-   "disney-channel": {
-    "title": "Disney Channel",
-    "files": {
-     "landscape": "landscape/networks/disney-channel.webp",
-     "poster": "poster/networks/disney-channel.webp",
-     "square": "square/networks/disney-channel.webp"
-    }
-   },
-   "bbc-one": {
-    "title": "BBC One",
-    "files": {
-     "landscape": "landscape/networks/bbc-one.webp",
-     "poster": "poster/networks/bbc-one.webp",
-     "square": "square/networks/bbc-one.webp"
-    }
-   }
-  }
- },
- "genres": {
-  "title": "Genres",
-  "folders": {
-   "action": {
-    "title": "Action",
-    "files": {
-     "landscape": "landscape/genres/action.webp",
-     "poster": "poster/genres/action.webp",
-     "square": "square/genres/action.webp"
-    }
-   },
-   "comedy": {
-    "title": "Comedy",
-    "files": {
-     "landscape": "landscape/genres/comedy.webp",
-     "poster": "poster/genres/comedy.webp",
-     "square": "square/genres/comedy.webp"
-    }
-   },
-   "drama": {
-    "title": "Drama",
-    "files": {
-     "landscape": "landscape/genres/drama.webp",
-     "poster": "poster/genres/drama.webp",
-     "square": "square/genres/drama.webp"
-    }
-   },
-   "sci-fi": {
-    "title": "Sci-Fi",
-    "files": {
-     "landscape": "landscape/genres/sci-fi.webp",
-     "poster": "poster/genres/sci-fi.webp",
-     "square": "square/genres/sci-fi.webp"
-    }
-   },
-   "horror": {
-    "title": "Horror",
-    "files": {
-     "landscape": "landscape/genres/horror.webp",
-     "poster": "poster/genres/horror.webp",
-     "square": "square/genres/horror.webp"
-    }
-   },
-   "crime": {
-    "title": "Crime",
-    "files": {
-     "landscape": "landscape/genres/crime.webp",
-     "poster": "poster/genres/crime.webp",
-     "square": "square/genres/crime.webp"
-    }
-   },
-   "fantasy": {
-    "title": "Fantasy",
-    "files": {
-     "landscape": "landscape/genres/fantasy.webp",
-     "poster": "poster/genres/fantasy.webp",
-     "square": "square/genres/fantasy.webp"
-    }
-   },
-   "mystery": {
-    "title": "Mystery",
-    "files": {
-     "landscape": "landscape/genres/mystery.webp",
-     "poster": "poster/genres/mystery.webp",
-     "square": "square/genres/mystery.webp"
-    }
-   },
-   "romance": {
-    "title": "Romance",
-    "files": {
-     "landscape": "landscape/genres/romance.webp",
-     "poster": "poster/genres/romance.webp",
-     "square": "square/genres/romance.webp"
-    }
-   },
-   "thrillers": {
-    "title": "Thrillers",
-    "files": {
-     "landscape": "landscape/genres/thrillers.webp",
-     "poster": "poster/genres/thrillers.webp",
-     "square": "square/genres/thrillers.webp"
-    }
-   },
-   "documentaries": {
-    "title": "Documentaries",
-    "files": {
-     "landscape": "landscape/genres/documentaries.webp",
-     "poster": "poster/genres/documentaries.webp",
-     "square": "square/genres/documentaries.webp"
-    }
-   },
-   "animated": {
-    "title": "Animated",
-    "files": {
-     "landscape": "landscape/genres/animated.webp",
-     "poster": "poster/genres/animated.webp",
-     "square": "square/genres/animated.webp"
-    }
-   },
-   "bollywood": {
-    "title": "Bollywood",
-    "files": {
-     "landscape": "landscape/genres/bollywood.webp"
-    }
-   },
-   "westerns": {
-    "title": "Westerns",
-    "files": {
-     "landscape": "landscape/genres/westerns.webp",
-     "poster": "poster/genres/westerns.webp",
-     "square": "square/genres/westerns.webp"
-    }
-   },
-   "sports": {
-    "title": "Sports",
-    "files": {
-     "landscape": "landscape/genres/sports.webp",
-     "poster": "poster/genres/sports.webp",
-     "square": "square/genres/sports.webp"
-    }
-   },
-   "musicals": {
-    "title": "Musicals",
-    "files": {
-     "landscape": "landscape/genres/musicals.webp",
-     "poster": "poster/genres/musicals.webp",
-     "square": "square/genres/musicals.webp"
-    }
-   },
-   "k-drama": {
-    "title": "K-Drama",
-    "files": {
-     "landscape": "landscape/genres/k-drama.webp"
-    }
-   },
-   "anime": {
-    "title": "Anime",
-    "files": {
-     "landscape": "landscape/genres/anime.webp"
-    }
-   },
-   "spy-thrillers": {
-    "title": "Spy Thrillers",
-    "files": {
-     "landscape": "landscape/genres/spy-thrillers.webp",
-     "poster": "poster/genres/spy-thrillers.webp",
-     "square": "square/genres/spy-thrillers.webp"
-    }
-   },
-   "war": {
-    "title": "War",
-    "files": {
-     "landscape": "landscape/genres/war.webp",
-     "poster": "poster/genres/war.webp",
-     "square": "square/genres/war.webp"
-    }
-   },
-   "adventure": {
-    "title": "Adventure",
-    "files": {
-     "landscape": "landscape/genres/adventure.webp",
-     "poster": "poster/genres/adventure.webp",
-     "square": "square/genres/adventure.webp"
-    }
-   },
-   "family": {
-    "title": "Family",
-    "files": {
-     "landscape": "landscape/genres/family.webp",
-     "poster": "poster/genres/family.webp",
-     "square": "square/genres/family.webp"
-    }
-   },
-   "history": {
-    "title": "History",
-    "files": {
-     "landscape": "landscape/genres/history.webp",
-     "poster": "poster/genres/history.webp",
-     "square": "square/genres/history.webp"
-    }
-   },
-   "romantic-comedy": {
-    "title": "Romantic Comedy",
-    "files": {
-     "landscape": "landscape/genres/romantic-comedy.webp",
-     "poster": "poster/genres/romantic-comedy.webp",
-     "square": "square/genres/romantic-comedy.webp"
-    }
-   },
-   "reality": {
-    "title": "Reality",
-    "files": {
-     "landscape": "landscape/genres/reality.webp",
-     "poster": "poster/genres/reality.webp",
-     "square": "square/genres/reality.webp"
-    }
-   }
-  }
- },
- "world": {
-  "title": "World",
-  "folders": {
-   "india": {
-    "title": "India",
-    "files": {
-     "landscape": "landscape/world/india.webp"
-    }
-   },
-   "japanese": {
-    "title": "Japanese",
-    "files": {
-     "landscape": "landscape/world/japanese.webp"
-    }
-   },
-   "korean": {
-    "title": "Korean",
-    "files": {
-     "landscape": "landscape/world/korean.webp"
-    }
-   },
-   "french": {
-    "title": "French",
-    "files": {
-     "landscape": "landscape/world/french.webp"
-    }
-   },
-   "spanish": {
-    "title": "Spanish",
-    "files": {
-     "landscape": "landscape/world/spanish.webp"
-    }
-   },
-   "italian": {
-    "title": "Italian",
-    "files": {
-     "landscape": "landscape/world/italian.webp"
-    }
-   },
-   "chinese": {
-    "title": "Chinese",
-    "files": {
-     "landscape": "landscape/world/chinese.webp"
-    }
-   },
-   "german": {
-    "title": "German",
-    "files": {
-     "landscape": "landscape/world/german.webp"
-    }
-   },
-   "portuguese": {
-    "title": "Portuguese",
-    "files": {
-     "landscape": "landscape/world/portuguese.webp"
-    }
-   },
-   "russian": {
-    "title": "Russian",
-    "files": {
-     "landscape": "landscape/world/russian.webp"
-    }
-   },
-   "turkish": {
-    "title": "Turkish",
-    "files": {
-     "landscape": "landscape/world/turkish.webp"
-    }
-   },
-   "thai": {
-    "title": "Thai",
-    "files": {
-     "landscape": "landscape/world/thai.webp"
-    }
-   },
-   "arabic": {
-    "title": "Arabic",
-    "files": {
-     "landscape": "landscape/world/arabic.webp"
-    }
-   }
-  }
- },
- "themes": {
-  "title": "Themes",
-  "folders": {
-   "mindfuck": {
-    "title": "Mindfuck",
-    "files": {
-     "landscape": "landscape/themes/mindfuck.webp"
-    }
-   },
-   "plot-twists": {
-    "title": "Plot Twists",
-    "files": {
-     "landscape": "landscape/themes/plot-twists.webp"
-    }
-   },
-   "heist": {
-    "title": "Heist",
-    "files": {
-     "landscape": "landscape/themes/heist.webp",
-     "poster": "poster/themes/heist.webp",
-     "square": "square/themes/heist.webp"
-    }
-   },
-   "time-travel": {
-    "title": "Time Travel",
-    "files": {
-     "landscape": "landscape/themes/time-travel.webp"
-    }
-   },
-   "superhero": {
-    "title": "Superhero",
-    "files": {
-     "landscape": "landscape/themes/superhero.webp"
-    }
-   },
-   "zombies": {
-    "title": "Zombies",
-    "files": {
-     "landscape": "landscape/themes/zombies.webp",
-     "poster": "poster/themes/zombies.webp",
-     "square": "square/themes/zombies.webp"
-    }
-   },
-   "apocalypse": {
-    "title": "Apocalypse",
-    "files": {
-     "landscape": "landscape/themes/apocalypse.webp"
-    }
-   },
-   "serial-killer": {
-    "title": "Serial Killer",
-    "files": {
-     "landscape": "landscape/themes/serial-killer.webp"
-    }
-   },
-   "whodunnit": {
-    "title": "Whodunnit",
-    "files": {
-     "landscape": "landscape/themes/whodunnit.webp"
-    }
-   },
-   "time-loop": {
-    "title": "Time Loop",
-    "files": {
-     "landscape": "landscape/themes/time-loop.webp"
-    }
-   },
-   "modern-horror": {
-    "title": "Modern Horror",
-    "files": {
-     "landscape": "landscape/themes/modern-horror.webp"
-    }
-   },
-   "horror-classics": {
-    "title": "Horror Classics",
-    "files": {
-     "landscape": "landscape/themes/horror-classics.webp"
-    }
-   },
-   "outer-space": {
-    "title": "Outer Space",
-    "files": {
-     "landscape": "landscape/themes/outer-space.webp",
-     "poster": "poster/themes/outer-space.webp",
-     "square": "square/themes/outer-space.webp"
-    }
-   },
-   "true-crime": {
-    "title": "True Crime",
-    "files": {
-     "landscape": "landscape/themes/true-crime.webp"
-    }
-   },
-   "mind-benders": {
-    "title": "Mind-Benders",
-    "files": {
-     "landscape": "landscape/themes/mind-benders.webp",
-     "poster": "poster/themes/mind-benders.webp",
-     "square": "square/themes/mind-benders.webp"
-    }
-   },
-   "time-travel-loops": {
-    "title": "Time Travel & Loops",
-    "files": {
-     "landscape": "landscape/themes/time-travel-loops.webp",
-     "poster": "poster/themes/time-travel-loops.webp",
-     "square": "square/themes/time-travel-loops.webp"
-    }
-   },
-   "superheroes": {
-    "title": "Superheroes",
-    "files": {
-     "landscape": "landscape/themes/superheroes.webp",
-     "poster": "poster/themes/superheroes.webp",
-     "square": "square/themes/superheroes.webp"
-    }
-   },
-   "apocalypse-dystopia": {
-    "title": "Apocalypse & Dystopia",
-    "files": {
-     "landscape": "landscape/themes/apocalypse-dystopia.webp",
-     "poster": "poster/themes/apocalypse-dystopia.webp",
-     "square": "square/themes/apocalypse-dystopia.webp"
-    }
-   },
-   "serial-killers-true-crime": {
-    "title": "Serial Killers & True Crime",
-    "files": {
-     "landscape": "landscape/themes/serial-killers-true-crime.webp",
-     "poster": "poster/themes/serial-killers-true-crime.webp",
-     "square": "square/themes/serial-killers-true-crime.webp"
-    }
-   },
-   "whodunnits": {
-    "title": "Whodunnits",
-    "files": {
-     "landscape": "landscape/themes/whodunnits.webp",
-     "poster": "poster/themes/whodunnits.webp",
-     "square": "square/themes/whodunnits.webp"
-    }
-   },
-   "horror-deep-cuts": {
-    "title": "Horror Deep Cuts",
-    "files": {
-     "landscape": "landscape/themes/horror-deep-cuts.webp",
-     "poster": "poster/themes/horror-deep-cuts.webp",
-     "square": "square/themes/horror-deep-cuts.webp"
-    }
-   },
-   "ai-cyber": {
-    "title": "AI & Cyber",
-    "files": {
-     "landscape": "landscape/themes/ai-cyber.webp",
-     "poster": "poster/themes/ai-cyber.webp",
-     "square": "square/themes/ai-cyber.webp"
-    }
-   },
-   "treasure-high-seas": {
-    "title": "Treasure & High Seas",
-    "files": {
-     "landscape": "landscape/themes/treasure-high-seas.webp",
-     "poster": "poster/themes/treasure-high-seas.webp",
-     "square": "square/themes/treasure-high-seas.webp"
-    }
-   },
-   "myths-dark-fantasy": {
-    "title": "Myths & Dark Fantasy",
-    "files": {
-     "landscape": "landscape/themes/myths-dark-fantasy.webp",
-     "poster": "poster/themes/myths-dark-fantasy.webp",
-     "square": "square/themes/myths-dark-fantasy.webp"
-    }
-   },
-   "tearjerkers": {
-    "title": "Tearjerkers",
-    "files": {
-     "landscape": "landscape/themes/tearjerkers.webp",
-     "poster": "poster/themes/tearjerkers.webp",
-     "square": "square/themes/tearjerkers.webp"
-    }
-   },
-   "nature-animals": {
-    "title": "Nature & Animals",
-    "files": {
-     "landscape": "landscape/themes/nature-animals.webp",
-     "poster": "poster/themes/nature-animals.webp",
-     "square": "square/themes/nature-animals.webp"
-    }
-   }
-  }
- },
- "decades": {
-  "title": "Decades",
-  "folders": {
-   "2020s": {
-    "title": "2020s",
-    "files": {
-     "landscape": "landscape/decades/2020s.webp",
-     "poster": "poster/decades/2020s.webp",
-     "square": "square/decades/2020s.webp"
-    }
-   },
-   "2010s": {
-    "title": "2010s",
-    "files": {
-     "landscape": "landscape/decades/2010s.webp",
-     "poster": "poster/decades/2010s.webp",
-     "square": "square/decades/2010s.webp"
-    }
-   },
-   "2000s": {
-    "title": "2000s",
-    "files": {
-     "landscape": "landscape/decades/2000s.webp",
-     "poster": "poster/decades/2000s.webp",
-     "square": "square/decades/2000s.webp"
-    }
-   },
-   "1990s": {
-    "title": "1990s",
-    "files": {
-     "landscape": "landscape/decades/1990s.webp",
-     "poster": "poster/decades/1990s.webp",
-     "square": "square/decades/1990s.webp"
-    }
-   },
-   "1980s": {
-    "title": "1980s",
-    "files": {
-     "landscape": "landscape/decades/1980s.webp",
-     "poster": "poster/decades/1980s.webp",
-     "square": "square/decades/1980s.webp"
-    }
-   },
-   "1970s": {
-    "title": "1970s",
-    "files": {
-     "landscape": "landscape/decades/1970s.webp",
-     "poster": "poster/decades/1970s.webp",
-     "square": "square/decades/1970s.webp"
-    }
-   },
-   "1960s": {
-    "title": "1960s",
-    "files": {
-     "landscape": "landscape/decades/1960s.webp",
-     "poster": "poster/decades/1960s.webp",
-     "square": "square/decades/1960s.webp"
-    }
-   },
-   "1950s-and-before": {
-    "title": "1950s & Before",
-    "files": {
-     "landscape": "landscape/decades/1950s-and-before.webp"
-    }
-   },
-   "1950s-before": {
-    "title": "1950s & Before",
-    "files": {
-     "landscape": "landscape/decades/1950s-before.webp",
-     "poster": "poster/decades/1950s-before.webp",
-     "square": "square/decades/1950s-before.webp"
-    }
-   }
-  }
- },
- "new-and-latest": {
-  "title": "New & Latest",
-  "folders": {
-   "in-theaters": {
-    "title": "In Theaters",
-    "files": {
-     "landscape": "landscape/new-and-latest/in-theaters.webp"
-    }
-   },
-   "upcoming-movies": {
-    "title": "Upcoming Movies",
-    "files": {
-     "landscape": "landscape/new-and-latest/upcoming-movies.webp"
-    }
-   },
-   "on-the-air": {
-    "title": "On The Air",
-    "files": {
-     "landscape": "landscape/new-and-latest/on-the-air.webp"
-    }
-   },
-   "airing-today": {
-    "title": "Airing Today",
-    "files": {
-     "landscape": "landscape/new-and-latest/airing-today.webp"
-    }
-   },
-   "digital-releases": {
-    "title": "Digital Releases",
-    "files": {
-     "landscape": "landscape/new-and-latest/digital-releases.webp"
-    }
-   },
-   "latest-releases": {
-    "title": "Latest Releases",
-    "files": {
-     "landscape": "landscape/new-and-latest/latest-releases.webp"
-    }
-   },
-   "blu-ray-releases": {
-    "title": "Blu-ray Releases",
-    "files": {
-     "landscape": "landscape/new-and-latest/blu-ray-releases.webp"
-    }
-   },
-   "airing-shows": {
-    "title": "Airing Shows",
-    "files": {
-     "landscape": "landscape/new-and-latest/airing-shows.webp"
-    }
-   },
-   "nyt-best-of-2025": {
-    "title": "NYT Best of 2025",
-    "files": {
-     "landscape": "landscape/new-and-latest/nyt-best-of-2025.webp"
-    }
-   }
-  }
- },
- "anime": {
-  "title": "Anime",
-  "folders": {
-   "top-rated": {
-    "title": "Top Rated",
-    "files": {
-     "landscape": "landscape/anime/top-rated.webp",
-     "poster": "poster/anime/top-rated.webp",
-     "square": "square/anime/top-rated.webp"
-    }
-   },
-   "latest-release": {
-    "title": "Latest Release",
-    "files": {
-     "landscape": "landscape/anime/latest-release.webp"
-    }
-   },
-   "trending": {
-    "title": "Trending",
-    "files": {
-     "landscape": "landscape/anime/trending.webp",
-     "poster": "poster/anime/trending.webp",
-     "square": "square/anime/trending.webp"
-    }
-   },
-   "most-popular": {
-    "title": "Most Popular",
-    "files": {
-     "landscape": "landscape/anime/most-popular.webp"
-    }
-   },
-   "upcoming": {
-    "title": "Upcoming",
-    "files": {
-     "landscape": "landscape/anime/upcoming.webp"
-    }
-   },
-   "airing-now": {
-    "title": "Airing Now",
-    "files": {
-     "landscape": "landscape/anime/airing-now.webp"
-    }
-   },
-   "last-season": {
-    "title": "Last Season",
-    "files": {
-     "landscape": "landscape/anime/last-season.webp"
-    }
-   },
-   "this-season": {
-    "title": "This Season",
-    "files": {
-     "landscape": "landscape/anime/this-season.webp"
-    }
-   },
-   "next-season": {
-    "title": "Next Season",
-    "files": {
-     "landscape": "landscape/anime/next-season.webp"
-    }
-   },
-   "studio-ghibli": {
-    "title": "Studio Ghibli",
-    "files": {
-     "landscape": "landscape/anime/studio-ghibli.webp"
-    }
-   },
-   "crunchyroll-top-10": {
-    "title": "Crunchyroll Top 10",
-    "files": {
-     "landscape": "landscape/anime/crunchyroll-top-10.webp"
-    }
-   },
-   "hidive": {
-    "title": "Hidive",
-    "files": {
-     "landscape": "landscape/anime/hidive.webp"
-    }
-   },
-   "new-airing": {
-    "title": "New & Airing",
-    "files": {
-     "landscape": "landscape/anime/new-airing.webp",
-     "poster": "poster/anime/new-airing.webp",
-     "square": "square/anime/new-airing.webp"
-    }
-   },
-   "seasons": {
-    "title": "Seasons",
-    "files": {
-     "landscape": "landscape/anime/seasons.webp",
-     "poster": "poster/anime/seasons.webp",
-     "square": "square/anime/seasons.webp"
-    }
-   },
-   "popular": {
-    "title": "Popular",
-    "files": {
-     "landscape": "landscape/anime/popular.webp",
-     "poster": "poster/anime/popular.webp",
-     "square": "square/anime/popular.webp"
-    }
-   },
-   "anime-movies": {
-    "title": "Anime Movies",
-    "files": {
-     "landscape": "landscape/anime/anime-movies.webp",
-     "poster": "poster/anime/anime-movies.webp",
-     "square": "square/anime/anime-movies.webp"
-    }
-   },
-   "anime-on-streaming": {
-    "title": "Anime on Streaming",
-    "files": {
-     "landscape": "landscape/anime/anime-on-streaming.webp",
-     "poster": "poster/anime/anime-on-streaming.webp",
-     "square": "square/anime/anime-on-streaming.webp"
-    }
-   }
-  }
- },
- "anime-franchises": {
-  "title": "Anime Franchises",
-  "folders": {
-   "one-piece": {
-    "title": "One Piece",
-    "files": {
-     "landscape": "landscape/anime-franchises/one-piece.webp",
-     "poster": "poster/anime-franchises/one-piece.webp",
-     "square": "square/anime-franchises/one-piece.webp"
-    }
-   },
-   "pok-mon": {
-    "title": "Pok\u00e9mon",
-    "files": {
-     "landscape": "landscape/anime-franchises/pok-mon.webp",
-     "poster": "poster/anime-franchises/pok-mon.webp",
-     "square": "square/anime-franchises/pok-mon.webp"
-    }
-   },
-   "gundam": {
-    "title": "Gundam",
-    "files": {
-     "landscape": "landscape/anime-franchises/gundam.webp",
-     "poster": "poster/anime-franchises/gundam.webp",
-     "square": "square/anime-franchises/gundam.webp"
-    }
-   },
-   "dragon-ball": {
-    "title": "Dragon Ball",
-    "files": {
-     "landscape": "landscape/anime-franchises/dragon-ball.webp",
-     "poster": "poster/anime-franchises/dragon-ball.webp",
-     "square": "square/anime-franchises/dragon-ball.webp"
-    }
-   },
-   "naruto": {
-    "title": "Naruto",
-    "files": {
-     "landscape": "landscape/anime-franchises/naruto.webp",
-     "poster": "poster/anime-franchises/naruto.webp",
-     "square": "square/anime-franchises/naruto.webp"
-    }
-   },
-   "demon-slayer": {
-    "title": "Demon Slayer",
-    "files": {
-     "landscape": "landscape/anime-franchises/demon-slayer.webp",
-     "poster": "poster/anime-franchises/demon-slayer.webp",
-     "square": "square/anime-franchises/demon-slayer.webp"
-    }
-   },
-   "evangelion": {
-    "title": "Evangelion",
-    "files": {
-     "landscape": "landscape/anime-franchises/evangelion.webp",
-     "poster": "poster/anime-franchises/evangelion.webp",
-     "square": "square/anime-franchises/evangelion.webp"
-    }
-   },
-   "ghost-in-the-shell": {
-    "title": "Ghost in the Shell",
-    "files": {
-     "landscape": "landscape/anime-franchises/ghost-in-the-shell.webp",
-     "poster": "poster/anime-franchises/ghost-in-the-shell.webp",
-     "square": "square/anime-franchises/ghost-in-the-shell.webp"
-    }
-   },
-   "attack-on-titan": {
-    "title": "Attack on Titan",
-    "files": {
-     "landscape": "landscape/anime-franchises/attack-on-titan.webp",
-     "poster": "poster/anime-franchises/attack-on-titan.webp",
-     "square": "square/anime-franchises/attack-on-titan.webp"
-    }
-   },
-   "bleach": {
-    "title": "Bleach",
-    "files": {
-     "landscape": "landscape/anime-franchises/bleach.webp",
-     "poster": "poster/anime-franchises/bleach.webp",
-     "square": "square/anime-franchises/bleach.webp"
-    }
-   }
-  }
- },
- "film-festivals": {
-  "title": "Film Festivals",
-  "folders": {
-   "festival-de-cannes": {
-    "title": "Festival de Cannes",
-    "files": {
-     "landscape": "landscape/film-festivals/festival-de-cannes.webp"
-    }
-   },
-   "venice-film-festival": {
-    "title": "Venice Film Festival",
-    "files": {
-     "landscape": "landscape/film-festivals/venice-film-festival.webp"
-    }
-   },
-   "berlinale": {
-    "title": "Berlinale",
-    "files": {
-     "landscape": "landscape/film-festivals/berlinale.webp"
-    }
-   },
-   "sundance-film-festival": {
-    "title": "Sundance Film Festival",
-    "files": {
-     "landscape": "landscape/film-festivals/sundance-film-festival.webp"
-    }
-   },
-   "locarno": {
-    "title": "Locarno",
-    "files": {
-     "landscape": "landscape/film-festivals/locarno.webp"
-    }
-   },
-   "more-festivals": {
-    "title": "More Festivals",
-    "files": {
-     "landscape": "landscape/film-festivals/more-festivals.webp"
-    }
-   }
-  }
- },
- "live-tv": {
-  "title": "Live TV",
-  "folders": {
-   "live-now": {
-    "title": "Live Now",
-    "files": {
-     "landscape": "landscape/live-tv/live-now.webp",
-     "poster": "poster/live-tv/live-now.webp",
-     "square": "square/live-tv/live-now.webp"
-    }
-   },
-   "soccer": {
-    "title": "Soccer",
-    "files": {
-     "landscape": "landscape/live-tv/soccer.webp"
-    }
-   },
-   "basketball": {
-    "title": "Basketball",
-    "files": {
-     "landscape": "landscape/live-tv/basketball.webp"
-    }
-   },
-   "american-football": {
-    "title": "American Football",
-    "files": {
-     "landscape": "landscape/live-tv/american-football.webp"
-    }
-   },
-   "upcoming": {
-    "title": "Upcoming",
-    "files": {
-     "landscape": "landscape/live-tv/upcoming.webp",
-     "poster": "poster/live-tv/upcoming.webp",
-     "square": "square/live-tv/upcoming.webp"
-    }
-   },
-   "tv-channels": {
-    "title": "TV Channels",
-    "files": {
-     "landscape": "landscape/live-tv/tv-channels.webp",
-     "poster": "poster/live-tv/tv-channels.webp",
-     "square": "square/live-tv/tv-channels.webp"
-    }
-   },
-   "live-events": {
-    "title": "Live Events",
-    "files": {
-     "landscape": "landscape/live-tv/live-events.webp",
-     "poster": "poster/live-tv/live-events.webp",
-     "square": "square/live-tv/live-events.webp"
-    }
-   },
-   "indian-tv": {
-    "title": "Indian TV",
-    "files": {
-     "landscape": "landscape/live-tv/indian-tv.webp",
-     "poster": "poster/live-tv/indian-tv.webp",
-     "square": "square/live-tv/indian-tv.webp"
-    }
-   }
-  }
- },
- "discover-anime": {
-  "title": "Discover - Anime",
-  "folders": {
-   "watchlist": {
-    "title": "Watchlist",
-    "files": {
-     "landscape": "landscape/discover-anime/watchlist.webp"
-    }
-   },
-   "upcoming": {
-    "title": "Upcoming",
-    "files": {
-     "landscape": "landscape/discover-anime/upcoming.webp"
-    }
-   },
-   "trending": {
-    "title": "Trending",
-    "files": {
-     "landscape": "landscape/discover-anime/trending.webp"
-    }
-   },
-   "popular": {
-    "title": "Popular",
-    "files": {
-     "landscape": "landscape/discover-anime/popular.webp"
-    }
-   }
-  }
- },
- "anime-studios": {
-  "title": "Anime Studios",
-  "folders": {
-   "studio-ghibli": {
-    "title": "Studio Ghibli",
-    "files": {
-     "landscape": "landscape/anime-studios/studio-ghibli.webp",
-     "poster": "poster/anime-studios/studio-ghibli.webp",
-     "square": "square/anime-studios/studio-ghibli.webp"
-    }
-   },
-   "kyoto-animation": {
-    "title": "Kyoto Animation",
-    "files": {
-     "landscape": "landscape/anime-studios/kyoto-animation.webp",
-     "poster": "poster/anime-studios/kyoto-animation.webp",
-     "square": "square/anime-studios/kyoto-animation.webp"
-    }
-   },
-   "madhouse": {
-    "title": "Madhouse",
-    "files": {
-     "landscape": "landscape/anime-studios/madhouse.webp",
-     "poster": "poster/anime-studios/madhouse.webp",
-     "square": "square/anime-studios/madhouse.webp"
-    }
-   },
-   "bones": {
-    "title": "Bones",
-    "files": {
-     "landscape": "landscape/anime-studios/bones.webp",
-     "poster": "poster/anime-studios/bones.webp",
-     "square": "square/anime-studios/bones.webp"
-    }
-   },
-   "ufotable": {
-    "title": "ufotable",
-    "files": {
-     "landscape": "landscape/anime-studios/ufotable.webp",
-     "poster": "poster/anime-studios/ufotable.webp",
-     "square": "square/anime-studios/ufotable.webp"
-    }
-   },
-   "wit-studio": {
-    "title": "WIT Studio",
-    "files": {
-     "landscape": "landscape/anime-studios/wit-studio.webp",
-     "poster": "poster/anime-studios/wit-studio.webp",
-     "square": "square/anime-studios/wit-studio.webp"
-    }
-   },
-   "mappa": {
-    "title": "MAPPA",
-    "files": {
-     "landscape": "landscape/anime-studios/mappa.webp",
-     "poster": "poster/anime-studios/mappa.webp",
-     "square": "square/anime-studios/mappa.webp"
-    }
-   },
-   "production-i-g": {
-    "title": "Production I.G",
-    "files": {
-     "landscape": "landscape/anime-studios/production-i-g.webp",
-     "poster": "poster/anime-studios/production-i-g.webp",
-     "square": "square/anime-studios/production-i-g.webp"
-    }
-   },
-   "sunrise": {
-    "title": "Sunrise",
-    "files": {
-     "landscape": "landscape/anime-studios/sunrise.webp",
-     "poster": "poster/anime-studios/sunrise.webp",
-     "square": "square/anime-studios/sunrise.webp"
-    }
-   },
-   "trigger": {
-    "title": "Trigger",
-    "files": {
-     "landscape": "landscape/anime-studios/trigger.webp",
-     "poster": "poster/anime-studios/trigger.webp",
-     "square": "square/anime-studios/trigger.webp"
-    }
-   },
-   "science-saru": {
-    "title": "Science SARU",
-    "files": {
-     "landscape": "landscape/anime-studios/science-saru.webp",
-     "poster": "poster/anime-studios/science-saru.webp",
-     "square": "square/anime-studios/science-saru.webp"
-    }
-   },
-   "cloverworks": {
-    "title": "CloverWorks",
-    "files": {
-     "landscape": "landscape/anime-studios/cloverworks.webp",
-     "poster": "poster/anime-studios/cloverworks.webp",
-     "square": "square/anime-studios/cloverworks.webp"
-    }
-   },
-   "a-1-pictures": {
-    "title": "A-1 Pictures",
-    "files": {
-     "landscape": "landscape/anime-studios/a-1-pictures.webp",
-     "poster": "poster/anime-studios/a-1-pictures.webp",
-     "square": "square/anime-studios/a-1-pictures.webp"
-    }
-   },
-   "shaft": {
-    "title": "Shaft",
-    "files": {
-     "landscape": "landscape/anime-studios/shaft.webp",
-     "poster": "poster/anime-studios/shaft.webp",
-     "square": "square/anime-studios/shaft.webp"
-    }
-   },
-   "toei-animation": {
-    "title": "Toei Animation",
-    "files": {
-     "landscape": "landscape/anime-studios/toei-animation.webp",
-     "poster": "poster/anime-studios/toei-animation.webp",
-     "square": "square/anime-studios/toei-animation.webp"
-    }
-   },
-   "pierrot": {
-    "title": "Pierrot",
-    "files": {
-     "landscape": "landscape/anime-studios/pierrot.webp",
-     "poster": "poster/anime-studios/pierrot.webp",
-     "square": "square/anime-studios/pierrot.webp"
-    }
-   },
-   "white-fox": {
-    "title": "White Fox",
-    "files": {
-     "landscape": "landscape/anime-studios/white-fox.webp",
-     "poster": "poster/anime-studios/white-fox.webp",
-     "square": "square/anime-studios/white-fox.webp"
-    }
-   },
-   "david-production": {
-    "title": "David Production",
-    "files": {
-     "landscape": "landscape/anime-studios/david-production.webp",
-     "poster": "poster/anime-studios/david-production.webp",
-     "square": "square/anime-studios/david-production.webp"
-    }
-   },
-   "orange": {
-    "title": "Orange",
-    "files": {
-     "landscape": "landscape/anime-studios/orange.webp",
-     "poster": "poster/anime-studios/orange.webp",
-     "square": "square/anime-studios/orange.webp"
-    }
-   },
-   "tms-entertainment": {
-    "title": "TMS Entertainment",
-    "files": {
-     "landscape": "landscape/anime-studios/tms-entertainment.webp",
-     "poster": "poster/anime-studios/tms-entertainment.webp",
-     "square": "square/anime-studios/tms-entertainment.webp"
-    }
-   },
-   "p-a-works": {
-    "title": "P.A. Works",
-    "files": {
-     "landscape": "landscape/anime-studios/p-a-works.webp",
-     "poster": "poster/anime-studios/p-a-works.webp",
-     "square": "square/anime-studios/p-a-works.webp"
-    }
-   },
-   "bandai-namco-pictures": {
-    "title": "Bandai Namco Pictures",
-    "files": {
-     "landscape": "landscape/anime-studios/bandai-namco-pictures.webp",
-     "poster": "poster/anime-studios/bandai-namco-pictures.webp",
-     "square": "square/anime-studios/bandai-namco-pictures.webp"
-    }
-   },
-   "gainax": {
-    "title": "Gainax",
-    "files": {
-     "landscape": "landscape/anime-studios/gainax.webp",
-     "poster": "poster/anime-studios/gainax.webp",
-     "square": "square/anime-studios/gainax.webp"
-    }
-   },
-   "studio-deen": {
-    "title": "Studio Deen",
-    "files": {
-     "landscape": "landscape/anime-studios/studio-deen.webp",
-     "poster": "poster/anime-studios/studio-deen.webp",
-     "square": "square/anime-studios/studio-deen.webp"
-    }
-   },
-   "kadokawa": {
-    "title": "Kadokawa",
-    "files": {
-     "landscape": "landscape/anime-studios/kadokawa.webp"
-    }
-   },
-   "crunchyroll": {
-    "title": "Crunchyroll",
-    "files": {
-     "landscape": "landscape/anime-studios/crunchyroll.webp"
-    }
-   },
-   "funimation": {
-    "title": "Funimation",
-    "files": {
-     "landscape": "landscape/anime-studios/funimation.webp"
-    }
-   }
-  }
- },
- "anime-by-genre": {
-  "title": "Anime by Genre",
-  "folders": {
-   "action": {
-    "title": "Action",
-    "files": {
-     "landscape": "landscape/anime-by-genre/action.webp",
-     "poster": "poster/anime-by-genre/action.webp",
-     "square": "square/anime-by-genre/action.webp"
-    }
-   },
-   "adult-cast": {
-    "title": "Adult Cast",
-    "files": {
-     "landscape": "landscape/anime-by-genre/adult-cast.webp"
-    }
-   },
-   "adventure": {
-    "title": "Adventure",
-    "files": {
-     "landscape": "landscape/anime-by-genre/adventure.webp",
-     "poster": "poster/anime-by-genre/adventure.webp",
-     "square": "square/anime-by-genre/adventure.webp"
-    }
-   },
-   "anthropomorphic": {
-    "title": "Anthropomorphic",
-    "files": {
-     "landscape": "landscape/anime-by-genre/anthropomorphic.webp"
-    }
-   },
-   "avant-garde": {
-    "title": "Avant Garde",
-    "files": {
-     "landscape": "landscape/anime-by-genre/avant-garde.webp"
-    }
-   },
-   "award-winning": {
-    "title": "Award Winning",
-    "files": {
-     "landscape": "landscape/anime-by-genre/award-winning.webp",
-     "poster": "poster/anime-by-genre/award-winning.webp",
-     "square": "square/anime-by-genre/award-winning.webp"
-    }
-   },
-   "boys-love": {
-    "title": "Boys Love",
-    "files": {
-     "landscape": "landscape/anime-by-genre/boys-love.webp"
-    }
-   },
-   "cgdct": {
-    "title": "CGDCT",
-    "files": {
-     "landscape": "landscape/anime-by-genre/cgdct.webp"
-    }
-   },
-   "childcare": {
-    "title": "Childcare",
-    "files": {
-     "landscape": "landscape/anime-by-genre/childcare.webp"
-    }
-   },
-   "combat-sports": {
-    "title": "Combat Sports",
-    "files": {
-     "landscape": "landscape/anime-by-genre/combat-sports.webp"
-    }
-   },
-   "comedy": {
-    "title": "Comedy",
-    "files": {
-     "landscape": "landscape/anime-by-genre/comedy.webp",
-     "poster": "poster/anime-by-genre/comedy.webp",
-     "square": "square/anime-by-genre/comedy.webp"
-    }
-   },
-   "crossdressing": {
-    "title": "Crossdressing",
-    "files": {
-     "landscape": "landscape/anime-by-genre/crossdressing.webp"
-    }
-   },
-   "delinquents": {
-    "title": "Delinquents",
-    "files": {
-     "landscape": "landscape/anime-by-genre/delinquents.webp"
-    }
-   },
-   "detective": {
-    "title": "Detective",
-    "files": {
-     "landscape": "landscape/anime-by-genre/detective.webp"
-    }
-   },
-   "drama": {
-    "title": "Drama",
-    "files": {
-     "landscape": "landscape/anime-by-genre/drama.webp",
-     "poster": "poster/anime-by-genre/drama.webp",
-     "square": "square/anime-by-genre/drama.webp"
-    }
-   },
-   "ecchi": {
-    "title": "Ecchi",
-    "files": {
-     "landscape": "landscape/anime-by-genre/ecchi.webp"
-    }
-   },
-   "educational": {
-    "title": "Educational",
-    "files": {
-     "landscape": "landscape/anime-by-genre/educational.webp"
-    }
-   },
-   "fantasy": {
-    "title": "Fantasy",
-    "files": {
-     "landscape": "landscape/anime-by-genre/fantasy.webp",
-     "poster": "poster/anime-by-genre/fantasy.webp",
-     "square": "square/anime-by-genre/fantasy.webp"
-    }
-   },
-   "gag-humor": {
-    "title": "Gag Humor",
-    "files": {
-     "landscape": "landscape/anime-by-genre/gag-humor.webp"
-    }
-   },
-   "girls-love": {
-    "title": "Girls Love",
-    "files": {
-     "landscape": "landscape/anime-by-genre/girls-love.webp"
-    }
-   },
-   "gore": {
-    "title": "Gore",
-    "files": {
-     "landscape": "landscape/anime-by-genre/gore.webp"
-    }
-   },
-   "gourmet": {
-    "title": "Gourmet",
-    "files": {
-     "landscape": "landscape/anime-by-genre/gourmet.webp"
-    }
-   },
-   "harem": {
-    "title": "Harem",
-    "files": {
-     "landscape": "landscape/anime-by-genre/harem.webp"
-    }
-   },
-   "high-stakes-game": {
-    "title": "High Stakes Game",
-    "files": {
-     "landscape": "landscape/anime-by-genre/high-stakes-game.webp"
-    }
-   },
-   "historical": {
-    "title": "Historical",
-    "files": {
-     "landscape": "landscape/anime-by-genre/historical.webp"
-    }
-   },
-   "horror": {
-    "title": "Horror",
-    "files": {
-     "landscape": "landscape/anime-by-genre/horror.webp",
-     "poster": "poster/anime-by-genre/horror.webp",
-     "square": "square/anime-by-genre/horror.webp"
-    }
-   },
-   "idols-female": {
-    "title": "Idols (Female)",
-    "files": {
-     "landscape": "landscape/anime-by-genre/idols-female.webp"
-    }
-   },
-   "idols-male": {
-    "title": "Idols (Male)",
-    "files": {
-     "landscape": "landscape/anime-by-genre/idols-male.webp"
-    }
-   },
-   "isekai": {
-    "title": "Isekai",
-    "files": {
-     "landscape": "landscape/anime-by-genre/isekai.webp",
-     "poster": "poster/anime-by-genre/isekai.webp",
-     "square": "square/anime-by-genre/isekai.webp"
-    }
-   },
-   "iyashikei": {
-    "title": "Iyashikei",
-    "files": {
-     "landscape": "landscape/anime-by-genre/iyashikei.webp"
-    }
-   },
-   "josei": {
-    "title": "Josei",
-    "files": {
-     "landscape": "landscape/anime-by-genre/josei.webp"
-    }
-   },
-   "kids": {
-    "title": "Kids",
-    "files": {
-     "landscape": "landscape/anime-by-genre/kids.webp"
-    }
-   },
-   "love-polygon": {
-    "title": "Love Polygon",
-    "files": {
-     "landscape": "landscape/anime-by-genre/love-polygon.webp"
-    }
-   },
-   "love-status-quo": {
-    "title": "Love Status Quo",
-    "files": {
-     "landscape": "landscape/anime-by-genre/love-status-quo.webp"
-    }
-   },
-   "magical-sex-shift": {
-    "title": "Magical Sex Shift",
-    "files": {
-     "landscape": "landscape/anime-by-genre/magical-sex-shift.webp"
-    }
-   },
-   "mahou-shoujo": {
-    "title": "Mahou Shoujo",
-    "files": {
-     "landscape": "landscape/anime-by-genre/mahou-shoujo.webp"
-    }
-   },
-   "martial-arts": {
-    "title": "Martial Arts",
-    "files": {
-     "landscape": "landscape/anime-by-genre/martial-arts.webp"
-    }
-   },
-   "mecha": {
-    "title": "Mecha",
-    "files": {
-     "landscape": "landscape/anime-by-genre/mecha.webp",
-     "poster": "poster/anime-by-genre/mecha.webp",
-     "square": "square/anime-by-genre/mecha.webp"
-    }
-   },
-   "medical": {
-    "title": "Medical",
-    "files": {
-     "landscape": "landscape/anime-by-genre/medical.webp"
-    }
-   },
-   "military": {
-    "title": "Military",
-    "files": {
-     "landscape": "landscape/anime-by-genre/military.webp",
-     "poster": "poster/anime-by-genre/military.webp",
-     "square": "square/anime-by-genre/military.webp"
-    }
-   },
-   "music": {
-    "title": "Music",
-    "files": {
-     "landscape": "landscape/anime-by-genre/music.webp"
-    }
-   },
-   "mystery": {
-    "title": "Mystery",
-    "files": {
-     "landscape": "landscape/anime-by-genre/mystery.webp",
-     "poster": "poster/anime-by-genre/mystery.webp",
-     "square": "square/anime-by-genre/mystery.webp"
-    }
-   },
-   "mythology": {
-    "title": "Mythology",
-    "files": {
-     "landscape": "landscape/anime-by-genre/mythology.webp"
-    }
-   },
-   "organized-crime": {
-    "title": "Organized Crime",
-    "files": {
-     "landscape": "landscape/anime-by-genre/organized-crime.webp"
-    }
-   },
-   "otaku-culture": {
-    "title": "Otaku Culture",
-    "files": {
-     "landscape": "landscape/anime-by-genre/otaku-culture.webp"
-    }
-   },
-   "parody": {
-    "title": "Parody",
-    "files": {
-     "landscape": "landscape/anime-by-genre/parody.webp"
-    }
-   },
-   "performing-arts": {
-    "title": "Performing Arts",
-    "files": {
-     "landscape": "landscape/anime-by-genre/performing-arts.webp"
-    }
-   },
-   "pets": {
-    "title": "Pets",
-    "files": {
-     "landscape": "landscape/anime-by-genre/pets.webp"
-    }
-   },
-   "psychological": {
-    "title": "Psychological",
-    "files": {
-     "landscape": "landscape/anime-by-genre/psychological.webp",
-     "poster": "poster/anime-by-genre/psychological.webp",
-     "square": "square/anime-by-genre/psychological.webp"
-    }
-   },
-   "racing": {
-    "title": "Racing",
-    "files": {
-     "landscape": "landscape/anime-by-genre/racing.webp"
-    }
-   },
-   "reincarnation": {
-    "title": "Reincarnation",
-    "files": {
-     "landscape": "landscape/anime-by-genre/reincarnation.webp"
-    }
-   },
-   "reverse-harem": {
-    "title": "Reverse Harem",
-    "files": {
-     "landscape": "landscape/anime-by-genre/reverse-harem.webp"
-    }
-   },
-   "romance": {
-    "title": "Romance",
-    "files": {
-     "landscape": "landscape/anime-by-genre/romance.webp",
-     "poster": "poster/anime-by-genre/romance.webp",
-     "square": "square/anime-by-genre/romance.webp"
-    }
-   },
-   "samurai": {
-    "title": "Samurai",
-    "files": {
-     "landscape": "landscape/anime-by-genre/samurai.webp"
-    }
-   },
-   "school": {
-    "title": "School",
-    "files": {
-     "landscape": "landscape/anime-by-genre/school.webp",
-     "poster": "poster/anime-by-genre/school.webp",
-     "square": "square/anime-by-genre/school.webp"
-    }
-   },
-   "sci-fi": {
-    "title": "Sci-Fi",
-    "files": {
-     "landscape": "landscape/anime-by-genre/sci-fi.webp",
-     "poster": "poster/anime-by-genre/sci-fi.webp",
-     "square": "square/anime-by-genre/sci-fi.webp"
-    }
-   },
-   "seinen": {
-    "title": "Seinen",
-    "files": {
-     "landscape": "landscape/anime-by-genre/seinen.webp",
-     "poster": "poster/anime-by-genre/seinen.webp",
-     "square": "square/anime-by-genre/seinen.webp"
-    }
-   },
-   "shoujo": {
-    "title": "Shoujo",
-    "files": {
-     "landscape": "landscape/anime-by-genre/shoujo.webp"
-    }
-   },
-   "shounen": {
-    "title": "Shounen",
-    "files": {
-     "landscape": "landscape/anime-by-genre/shounen.webp",
-     "poster": "poster/anime-by-genre/shounen.webp",
-     "square": "square/anime-by-genre/shounen.webp"
-    }
-   },
-   "showbiz": {
-    "title": "Showbiz",
-    "files": {
-     "landscape": "landscape/anime-by-genre/showbiz.webp"
-    }
-   },
-   "slice-of-life": {
-    "title": "Slice of Life",
-    "files": {
-     "landscape": "landscape/anime-by-genre/slice-of-life.webp",
-     "poster": "poster/anime-by-genre/slice-of-life.webp",
-     "square": "square/anime-by-genre/slice-of-life.webp"
-    }
-   },
-   "space": {
-    "title": "Space",
-    "files": {
-     "landscape": "landscape/anime-by-genre/space.webp"
-    }
-   },
-   "sports": {
-    "title": "Sports",
-    "files": {
-     "landscape": "landscape/anime-by-genre/sports.webp",
-     "poster": "poster/anime-by-genre/sports.webp",
-     "square": "square/anime-by-genre/sports.webp"
-    }
-   },
-   "strategy-game": {
-    "title": "Strategy Game",
-    "files": {
-     "landscape": "landscape/anime-by-genre/strategy-game.webp"
-    }
-   },
-   "super-power": {
-    "title": "Super Power",
-    "files": {
-     "landscape": "landscape/anime-by-genre/super-power.webp"
-    }
-   },
-   "supernatural": {
-    "title": "Supernatural",
-    "files": {
-     "landscape": "landscape/anime-by-genre/supernatural.webp",
-     "poster": "poster/anime-by-genre/supernatural.webp",
-     "square": "square/anime-by-genre/supernatural.webp"
-    }
-   },
-   "survival": {
-    "title": "Survival",
-    "files": {
-     "landscape": "landscape/anime-by-genre/survival.webp"
-    }
-   },
-   "suspense": {
-    "title": "Suspense",
-    "files": {
-     "landscape": "landscape/anime-by-genre/suspense.webp",
-     "poster": "poster/anime-by-genre/suspense.webp",
-     "square": "square/anime-by-genre/suspense.webp"
-    }
-   },
-   "team-sports": {
-    "title": "Team Sports",
-    "files": {
-     "landscape": "landscape/anime-by-genre/team-sports.webp"
-    }
-   },
-   "time-travel": {
-    "title": "Time Travel",
-    "files": {
-     "landscape": "landscape/anime-by-genre/time-travel.webp"
-    }
-   },
-   "urban-fantasy": {
-    "title": "Urban Fantasy",
-    "files": {
-     "landscape": "landscape/anime-by-genre/urban-fantasy.webp"
-    }
-   },
-   "vampire": {
-    "title": "Vampire",
-    "files": {
-     "landscape": "landscape/anime-by-genre/vampire.webp"
-    }
-   },
-   "video-game": {
-    "title": "Video Game",
-    "files": {
-     "landscape": "landscape/anime-by-genre/video-game.webp"
-    }
-   },
-   "villainess": {
-    "title": "Villainess",
-    "files": {
-     "landscape": "landscape/anime-by-genre/villainess.webp"
-    }
-   },
-   "visual-arts": {
-    "title": "Visual Arts",
-    "files": {
-     "landscape": "landscape/anime-by-genre/visual-arts.webp"
-    }
-   },
-   "workplace": {
-    "title": "Workplace",
-    "files": {
-     "landscape": "landscape/anime-by-genre/workplace.webp"
-    }
-   },
-   "music-idols": {
-    "title": "Music & Idols",
-    "files": {
-     "landscape": "landscape/anime-by-genre/music-idols.webp",
-     "poster": "poster/anime-by-genre/music-idols.webp",
-     "square": "square/anime-by-genre/music-idols.webp"
-    }
-   },
-   "historical-samurai": {
-    "title": "Historical & Samurai",
-    "files": {
-     "landscape": "landscape/anime-by-genre/historical-samurai.webp",
-     "poster": "poster/anime-by-genre/historical-samurai.webp",
-     "square": "square/anime-by-genre/historical-samurai.webp"
-    }
-   },
-   "shoujo-josei": {
-    "title": "Shoujo & Josei",
-    "files": {
-     "landscape": "landscape/anime-by-genre/shoujo-josei.webp",
-     "poster": "poster/anime-by-genre/shoujo-josei.webp",
-     "square": "square/anime-by-genre/shoujo-josei.webp"
-    }
-   }
-  }
- },
- "anime-by-decade": {
-  "title": "Anime by Decade",
-  "folders": {
-   "1980s": {
-    "title": "1980s",
-    "files": {
-     "landscape": "landscape/anime-by-decade/1980s.webp",
-     "poster": "poster/anime-by-decade/1980s.webp",
-     "square": "square/anime-by-decade/1980s.webp"
-    }
-   },
-   "1990s": {
-    "title": "1990s",
-    "files": {
-     "landscape": "landscape/anime-by-decade/1990s.webp",
-     "poster": "poster/anime-by-decade/1990s.webp",
-     "square": "square/anime-by-decade/1990s.webp"
-    }
-   },
-   "2000s": {
-    "title": "2000s",
-    "files": {
-     "landscape": "landscape/anime-by-decade/2000s.webp",
-     "poster": "poster/anime-by-decade/2000s.webp",
-     "square": "square/anime-by-decade/2000s.webp"
-    }
-   },
-   "2010s": {
-    "title": "2010s",
-    "files": {
-     "landscape": "landscape/anime-by-decade/2010s.webp",
-     "poster": "poster/anime-by-decade/2010s.webp",
-     "square": "square/anime-by-decade/2010s.webp"
-    }
-   },
-   "2020s": {
-    "title": "2020s",
-    "files": {
-     "landscape": "landscape/anime-by-decade/2020s.webp",
-     "poster": "poster/anime-by-decade/2020s.webp",
-     "square": "square/anime-by-decade/2020s.webp"
-    }
-   }
-  }
- },
- "awards": {
-  "title": "Awards",
-  "folders": {
-   "academy-awards": {
-    "title": "Academy Awards",
-    "files": {
-     "landscape": "landscape/awards/academy-awards.webp"
-    }
-   },
-   "golden-globes": {
-    "title": "Golden Globes",
-    "files": {
-     "landscape": "landscape/awards/golden-globes.webp"
-    }
-   },
-   "festival-de-cannes": {
-    "title": "Festival de Cannes",
-    "files": {
-     "landscape": "landscape/awards/festival-de-cannes.webp"
-    }
-   },
-   "bafta-awards": {
-    "title": "BAFTA Awards",
-    "files": {
-     "landscape": "landscape/awards/bafta-awards.webp"
-    }
-   },
-   "primetime-emmy-awards": {
-    "title": "Primetime Emmy Awards",
-    "files": {
-     "landscape": "landscape/awards/primetime-emmy-awards.webp"
-    }
-   },
-   "venice-film-festival": {
-    "title": "Venice Film Festival",
-    "files": {
-     "landscape": "landscape/awards/venice-film-festival.webp"
-    }
-   },
-   "berlinale": {
-    "title": "Berlinale",
-    "files": {
-     "landscape": "landscape/awards/berlinale.webp"
-    }
-   }
-  }
- },
- "canon-and-best-of": {
-  "title": "Canon & Best-Of",
-  "folders": {
-   "imdb-top-250-movies": {
-    "title": "IMDb Top 250 Movies",
-    "files": {
-     "landscape": "landscape/canon-and-best-of/imdb-top-250-movies.webp"
-    }
-   },
-   "imdb-top-250-shows": {
-    "title": "IMDb Top 250 Shows",
-    "files": {
-     "landscape": "landscape/canon-and-best-of/imdb-top-250-shows.webp"
-    }
-   },
-   "letterboxd-top-250": {
-    "title": "Letterboxd Top 250",
-    "files": {
-     "landscape": "landscape/canon-and-best-of/letterboxd-top-250.webp"
-    }
-   },
-   "1001-movies": {
-    "title": "1001 Movies",
-    "files": {
-     "landscape": "landscape/canon-and-best-of/1001-movies.webp"
-    }
-   },
-   "best-movies-of-2024": {
-    "title": "Best Movies of 2024",
-    "files": {
-     "landscape": "landscape/canon-and-best-of/best-movies-of-2024.webp"
-    }
-   },
-   "best-movies-of-2025": {
-    "title": "Best Movies of 2025",
-    "files": {
-     "landscape": "landscape/canon-and-best-of/best-movies-of-2025.webp"
-    }
-   },
-   "best-shows-of-2025": {
-    "title": "Best Shows of 2025",
-    "files": {
-     "landscape": "landscape/canon-and-best-of/best-shows-of-2025.webp"
-    }
-   }
-  }
- },
- "directors": {
-  "title": "Directors",
-  "folders": {
-   "quentin-tarantino": {
-    "title": "Quentin Tarantino",
-    "files": {
-     "landscape": "landscape/directors/quentin-tarantino.webp",
-     "poster": "poster/directors/quentin-tarantino.webp",
-     "square": "square/directors/quentin-tarantino.webp"
-    }
-   },
-   "christopher-nolan": {
-    "title": "Christopher Nolan",
-    "files": {
-     "landscape": "landscape/directors/christopher-nolan.webp",
-     "poster": "poster/directors/christopher-nolan.webp",
-     "square": "square/directors/christopher-nolan.webp"
-    }
-   },
-   "steven-spielberg": {
-    "title": "Steven Spielberg",
-    "files": {
-     "landscape": "landscape/directors/steven-spielberg.webp",
-     "poster": "poster/directors/steven-spielberg.webp",
-     "square": "square/directors/steven-spielberg.webp"
-    }
-   },
-   "martin-scorsese": {
-    "title": "Martin Scorsese",
-    "files": {
-     "landscape": "landscape/directors/martin-scorsese.webp",
-     "poster": "poster/directors/martin-scorsese.webp",
-     "square": "square/directors/martin-scorsese.webp"
-    }
-   },
-   "david-fincher": {
-    "title": "David Fincher",
-    "files": {
-     "landscape": "landscape/directors/david-fincher.webp",
-     "poster": "poster/directors/david-fincher.webp",
-     "square": "square/directors/david-fincher.webp"
-    }
-   },
-   "denis-villeneuve": {
-    "title": "Denis Villeneuve",
-    "files": {
-     "landscape": "landscape/directors/denis-villeneuve.webp",
-     "poster": "poster/directors/denis-villeneuve.webp",
-     "square": "square/directors/denis-villeneuve.webp"
-    }
-   },
-   "stanley-kubrick": {
-    "title": "Stanley Kubrick",
-    "files": {
-     "landscape": "landscape/directors/stanley-kubrick.webp",
-     "poster": "poster/directors/stanley-kubrick.webp",
-     "square": "square/directors/stanley-kubrick.webp"
-    }
-   },
-   "alfred-hitchcock": {
-    "title": "Alfred Hitchcock",
-    "files": {
-     "landscape": "landscape/directors/alfred-hitchcock.webp",
-     "poster": "poster/directors/alfred-hitchcock.webp",
-     "square": "square/directors/alfred-hitchcock.webp"
-    }
-   },
-   "wes-anderson": {
-    "title": "Wes Anderson",
-    "files": {
-     "landscape": "landscape/directors/wes-anderson.webp",
-     "poster": "poster/directors/wes-anderson.webp",
-     "square": "square/directors/wes-anderson.webp"
-    }
-   },
-   "tim-burton": {
-    "title": "Tim Burton",
-    "files": {
-     "landscape": "landscape/directors/tim-burton.webp",
-     "poster": "poster/directors/tim-burton.webp",
-     "square": "square/directors/tim-burton.webp"
-    }
-   },
-   "coen-brothers": {
-    "title": "Coen Brothers",
-    "files": {
-     "landscape": "landscape/directors/coen-brothers.webp",
-     "poster": "poster/directors/coen-brothers.webp",
-     "square": "square/directors/coen-brothers.webp"
-    }
-   },
-   "guillermo-del-toro": {
-    "title": "Guillermo del Toro",
-    "files": {
-     "landscape": "landscape/directors/guillermo-del-toro.webp",
-     "poster": "poster/directors/guillermo-del-toro.webp",
-     "square": "square/directors/guillermo-del-toro.webp"
-    }
-   },
-   "paul-thomas-anderson": {
-    "title": "Paul Thomas Anderson",
-    "files": {
-     "landscape": "landscape/directors/paul-thomas-anderson.webp",
-     "poster": "poster/directors/paul-thomas-anderson.webp",
-     "square": "square/directors/paul-thomas-anderson.webp"
-    }
-   },
-   "john-carpenter": {
-    "title": "John Carpenter",
-    "files": {
-     "landscape": "landscape/directors/john-carpenter.webp",
-     "poster": "poster/directors/john-carpenter.webp",
-     "square": "square/directors/john-carpenter.webp"
-    }
-   },
-   "brian-de-palma": {
-    "title": "Brian De Palma",
-    "files": {
-     "landscape": "landscape/directors/brian-de-palma.webp",
-     "poster": "poster/directors/brian-de-palma.webp",
-     "square": "square/directors/brian-de-palma.webp"
-    }
-   }
-  }
- },
- "actors": {
-  "title": "Actors",
-  "folders": {
-   "tom-hanks": {
-    "title": "Tom Hanks",
-    "files": {
-     "landscape": "landscape/actors/tom-hanks.webp",
-     "poster": "poster/actors/tom-hanks.webp",
-     "square": "square/actors/tom-hanks.webp"
-    }
-   },
-   "leonardo-dicaprio": {
-    "title": "Leonardo DiCaprio",
-    "files": {
-     "landscape": "landscape/actors/leonardo-dicaprio.webp",
-     "poster": "poster/actors/leonardo-dicaprio.webp",
-     "square": "square/actors/leonardo-dicaprio.webp"
-    }
-   },
-   "denzel-washington": {
-    "title": "Denzel Washington",
-    "files": {
-     "landscape": "landscape/actors/denzel-washington.webp",
-     "poster": "poster/actors/denzel-washington.webp",
-     "square": "square/actors/denzel-washington.webp"
-    }
-   },
-   "brad-pitt": {
-    "title": "Brad Pitt",
-    "files": {
-     "landscape": "landscape/actors/brad-pitt.webp",
-     "poster": "poster/actors/brad-pitt.webp",
-     "square": "square/actors/brad-pitt.webp"
-    }
-   },
-   "tom-cruise": {
-    "title": "Tom Cruise",
-    "files": {
-     "landscape": "landscape/actors/tom-cruise.webp",
-     "poster": "poster/actors/tom-cruise.webp",
-     "square": "square/actors/tom-cruise.webp"
-    }
-   },
-   "robert-de-niro": {
-    "title": "Robert De Niro",
-    "files": {
-     "landscape": "landscape/actors/robert-de-niro.webp",
-     "poster": "poster/actors/robert-de-niro.webp",
-     "square": "square/actors/robert-de-niro.webp"
-    }
-   },
-   "adam-sandler": {
-    "title": "Adam Sandler",
-    "files": {
-     "landscape": "landscape/actors/adam-sandler.webp",
-     "poster": "poster/actors/adam-sandler.webp",
-     "square": "square/actors/adam-sandler.webp"
-    }
-   },
-   "angelina-jolie": {
-    "title": "Angelina Jolie",
-    "files": {
-     "landscape": "landscape/actors/angelina-jolie.webp",
-     "poster": "poster/actors/angelina-jolie.webp",
-     "square": "square/actors/angelina-jolie.webp"
-    }
-   },
-   "christian-bale": {
-    "title": "Christian Bale",
-    "files": {
-     "landscape": "landscape/actors/christian-bale.webp",
-     "poster": "poster/actors/christian-bale.webp",
-     "square": "square/actors/christian-bale.webp"
-    }
-   },
-   "clint-eastwood": {
-    "title": "Clint Eastwood",
-    "files": {
-     "landscape": "landscape/actors/clint-eastwood.webp",
-     "poster": "poster/actors/clint-eastwood.webp",
-     "square": "square/actors/clint-eastwood.webp"
-    }
-   },
-   "jim-carrey": {
-    "title": "Jim Carrey",
-    "files": {
-     "landscape": "landscape/actors/jim-carrey.webp",
-     "poster": "poster/actors/jim-carrey.webp",
-     "square": "square/actors/jim-carrey.webp"
-    }
-   },
-   "johnny-depp": {
-    "title": "Johnny Depp",
-    "files": {
-     "landscape": "landscape/actors/johnny-depp.webp",
-     "poster": "poster/actors/johnny-depp.webp",
-     "square": "square/actors/johnny-depp.webp"
-    }
-   },
-   "margot-robbie": {
-    "title": "Margot Robbie",
-    "files": {
-     "landscape": "landscape/actors/margot-robbie.webp",
-     "poster": "poster/actors/margot-robbie.webp",
-     "square": "square/actors/margot-robbie.webp"
-    }
-   },
-   "matt-damon": {
-    "title": "Matt Damon",
-    "files": {
-     "landscape": "landscape/actors/matt-damon.webp",
-     "poster": "poster/actors/matt-damon.webp",
-     "square": "square/actors/matt-damon.webp"
-    }
-   },
-   "morgan-freeman": {
-    "title": "Morgan Freeman",
-    "files": {
-     "landscape": "landscape/actors/morgan-freeman.webp",
-     "poster": "poster/actors/morgan-freeman.webp",
-     "square": "square/actors/morgan-freeman.webp"
-    }
-   },
-   "robert-downey-jr": {
-    "title": "Robert Downey Jr",
-    "files": {
-     "landscape": "landscape/actors/robert-downey-jr.webp",
-     "poster": "poster/actors/robert-downey-jr.webp",
-     "square": "square/actors/robert-downey-jr.webp"
-    }
-   },
-   "ryan-gosling": {
-    "title": "Ryan Gosling",
-    "files": {
-     "landscape": "landscape/actors/ryan-gosling.webp",
-     "poster": "poster/actors/ryan-gosling.webp",
-     "square": "square/actors/ryan-gosling.webp"
-    }
-   },
-   "ryan-reynolds": {
-    "title": "Ryan Reynolds",
-    "files": {
-     "landscape": "landscape/actors/ryan-reynolds.webp",
-     "poster": "poster/actors/ryan-reynolds.webp",
-     "square": "square/actors/ryan-reynolds.webp"
-    }
-   },
-   "seth-rogen": {
-    "title": "Seth Rogen",
-    "files": {
-     "landscape": "landscape/actors/seth-rogen.webp",
-     "poster": "poster/actors/seth-rogen.webp",
-     "square": "square/actors/seth-rogen.webp"
-    }
-   },
-   "will-ferrell": {
-    "title": "Will Ferrell",
-    "files": {
-     "landscape": "landscape/actors/will-ferrell.webp",
-     "poster": "poster/actors/will-ferrell.webp",
-     "square": "square/actors/will-ferrell.webp"
-    }
-   },
-   "will-smith": {
-    "title": "Will Smith",
-    "files": {
-     "landscape": "landscape/actors/will-smith.webp",
-     "poster": "poster/actors/will-smith.webp",
-     "square": "square/actors/will-smith.webp"
-    }
-   },
-   "zendaya": {
-    "title": "Zendaya",
-    "files": {
-     "landscape": "landscape/actors/zendaya.webp",
-     "poster": "poster/actors/zendaya.webp",
-     "square": "square/actors/zendaya.webp"
-    }
-   },
-   "tom-holland": {
-    "title": "Tom Holland",
-    "files": {
-     "landscape": "landscape/actors/tom-holland.webp",
-     "poster": "poster/actors/tom-holland.webp",
-     "square": "square/actors/tom-holland.webp"
-    }
-   },
-   "jenna-ortega": {
-    "title": "Jenna Ortega",
-    "files": {
-     "landscape": "landscape/actors/jenna-ortega.webp",
-     "poster": "poster/actors/jenna-ortega.webp",
-     "square": "square/actors/jenna-ortega.webp"
-    }
-   },
-   "dwayne-johnson": {
-    "title": "Dwayne Johnson",
-    "files": {
-     "landscape": "landscape/actors/dwayne-johnson.webp",
-     "poster": "poster/actors/dwayne-johnson.webp",
-     "square": "square/actors/dwayne-johnson.webp"
-    }
-   },
-   "sydney-sweeney": {
-    "title": "Sydney Sweeney",
-    "files": {
-     "landscape": "landscape/actors/sydney-sweeney.webp",
-     "poster": "poster/actors/sydney-sweeney.webp",
-     "square": "square/actors/sydney-sweeney.webp"
-    }
-   },
-   "timoth-e-chalamet": {
-    "title": "Timoth\u00e9e Chalamet",
-    "files": {
-     "landscape": "landscape/actors/timoth-e-chalamet.webp",
-     "poster": "poster/actors/timoth-e-chalamet.webp",
-     "square": "square/actors/timoth-e-chalamet.webp"
-    }
-   },
-   "emma-stone": {
-    "title": "Emma Stone",
-    "files": {
-     "landscape": "landscape/actors/emma-stone.webp",
-     "poster": "poster/actors/emma-stone.webp",
-     "square": "square/actors/emma-stone.webp"
-    }
-   },
-   "florence-pugh": {
-    "title": "Florence Pugh",
-    "files": {
-     "landscape": "landscape/actors/florence-pugh.webp",
-     "poster": "poster/actors/florence-pugh.webp",
-     "square": "square/actors/florence-pugh.webp"
-    }
-   },
-   "harrison-ford": {
-    "title": "Harrison Ford",
-    "files": {
-     "landscape": "landscape/actors/harrison-ford.webp",
-     "poster": "poster/actors/harrison-ford.webp",
-     "square": "square/actors/harrison-ford.webp"
-    }
-   },
-   "meryl-streep": {
-    "title": "Meryl Streep",
-    "files": {
-     "landscape": "landscape/actors/meryl-streep.webp",
-     "poster": "poster/actors/meryl-streep.webp",
-     "square": "square/actors/meryl-streep.webp"
-    }
-   },
-   "samuel-l-jackson": {
-    "title": "Samuel L. Jackson",
-    "files": {
-     "landscape": "landscape/actors/samuel-l-jackson.webp",
-     "poster": "poster/actors/samuel-l-jackson.webp",
-     "square": "square/actors/samuel-l-jackson.webp"
-    }
-   },
-   "nicole-kidman": {
-    "title": "Nicole Kidman",
-    "files": {
-     "landscape": "landscape/actors/nicole-kidman.webp",
-     "poster": "poster/actors/nicole-kidman.webp",
-     "square": "square/actors/nicole-kidman.webp"
-    }
-   }
-  }
- },
- "film-collections": {
-  "title": "Film Collections",
-  "folders": {
-   "marvel-cinematic-universe": {
-    "title": "Marvel Cinematic Universe",
-    "files": {
-     "landscape": "landscape/film-collections/marvel-cinematic-universe.webp"
-    }
-   },
-   "harry-potter": {
-    "title": "Harry Potter",
-    "files": {
-     "landscape": "landscape/film-collections/harry-potter.webp"
-    }
-   },
-   "lord-of-the-rings": {
-    "title": "Lord of the Rings",
-    "files": {
-     "landscape": "landscape/film-collections/lord-of-the-rings.webp"
-    }
-   },
-   "star-wars": {
-    "title": "Star Wars",
-    "files": {
-     "landscape": "landscape/film-collections/star-wars.webp"
-    }
-   },
-   "the-hobbit": {
-    "title": "The Hobbit",
-    "files": {
-     "landscape": "landscape/film-collections/the-hobbit.webp"
-    }
-   },
-   "james-bond": {
-    "title": "James Bond",
-    "files": {
-     "landscape": "landscape/film-collections/james-bond.webp"
-    }
-   },
-   "mission-impossible": {
-    "title": "Mission Impossible",
-    "files": {
-     "landscape": "landscape/film-collections/mission-impossible.webp"
-    }
-   },
-   "indiana-jones": {
-    "title": "Indiana Jones",
-    "files": {
-     "landscape": "landscape/film-collections/indiana-jones.webp"
-    }
-   },
-   "jurassic-park": {
-    "title": "Jurassic Park",
-    "files": {
-     "landscape": "landscape/film-collections/jurassic-park.webp"
-    }
-   },
-   "fast-and-furious": {
-    "title": "Fast & Furious",
-    "files": {
-     "landscape": "landscape/film-collections/fast-and-furious.webp"
-    }
-   },
-   "john-wick": {
-    "title": "John Wick",
-    "files": {
-     "landscape": "landscape/film-collections/john-wick.webp"
-    }
-   },
-   "the-matrix": {
-    "title": "The Matrix",
-    "files": {
-     "landscape": "landscape/film-collections/the-matrix.webp"
-    }
-   },
-   "spider-man": {
-    "title": "Spider-Man",
-    "files": {
-     "landscape": "landscape/film-collections/spider-man.webp"
-    }
-   },
-   "superman": {
-    "title": "Superman",
-    "files": {
-     "landscape": "landscape/film-collections/superman.webp"
-    }
-   },
-   "batman": {
-    "title": "Batman",
-    "files": {
-     "landscape": "landscape/film-collections/batman.webp"
-    }
-   },
-   "star-trek": {
-    "title": "Star Trek",
-    "files": {
-     "landscape": "landscape/film-collections/star-trek.webp"
-    }
-   },
-   "alien": {
-    "title": "Alien",
-    "files": {
-     "landscape": "landscape/film-collections/alien.webp"
-    }
-   },
-   "terminator": {
-    "title": "Terminator",
-    "files": {
-     "landscape": "landscape/film-collections/terminator.webp"
-    }
-   },
-   "dune": {
-    "title": "Dune",
-    "files": {
-     "landscape": "landscape/film-collections/dune.webp"
-    }
-   },
-   "avatar": {
-    "title": "Avatar",
-    "files": {
-     "landscape": "landscape/film-collections/avatar.webp"
-    }
-   }
-  }
- },
- "tv-collections": {
-  "title": "TV Collections",
-  "folders": {
-   "yellowstone-universe": {
-    "title": "Yellowstone Universe",
-    "files": {
-     "landscape": "landscape/tv-collections/yellowstone-universe.webp"
-    }
-   },
-   "walking-dead-universe": {
-    "title": "Walking Dead Universe",
-    "files": {
-     "landscape": "landscape/tv-collections/walking-dead-universe.webp"
-    }
-   },
-   "star-wars-tv": {
-    "title": "Star Wars TV",
-    "files": {
-     "landscape": "landscape/tv-collections/star-wars-tv.webp"
-    }
-   },
-   "marvel-tv": {
-    "title": "Marvel TV",
-    "files": {
-     "landscape": "landscape/tv-collections/marvel-tv.webp"
-    }
-   },
-   "star-trek-tv": {
-    "title": "Star Trek TV",
-    "files": {
-     "landscape": "landscape/tv-collections/star-trek-tv.webp"
-    }
-   }
-  }
- },
- "runtime": {
-  "title": "Runtime",
-  "folders": {
-   "short-under-90-min": {
-    "title": "Short (Under 90 min)",
-    "files": {
-     "landscape": "landscape/runtime/short-under-90-min.webp"
-    }
-   },
-   "standard-90-120-min": {
-    "title": "Standard (90-120 min)",
-    "files": {
-     "landscape": "landscape/runtime/standard-90-120-min.webp"
-    }
-   },
-   "long-2-2-5-hrs": {
-    "title": "Long (2-2.5 hrs)",
-    "files": {
-     "landscape": "landscape/runtime/long-2-2-5-hrs.webp",
-     "poster": "poster/runtime/long-2-2-5-hrs.webp",
-     "square": "square/runtime/long-2-2-5-hrs.webp"
-    }
-   },
-   "epic-150-min-plus": {
-    "title": "Epic (150 min+)",
-    "files": {
-     "landscape": "landscape/runtime/epic-150-min-plus.webp"
-    }
-   },
-   "under-90-minutes": {
-    "title": "Under 90 Minutes",
-    "files": {
-     "landscape": "landscape/runtime/under-90-minutes.webp",
-     "poster": "poster/runtime/under-90-minutes.webp",
-     "square": "square/runtime/under-90-minutes.webp"
-    }
-   },
-   "epic-150-min": {
-    "title": "Epic (150 min+)",
-    "files": {
-     "landscape": "landscape/runtime/epic-150-min.webp",
-     "poster": "poster/runtime/epic-150-min.webp",
-     "square": "square/runtime/epic-150-min.webp"
-    }
-   }
-  }
- },
- "kids": {
-  "title": "Kids",
-  "folders": {
-   "family-movies": {
-    "title": "Family Movies",
-    "files": {
-     "landscape": "landscape/kids/family-movies.webp"
-    }
-   },
-   "family-series": {
-    "title": "Family Series",
-    "files": {
-     "landscape": "landscape/kids/family-series.webp"
-    }
-   },
-   "disney-kids": {
-    "title": "Disney Kids",
-    "files": {
-     "landscape": "landscape/kids/disney-kids.webp"
-    }
-   },
-   "animated-series": {
-    "title": "Animated Series",
-    "files": {
-     "landscape": "landscape/kids/animated-series.webp"
-    }
-   },
-   "trending-kids-movies": {
-    "title": "Trending Kids Movies",
-    "files": {
-     "landscape": "landscape/kids/trending-kids-movies.webp"
-    }
-   },
-   "trending-kids-series": {
-    "title": "Trending Kids Series",
-    "files": {
-     "landscape": "landscape/kids/trending-kids-series.webp"
-    }
-   },
-   "nickelodeon": {
-    "title": "Nickelodeon",
-    "files": {
-     "landscape": "landscape/kids/nickelodeon.webp"
-    }
-   },
-   "nick-jr": {
-    "title": "Nick Jr",
-    "files": {
-     "landscape": "landscape/kids/nick-jr.webp"
-    }
-   },
-   "dreamworks-animated": {
-    "title": "DreamWorks Animated",
-    "files": {
-     "landscape": "landscape/kids/dreamworks-animated.webp"
-    }
-   }
-  }
- },
- "reality": {
-  "title": "Reality",
-  "folders": {
-   "top-reality-shows": {
-    "title": "Top Reality Shows",
-    "files": {
-     "landscape": "landscape/reality/top-reality-shows.webp"
-    }
-   },
-   "latest-reality-shows": {
-    "title": "Latest Reality Shows",
-    "files": {
-     "landscape": "landscape/reality/latest-reality-shows.webp"
-    }
-   },
-   "reality-tv": {
-    "title": "Reality TV",
-    "files": {
-     "landscape": "landscape/reality/reality-tv.webp"
     }
    }
   }
@@ -2945,33 +34,312 @@
    "in-theaters-upcoming": {
     "title": "In Theaters & Upcoming",
     "files": {
-     "landscape": "landscape/new-latest/in-theaters-upcoming.webp",
      "poster": "poster/new-latest/in-theaters-upcoming.webp",
+     "landscape": "landscape/new-latest/in-theaters-upcoming.webp",
      "square": "square/new-latest/in-theaters-upcoming.webp"
     }
    },
    "new-movies": {
     "title": "New Movies",
     "files": {
-     "landscape": "landscape/new-latest/new-movies.webp",
      "poster": "poster/new-latest/new-movies.webp",
+     "landscape": "landscape/new-latest/new-movies.webp",
      "square": "square/new-latest/new-movies.webp"
     }
    },
    "new-on-tv": {
     "title": "New on TV",
     "files": {
-     "landscape": "landscape/new-latest/new-on-tv.webp",
      "poster": "poster/new-latest/new-on-tv.webp",
+     "landscape": "landscape/new-latest/new-on-tv.webp",
      "square": "square/new-latest/new-on-tv.webp"
     }
    },
    "best-of-the-year": {
     "title": "Best of the Year",
     "files": {
-     "landscape": "landscape/new-latest/best-of-the-year.webp",
      "poster": "poster/new-latest/best-of-the-year.webp",
+     "landscape": "landscape/new-latest/best-of-the-year.webp",
      "square": "square/new-latest/best-of-the-year.webp"
+    }
+   }
+  }
+ },
+ "genres": {
+  "title": "Genres",
+  "folders": {
+   "action": {
+    "title": "Action",
+    "files": {
+     "poster": "poster/genres/action.webp",
+     "landscape": "landscape/genres/action.webp",
+     "square": "square/genres/action.webp"
+    }
+   },
+   "comedy": {
+    "title": "Comedy",
+    "files": {
+     "poster": "poster/genres/comedy.webp",
+     "landscape": "landscape/genres/comedy.webp",
+     "square": "square/genres/comedy.webp"
+    }
+   },
+   "drama": {
+    "title": "Drama",
+    "files": {
+     "poster": "poster/genres/drama.webp",
+     "landscape": "landscape/genres/drama.webp",
+     "square": "square/genres/drama.webp"
+    }
+   },
+   "sci-fi": {
+    "title": "Sci-Fi",
+    "files": {
+     "poster": "poster/genres/sci-fi.webp",
+     "landscape": "landscape/genres/sci-fi.webp",
+     "square": "square/genres/sci-fi.webp"
+    }
+   },
+   "horror": {
+    "title": "Horror",
+    "files": {
+     "poster": "poster/genres/horror.webp",
+     "landscape": "landscape/genres/horror.webp",
+     "square": "square/genres/horror.webp"
+    }
+   },
+   "thrillers": {
+    "title": "Thrillers",
+    "files": {
+     "poster": "poster/genres/thrillers.webp",
+     "landscape": "landscape/genres/thrillers.webp",
+     "square": "square/genres/thrillers.webp"
+    }
+   },
+   "crime": {
+    "title": "Crime",
+    "files": {
+     "poster": "poster/genres/crime.webp",
+     "landscape": "landscape/genres/crime.webp",
+     "square": "square/genres/crime.webp"
+    }
+   },
+   "mystery": {
+    "title": "Mystery",
+    "files": {
+     "poster": "poster/genres/mystery.webp",
+     "landscape": "landscape/genres/mystery.webp",
+     "square": "square/genres/mystery.webp"
+    }
+   },
+   "fantasy": {
+    "title": "Fantasy",
+    "files": {
+     "poster": "poster/genres/fantasy.webp",
+     "landscape": "landscape/genres/fantasy.webp",
+     "square": "square/genres/fantasy.webp"
+    }
+   },
+   "adventure": {
+    "title": "Adventure",
+    "files": {
+     "poster": "poster/genres/adventure.webp",
+     "landscape": "landscape/genres/adventure.webp",
+     "square": "square/genres/adventure.webp"
+    }
+   },
+   "romance": {
+    "title": "Romance",
+    "files": {
+     "poster": "poster/genres/romance.webp",
+     "landscape": "landscape/genres/romance.webp",
+     "square": "square/genres/romance.webp"
+    }
+   },
+   "romantic-comedy": {
+    "title": "Romantic Comedy",
+    "files": {
+     "poster": "poster/genres/romantic-comedy.webp",
+     "landscape": "landscape/genres/romantic-comedy.webp",
+     "square": "square/genres/romantic-comedy.webp"
+    }
+   },
+   "animated": {
+    "title": "Animated",
+    "files": {
+     "poster": "poster/genres/animated.webp",
+     "landscape": "landscape/genres/animated.webp",
+     "square": "square/genres/animated.webp"
+    }
+   },
+   "family": {
+    "title": "Family",
+    "files": {
+     "poster": "poster/genres/family.webp",
+     "landscape": "landscape/genres/family.webp",
+     "square": "square/genres/family.webp"
+    }
+   },
+   "documentaries": {
+    "title": "Documentaries",
+    "files": {
+     "poster": "poster/genres/documentaries.webp",
+     "landscape": "landscape/genres/documentaries.webp",
+     "square": "square/genres/documentaries.webp"
+    }
+   },
+   "history": {
+    "title": "History",
+    "files": {
+     "poster": "poster/genres/history.webp",
+     "landscape": "landscape/genres/history.webp",
+     "square": "square/genres/history.webp"
+    }
+   },
+   "war": {
+    "title": "War",
+    "files": {
+     "poster": "poster/genres/war.webp",
+     "landscape": "landscape/genres/war.webp",
+     "square": "square/genres/war.webp"
+    }
+   },
+   "spy-thrillers": {
+    "title": "Spy Thrillers",
+    "files": {
+     "poster": "poster/genres/spy-thrillers.webp",
+     "landscape": "landscape/genres/spy-thrillers.webp",
+     "square": "square/genres/spy-thrillers.webp"
+    }
+   },
+   "westerns": {
+    "title": "Westerns",
+    "files": {
+     "poster": "poster/genres/westerns.webp",
+     "landscape": "landscape/genres/westerns.webp",
+     "square": "square/genres/westerns.webp"
+    }
+   },
+   "sports": {
+    "title": "Sports",
+    "files": {
+     "poster": "poster/genres/sports.webp",
+     "landscape": "landscape/genres/sports.webp",
+     "square": "square/genres/sports.webp"
+    }
+   },
+   "musicals": {
+    "title": "Musicals",
+    "files": {
+     "poster": "poster/genres/musicals.webp",
+     "landscape": "landscape/genres/musicals.webp",
+     "square": "square/genres/musicals.webp"
+    }
+   },
+   "reality": {
+    "title": "Reality",
+    "files": {
+     "poster": "poster/genres/reality.webp",
+     "landscape": "landscape/genres/reality.webp",
+     "square": "square/genres/reality.webp"
+    }
+   }
+  }
+ },
+ "decades": {
+  "title": "Decades",
+  "folders": {
+   "2020s": {
+    "title": "2020s",
+    "files": {
+     "poster": "poster/decades/2020s.webp",
+     "landscape": "landscape/decades/2020s.webp",
+     "square": "square/decades/2020s.webp"
+    }
+   },
+   "2010s": {
+    "title": "2010s",
+    "files": {
+     "poster": "poster/decades/2010s.webp",
+     "landscape": "landscape/decades/2010s.webp",
+     "square": "square/decades/2010s.webp"
+    }
+   },
+   "2000s": {
+    "title": "2000s",
+    "files": {
+     "poster": "poster/decades/2000s.webp",
+     "landscape": "landscape/decades/2000s.webp",
+     "square": "square/decades/2000s.webp"
+    }
+   },
+   "1990s": {
+    "title": "1990s",
+    "files": {
+     "poster": "poster/decades/1990s.webp",
+     "landscape": "landscape/decades/1990s.webp",
+     "square": "square/decades/1990s.webp"
+    }
+   },
+   "1980s": {
+    "title": "1980s",
+    "files": {
+     "poster": "poster/decades/1980s.webp",
+     "landscape": "landscape/decades/1980s.webp",
+     "square": "square/decades/1980s.webp"
+    }
+   },
+   "1970s": {
+    "title": "1970s",
+    "files": {
+     "poster": "poster/decades/1970s.webp",
+     "landscape": "landscape/decades/1970s.webp",
+     "square": "square/decades/1970s.webp"
+    }
+   },
+   "1960s": {
+    "title": "1960s",
+    "files": {
+     "poster": "poster/decades/1960s.webp",
+     "landscape": "landscape/decades/1960s.webp",
+     "square": "square/decades/1960s.webp"
+    }
+   },
+   "1950s-before": {
+    "title": "1950s & Before",
+    "files": {
+     "poster": "poster/decades/1950s-before.webp",
+     "landscape": "landscape/decades/1950s-before.webp",
+     "square": "square/decades/1950s-before.webp"
+    }
+   }
+  }
+ },
+ "runtime": {
+  "title": "Runtime",
+  "folders": {
+   "under-90-minutes": {
+    "title": "Under 90 Minutes",
+    "files": {
+     "poster": "poster/runtime/under-90-minutes.webp",
+     "landscape": "landscape/runtime/under-90-minutes.webp",
+     "square": "square/runtime/under-90-minutes.webp"
+    }
+   },
+   "long-2-2-5-hrs": {
+    "title": "Long (2-2.5 hrs)",
+    "files": {
+     "poster": "poster/runtime/long-2-2-5-hrs.webp",
+     "landscape": "landscape/runtime/long-2-2-5-hrs.webp",
+     "square": "square/runtime/long-2-2-5-hrs.webp"
+    }
+   },
+   "epic-150-min": {
+    "title": "Epic (150 min+)",
+    "files": {
+     "poster": "poster/runtime/epic-150-min.webp",
+     "landscape": "landscape/runtime/epic-150-min.webp",
+     "square": "square/runtime/epic-150-min.webp"
     }
    }
   }
@@ -2982,24 +350,24 @@
    "all-time-greats": {
     "title": "All-Time Greats",
     "files": {
-     "landscape": "landscape/canon-best-of/all-time-greats.webp",
      "poster": "poster/canon-best-of/all-time-greats.webp",
+     "landscape": "landscape/canon-best-of/all-time-greats.webp",
      "square": "square/canon-best-of/all-time-greats.webp"
     }
    },
    "critics-choice": {
     "title": "Critics' Choice",
     "files": {
-     "landscape": "landscape/canon-best-of/critics-choice.webp",
      "poster": "poster/canon-best-of/critics-choice.webp",
+     "landscape": "landscape/canon-best-of/critics-choice.webp",
      "square": "square/canon-best-of/critics-choice.webp"
     }
    },
    "cult-classics": {
     "title": "Cult Classics",
     "files": {
-     "landscape": "landscape/canon-best-of/cult-classics.webp",
      "poster": "poster/canon-best-of/cult-classics.webp",
+     "landscape": "landscape/canon-best-of/cult-classics.webp",
      "square": "square/canon-best-of/cult-classics.webp"
     }
    }
@@ -3011,81 +379,416 @@
    "academy-awards": {
     "title": "Academy Awards",
     "files": {
-     "landscape": "landscape/awards-festivals/academy-awards.webp",
      "poster": "poster/awards-festivals/academy-awards.webp",
+     "landscape": "landscape/awards-festivals/academy-awards.webp",
      "square": "square/awards-festivals/academy-awards.webp"
     }
    },
    "golden-globes": {
     "title": "Golden Globes",
     "files": {
-     "landscape": "landscape/awards-festivals/golden-globes.webp",
      "poster": "poster/awards-festivals/golden-globes.webp",
+     "landscape": "landscape/awards-festivals/golden-globes.webp",
      "square": "square/awards-festivals/golden-globes.webp"
     }
    },
    "bafta": {
     "title": "BAFTA",
     "files": {
-     "landscape": "landscape/awards-festivals/bafta.webp",
      "poster": "poster/awards-festivals/bafta.webp",
+     "landscape": "landscape/awards-festivals/bafta.webp",
      "square": "square/awards-festivals/bafta.webp"
     }
    },
    "best-on-tv": {
     "title": "Best on TV",
     "files": {
-     "landscape": "landscape/awards-festivals/best-on-tv.webp",
      "poster": "poster/awards-festivals/best-on-tv.webp",
+     "landscape": "landscape/awards-festivals/best-on-tv.webp",
      "square": "square/awards-festivals/best-on-tv.webp"
     }
    },
    "festival-de-cannes": {
     "title": "Festival de Cannes",
     "files": {
-     "landscape": "landscape/awards-festivals/festival-de-cannes.webp",
      "poster": "poster/awards-festivals/festival-de-cannes.webp",
+     "landscape": "landscape/awards-festivals/festival-de-cannes.webp",
      "square": "square/awards-festivals/festival-de-cannes.webp"
     }
    },
    "venice-film-festival": {
     "title": "Venice Film Festival",
     "files": {
-     "landscape": "landscape/awards-festivals/venice-film-festival.webp",
      "poster": "poster/awards-festivals/venice-film-festival.webp",
+     "landscape": "landscape/awards-festivals/venice-film-festival.webp",
      "square": "square/awards-festivals/venice-film-festival.webp"
     }
    },
    "berlinale": {
     "title": "Berlinale",
     "files": {
-     "landscape": "landscape/awards-festivals/berlinale.webp",
      "poster": "poster/awards-festivals/berlinale.webp",
+     "landscape": "landscape/awards-festivals/berlinale.webp",
      "square": "square/awards-festivals/berlinale.webp"
     }
    },
    "sundance-indie": {
     "title": "Sundance & Indie",
     "files": {
-     "landscape": "landscape/awards-festivals/sundance-indie.webp",
      "poster": "poster/awards-festivals/sundance-indie.webp",
+     "landscape": "landscape/awards-festivals/sundance-indie.webp",
      "square": "square/awards-festivals/sundance-indie.webp"
     }
    },
    "locarno": {
     "title": "Locarno",
     "files": {
-     "landscape": "landscape/awards-festivals/locarno.webp",
      "poster": "poster/awards-festivals/locarno.webp",
+     "landscape": "landscape/awards-festivals/locarno.webp",
      "square": "square/awards-festivals/locarno.webp"
     }
    },
    "more-festivals": {
     "title": "More Festivals",
     "files": {
-     "landscape": "landscape/awards-festivals/more-festivals.webp",
      "poster": "poster/awards-festivals/more-festivals.webp",
+     "landscape": "landscape/awards-festivals/more-festivals.webp",
      "square": "square/awards-festivals/more-festivals.webp"
+    }
+   }
+  }
+ },
+ "streaming": {
+  "title": "Streaming",
+  "folders": {
+   "netflix": {
+    "title": "Netflix",
+    "files": {
+     "poster": "poster/streaming/netflix.webp",
+     "landscape": "landscape/streaming/netflix.webp",
+     "square": "square/streaming/netflix.webp"
+    }
+   },
+   "prime-video": {
+    "title": "Prime Video",
+    "files": {
+     "poster": "poster/streaming/prime-video.webp",
+     "landscape": "landscape/streaming/prime-video.webp",
+     "square": "square/streaming/prime-video.webp"
+    }
+   },
+   "disney": {
+    "title": "Disney+",
+    "files": {
+     "poster": "poster/streaming/disney.webp",
+     "landscape": "landscape/streaming/disney.webp",
+     "square": "square/streaming/disney.webp"
+    }
+   },
+   "hbo-max": {
+    "title": "HBO Max",
+    "files": {
+     "poster": "poster/streaming/hbo-max.webp",
+     "landscape": "landscape/streaming/hbo-max.webp",
+     "square": "square/streaming/hbo-max.webp"
+    }
+   },
+   "apple-tv": {
+    "title": "Apple TV+",
+    "files": {
+     "poster": "poster/streaming/apple-tv.webp",
+     "landscape": "landscape/streaming/apple-tv.webp",
+     "square": "square/streaming/apple-tv.webp"
+    }
+   },
+   "paramount": {
+    "title": "Paramount+",
+    "files": {
+     "poster": "poster/streaming/paramount.webp",
+     "landscape": "landscape/streaming/paramount.webp",
+     "square": "square/streaming/paramount.webp"
+    }
+   },
+   "hulu": {
+    "title": "Hulu",
+    "files": {
+     "poster": "poster/streaming/hulu.webp",
+     "landscape": "landscape/streaming/hulu.webp",
+     "square": "square/streaming/hulu.webp"
+    }
+   },
+   "peacock": {
+    "title": "Peacock",
+    "files": {
+     "poster": "poster/streaming/peacock.webp",
+     "landscape": "landscape/streaming/peacock.webp",
+     "square": "square/streaming/peacock.webp"
+    }
+   },
+   "shudder": {
+    "title": "Shudder",
+    "files": {
+     "poster": "poster/streaming/shudder.webp",
+     "landscape": "landscape/streaming/shudder.webp",
+     "square": "square/streaming/shudder.webp"
+    }
+   },
+   "crunchyroll": {
+    "title": "Crunchyroll",
+    "files": {
+     "poster": "poster/streaming/crunchyroll.webp",
+     "landscape": "landscape/streaming/crunchyroll.webp",
+     "square": "square/streaming/crunchyroll.webp"
+    }
+   },
+   "mgm": {
+    "title": "MGM+",
+    "files": {
+     "poster": "poster/streaming/mgm.webp",
+     "landscape": "landscape/streaming/mgm.webp",
+     "square": "square/streaming/mgm.webp"
+    }
+   },
+   "discovery": {
+    "title": "Discovery+",
+    "files": {
+     "poster": "poster/streaming/discovery.webp",
+     "landscape": "landscape/streaming/discovery.webp",
+     "square": "square/streaming/discovery.webp"
+    }
+   },
+   "bbc-iplayer": {
+    "title": "BBC iPlayer",
+    "files": {
+     "poster": "poster/streaming/bbc-iplayer.webp",
+     "landscape": "landscape/streaming/bbc-iplayer.webp",
+     "square": "square/streaming/bbc-iplayer.webp"
+    }
+   },
+   "angel-studios": {
+    "title": "Angel Studios",
+    "files": {
+     "poster": "poster/streaming/angel-studios.webp",
+     "landscape": "landscape/streaming/angel-studios.webp",
+     "square": "square/streaming/angel-studios.webp"
+    }
+   }
+  }
+ },
+ "studios": {
+  "title": "Studios",
+  "folders": {
+   "marvel": {
+    "title": "Marvel",
+    "files": {
+     "poster": "poster/studios/marvel.webp",
+     "landscape": "landscape/studios/marvel.webp",
+     "square": "square/studios/marvel.webp"
+    }
+   },
+   "dc": {
+    "title": "DC",
+    "files": {
+     "poster": "poster/studios/dc.webp",
+     "landscape": "landscape/studios/dc.webp",
+     "square": "square/studios/dc.webp"
+    }
+   },
+   "lucasfilm": {
+    "title": "Lucasfilm",
+    "files": {
+     "poster": "poster/studios/lucasfilm.webp",
+     "landscape": "landscape/studios/lucasfilm.webp",
+     "square": "square/studios/lucasfilm.webp"
+    }
+   },
+   "disney-animated": {
+    "title": "Disney Animated",
+    "files": {
+     "poster": "poster/studios/disney-animated.webp",
+     "landscape": "landscape/studios/disney-animated.webp",
+     "square": "square/studios/disney-animated.webp"
+    }
+   },
+   "pixar": {
+    "title": "Pixar",
+    "files": {
+     "poster": "poster/studios/pixar.webp",
+     "landscape": "landscape/studios/pixar.webp",
+     "square": "square/studios/pixar.webp"
+    }
+   },
+   "warner-bros": {
+    "title": "Warner Bros",
+    "files": {
+     "poster": "poster/studios/warner-bros.webp",
+     "landscape": "landscape/studios/warner-bros.webp",
+     "square": "square/studios/warner-bros.webp"
+    }
+   },
+   "universal-pictures": {
+    "title": "Universal Pictures",
+    "files": {
+     "poster": "poster/studios/universal-pictures.webp",
+     "landscape": "landscape/studios/universal-pictures.webp",
+     "square": "square/studios/universal-pictures.webp"
+    }
+   },
+   "sony-pictures": {
+    "title": "Sony Pictures",
+    "files": {
+     "poster": "poster/studios/sony-pictures.webp",
+     "landscape": "landscape/studios/sony-pictures.webp",
+     "square": "square/studios/sony-pictures.webp"
+    }
+   },
+   "paramount-pictures": {
+    "title": "Paramount Pictures",
+    "files": {
+     "poster": "poster/studios/paramount-pictures.webp",
+     "landscape": "landscape/studios/paramount-pictures.webp",
+     "square": "square/studios/paramount-pictures.webp"
+    }
+   },
+   "20th-century-studios": {
+    "title": "20th Century Studios",
+    "files": {
+     "poster": "poster/studios/20th-century-studios.webp",
+     "landscape": "landscape/studios/20th-century-studios.webp",
+     "square": "square/studios/20th-century-studios.webp"
+    }
+   },
+   "lionsgate": {
+    "title": "Lionsgate",
+    "files": {
+     "poster": "poster/studios/lionsgate.webp",
+     "landscape": "landscape/studios/lionsgate.webp",
+     "square": "square/studios/lionsgate.webp"
+    }
+   },
+   "a24": {
+    "title": "A24",
+    "files": {
+     "poster": "poster/studios/a24.webp",
+     "landscape": "landscape/studios/a24.webp",
+     "square": "square/studios/a24.webp"
+    }
+   },
+   "blumhouse": {
+    "title": "Blumhouse",
+    "files": {
+     "poster": "poster/studios/blumhouse.webp",
+     "landscape": "landscape/studios/blumhouse.webp",
+     "square": "square/studios/blumhouse.webp"
+    }
+   },
+   "indie-labels": {
+    "title": "Indie Labels",
+    "files": {
+     "poster": "poster/studios/indie-labels.webp",
+     "landscape": "landscape/studios/indie-labels.webp",
+     "square": "square/studios/indie-labels.webp"
+    }
+   }
+  }
+ },
+ "networks": {
+  "title": "Networks",
+  "folders": {
+   "nbc": {
+    "title": "NBC",
+    "files": {
+     "poster": "poster/networks/nbc.webp",
+     "landscape": "landscape/networks/nbc.webp",
+     "square": "square/networks/nbc.webp"
+    }
+   },
+   "cbs": {
+    "title": "CBS",
+    "files": {
+     "poster": "poster/networks/cbs.webp",
+     "landscape": "landscape/networks/cbs.webp",
+     "square": "square/networks/cbs.webp"
+    }
+   },
+   "abc": {
+    "title": "ABC",
+    "files": {
+     "poster": "poster/networks/abc.webp",
+     "landscape": "landscape/networks/abc.webp",
+     "square": "square/networks/abc.webp"
+    }
+   },
+   "fox": {
+    "title": "FOX",
+    "files": {
+     "poster": "poster/networks/fox.webp",
+     "landscape": "landscape/networks/fox.webp",
+     "square": "square/networks/fox.webp"
+    }
+   },
+   "the-cw": {
+    "title": "The CW",
+    "files": {
+     "poster": "poster/networks/the-cw.webp",
+     "landscape": "landscape/networks/the-cw.webp",
+     "square": "square/networks/the-cw.webp"
+    }
+   },
+   "showtime": {
+    "title": "Showtime",
+    "files": {
+     "poster": "poster/networks/showtime.webp",
+     "landscape": "landscape/networks/showtime.webp",
+     "square": "square/networks/showtime.webp"
+    }
+   },
+   "tnt": {
+    "title": "TNT",
+    "files": {
+     "poster": "poster/networks/tnt.webp",
+     "landscape": "landscape/networks/tnt.webp",
+     "square": "square/networks/tnt.webp"
+    }
+   },
+   "usa-network": {
+    "title": "USA Network",
+    "files": {
+     "poster": "poster/networks/usa-network.webp",
+     "landscape": "landscape/networks/usa-network.webp",
+     "square": "square/networks/usa-network.webp"
+    }
+   },
+   "comedy-central": {
+    "title": "Comedy Central",
+    "files": {
+     "poster": "poster/networks/comedy-central.webp",
+     "landscape": "landscape/networks/comedy-central.webp",
+     "square": "square/networks/comedy-central.webp"
+    }
+   },
+   "cartoon-network": {
+    "title": "Cartoon Network",
+    "files": {
+     "poster": "poster/networks/cartoon-network.webp",
+     "landscape": "landscape/networks/cartoon-network.webp",
+     "square": "square/networks/cartoon-network.webp"
+    }
+   },
+   "disney-channel": {
+    "title": "Disney Channel",
+    "files": {
+     "poster": "poster/networks/disney-channel.webp",
+     "landscape": "landscape/networks/disney-channel.webp",
+     "square": "square/networks/disney-channel.webp"
+    }
+   },
+   "bbc-one": {
+    "title": "BBC One",
+    "files": {
+     "poster": "poster/networks/bbc-one.webp",
+     "landscape": "landscape/networks/bbc-one.webp",
+     "square": "square/networks/bbc-one.webp"
     }
    }
   }
@@ -3096,41 +799,435 @@
    "family-picks": {
     "title": "Family Picks",
     "files": {
-     "landscape": "landscape/kids-family/family-picks.webp",
      "poster": "poster/kids-family/family-picks.webp",
+     "landscape": "landscape/kids-family/family-picks.webp",
      "square": "square/kids-family/family-picks.webp"
     }
    },
    "disney": {
     "title": "Disney",
     "files": {
-     "landscape": "landscape/kids-family/disney.webp",
      "poster": "poster/kids-family/disney.webp",
+     "landscape": "landscape/kids-family/disney.webp",
      "square": "square/kids-family/disney.webp"
     }
    },
    "pixar-dreamworks-illumination": {
     "title": "Pixar, DreamWorks & Illumination",
     "files": {
-     "landscape": "landscape/kids-family/pixar-dreamworks-illumination.webp",
      "poster": "poster/kids-family/pixar-dreamworks-illumination.webp",
+     "landscape": "landscape/kids-family/pixar-dreamworks-illumination.webp",
      "square": "square/kids-family/pixar-dreamworks-illumination.webp"
     }
    },
    "kids-tv": {
     "title": "Kids TV",
     "files": {
-     "landscape": "landscape/kids-family/kids-tv.webp",
      "poster": "poster/kids-family/kids-tv.webp",
+     "landscape": "landscape/kids-family/kids-tv.webp",
      "square": "square/kids-family/kids-tv.webp"
     }
    },
    "family-franchises": {
     "title": "Family Franchises",
     "files": {
-     "landscape": "landscape/kids-family/family-franchises.webp",
      "poster": "poster/kids-family/family-franchises.webp",
+     "landscape": "landscape/kids-family/family-franchises.webp",
      "square": "square/kids-family/family-franchises.webp"
+    }
+   }
+  }
+ },
+ "directors": {
+  "title": "Directors",
+  "folders": {
+   "quentin-tarantino": {
+    "title": "Quentin Tarantino",
+    "files": {
+     "poster": "poster/directors/quentin-tarantino.webp",
+     "landscape": "landscape/directors/quentin-tarantino.webp",
+     "square": "square/directors/quentin-tarantino.webp"
+    }
+   },
+   "christopher-nolan": {
+    "title": "Christopher Nolan",
+    "files": {
+     "poster": "poster/directors/christopher-nolan.webp",
+     "landscape": "landscape/directors/christopher-nolan.webp",
+     "square": "square/directors/christopher-nolan.webp"
+    }
+   },
+   "steven-spielberg": {
+    "title": "Steven Spielberg",
+    "files": {
+     "poster": "poster/directors/steven-spielberg.webp",
+     "landscape": "landscape/directors/steven-spielberg.webp",
+     "square": "square/directors/steven-spielberg.webp"
+    }
+   },
+   "martin-scorsese": {
+    "title": "Martin Scorsese",
+    "files": {
+     "poster": "poster/directors/martin-scorsese.webp",
+     "landscape": "landscape/directors/martin-scorsese.webp",
+     "square": "square/directors/martin-scorsese.webp"
+    }
+   },
+   "david-fincher": {
+    "title": "David Fincher",
+    "files": {
+     "poster": "poster/directors/david-fincher.webp",
+     "landscape": "landscape/directors/david-fincher.webp",
+     "square": "square/directors/david-fincher.webp"
+    }
+   },
+   "denis-villeneuve": {
+    "title": "Denis Villeneuve",
+    "files": {
+     "poster": "poster/directors/denis-villeneuve.webp",
+     "landscape": "landscape/directors/denis-villeneuve.webp",
+     "square": "square/directors/denis-villeneuve.webp"
+    }
+   },
+   "stanley-kubrick": {
+    "title": "Stanley Kubrick",
+    "files": {
+     "poster": "poster/directors/stanley-kubrick.webp",
+     "landscape": "landscape/directors/stanley-kubrick.webp",
+     "square": "square/directors/stanley-kubrick.webp"
+    }
+   },
+   "alfred-hitchcock": {
+    "title": "Alfred Hitchcock",
+    "files": {
+     "poster": "poster/directors/alfred-hitchcock.webp",
+     "landscape": "landscape/directors/alfred-hitchcock.webp",
+     "square": "square/directors/alfred-hitchcock.webp"
+    }
+   },
+   "wes-anderson": {
+    "title": "Wes Anderson",
+    "files": {
+     "poster": "poster/directors/wes-anderson.webp",
+     "landscape": "landscape/directors/wes-anderson.webp",
+     "square": "square/directors/wes-anderson.webp"
+    }
+   },
+   "tim-burton": {
+    "title": "Tim Burton",
+    "files": {
+     "poster": "poster/directors/tim-burton.webp",
+     "landscape": "landscape/directors/tim-burton.webp",
+     "square": "square/directors/tim-burton.webp"
+    }
+   },
+   "coen-brothers": {
+    "title": "Coen Brothers",
+    "files": {
+     "poster": "poster/directors/coen-brothers.webp",
+     "landscape": "landscape/directors/coen-brothers.webp",
+     "square": "square/directors/coen-brothers.webp"
+    }
+   },
+   "guillermo-del-toro": {
+    "title": "Guillermo del Toro",
+    "files": {
+     "poster": "poster/directors/guillermo-del-toro.webp",
+     "landscape": "landscape/directors/guillermo-del-toro.webp",
+     "square": "square/directors/guillermo-del-toro.webp"
+    }
+   },
+   "paul-thomas-anderson": {
+    "title": "Paul Thomas Anderson",
+    "files": {
+     "poster": "poster/directors/paul-thomas-anderson.webp",
+     "landscape": "landscape/directors/paul-thomas-anderson.webp",
+     "square": "square/directors/paul-thomas-anderson.webp"
+    }
+   },
+   "john-carpenter": {
+    "title": "John Carpenter",
+    "files": {
+     "poster": "poster/directors/john-carpenter.webp",
+     "landscape": "landscape/directors/john-carpenter.webp",
+     "square": "square/directors/john-carpenter.webp"
+    }
+   },
+   "brian-de-palma": {
+    "title": "Brian De Palma",
+    "files": {
+     "poster": "poster/directors/brian-de-palma.webp",
+     "landscape": "landscape/directors/brian-de-palma.webp",
+     "square": "square/directors/brian-de-palma.webp"
+    }
+   }
+  }
+ },
+ "actors": {
+  "title": "Actors",
+  "folders": {
+   "tom-hanks": {
+    "title": "Tom Hanks",
+    "files": {
+     "poster": "poster/actors/tom-hanks.webp",
+     "landscape": "landscape/actors/tom-hanks.webp",
+     "square": "square/actors/tom-hanks.webp"
+    }
+   },
+   "leonardo-dicaprio": {
+    "title": "Leonardo DiCaprio",
+    "files": {
+     "poster": "poster/actors/leonardo-dicaprio.webp",
+     "landscape": "landscape/actors/leonardo-dicaprio.webp",
+     "square": "square/actors/leonardo-dicaprio.webp"
+    }
+   },
+   "denzel-washington": {
+    "title": "Denzel Washington",
+    "files": {
+     "poster": "poster/actors/denzel-washington.webp",
+     "landscape": "landscape/actors/denzel-washington.webp",
+     "square": "square/actors/denzel-washington.webp"
+    }
+   },
+   "brad-pitt": {
+    "title": "Brad Pitt",
+    "files": {
+     "poster": "poster/actors/brad-pitt.webp",
+     "landscape": "landscape/actors/brad-pitt.webp",
+     "square": "square/actors/brad-pitt.webp"
+    }
+   },
+   "tom-cruise": {
+    "title": "Tom Cruise",
+    "files": {
+     "poster": "poster/actors/tom-cruise.webp",
+     "landscape": "landscape/actors/tom-cruise.webp",
+     "square": "square/actors/tom-cruise.webp"
+    }
+   },
+   "robert-de-niro": {
+    "title": "Robert De Niro",
+    "files": {
+     "poster": "poster/actors/robert-de-niro.webp",
+     "landscape": "landscape/actors/robert-de-niro.webp",
+     "square": "square/actors/robert-de-niro.webp"
+    }
+   },
+   "adam-sandler": {
+    "title": "Adam Sandler",
+    "files": {
+     "poster": "poster/actors/adam-sandler.webp",
+     "landscape": "landscape/actors/adam-sandler.webp",
+     "square": "square/actors/adam-sandler.webp"
+    }
+   },
+   "angelina-jolie": {
+    "title": "Angelina Jolie",
+    "files": {
+     "poster": "poster/actors/angelina-jolie.webp",
+     "landscape": "landscape/actors/angelina-jolie.webp",
+     "square": "square/actors/angelina-jolie.webp"
+    }
+   },
+   "christian-bale": {
+    "title": "Christian Bale",
+    "files": {
+     "poster": "poster/actors/christian-bale.webp",
+     "landscape": "landscape/actors/christian-bale.webp",
+     "square": "square/actors/christian-bale.webp"
+    }
+   },
+   "clint-eastwood": {
+    "title": "Clint Eastwood",
+    "files": {
+     "poster": "poster/actors/clint-eastwood.webp",
+     "landscape": "landscape/actors/clint-eastwood.webp",
+     "square": "square/actors/clint-eastwood.webp"
+    }
+   },
+   "jim-carrey": {
+    "title": "Jim Carrey",
+    "files": {
+     "poster": "poster/actors/jim-carrey.webp",
+     "landscape": "landscape/actors/jim-carrey.webp",
+     "square": "square/actors/jim-carrey.webp"
+    }
+   },
+   "johnny-depp": {
+    "title": "Johnny Depp",
+    "files": {
+     "poster": "poster/actors/johnny-depp.webp",
+     "landscape": "landscape/actors/johnny-depp.webp",
+     "square": "square/actors/johnny-depp.webp"
+    }
+   },
+   "margot-robbie": {
+    "title": "Margot Robbie",
+    "files": {
+     "poster": "poster/actors/margot-robbie.webp",
+     "landscape": "landscape/actors/margot-robbie.webp",
+     "square": "square/actors/margot-robbie.webp"
+    }
+   },
+   "matt-damon": {
+    "title": "Matt Damon",
+    "files": {
+     "poster": "poster/actors/matt-damon.webp",
+     "landscape": "landscape/actors/matt-damon.webp",
+     "square": "square/actors/matt-damon.webp"
+    }
+   },
+   "morgan-freeman": {
+    "title": "Morgan Freeman",
+    "files": {
+     "poster": "poster/actors/morgan-freeman.webp",
+     "landscape": "landscape/actors/morgan-freeman.webp",
+     "square": "square/actors/morgan-freeman.webp"
+    }
+   },
+   "robert-downey-jr": {
+    "title": "Robert Downey Jr",
+    "files": {
+     "poster": "poster/actors/robert-downey-jr.webp",
+     "landscape": "landscape/actors/robert-downey-jr.webp",
+     "square": "square/actors/robert-downey-jr.webp"
+    }
+   },
+   "ryan-gosling": {
+    "title": "Ryan Gosling",
+    "files": {
+     "poster": "poster/actors/ryan-gosling.webp",
+     "landscape": "landscape/actors/ryan-gosling.webp",
+     "square": "square/actors/ryan-gosling.webp"
+    }
+   },
+   "ryan-reynolds": {
+    "title": "Ryan Reynolds",
+    "files": {
+     "poster": "poster/actors/ryan-reynolds.webp",
+     "landscape": "landscape/actors/ryan-reynolds.webp",
+     "square": "square/actors/ryan-reynolds.webp"
+    }
+   },
+   "seth-rogen": {
+    "title": "Seth Rogen",
+    "files": {
+     "poster": "poster/actors/seth-rogen.webp",
+     "landscape": "landscape/actors/seth-rogen.webp",
+     "square": "square/actors/seth-rogen.webp"
+    }
+   },
+   "will-ferrell": {
+    "title": "Will Ferrell",
+    "files": {
+     "poster": "poster/actors/will-ferrell.webp",
+     "landscape": "landscape/actors/will-ferrell.webp",
+     "square": "square/actors/will-ferrell.webp"
+    }
+   },
+   "will-smith": {
+    "title": "Will Smith",
+    "files": {
+     "poster": "poster/actors/will-smith.webp",
+     "landscape": "landscape/actors/will-smith.webp",
+     "square": "square/actors/will-smith.webp"
+    }
+   },
+   "zendaya": {
+    "title": "Zendaya",
+    "files": {
+     "poster": "poster/actors/zendaya.webp",
+     "landscape": "landscape/actors/zendaya.webp",
+     "square": "square/actors/zendaya.webp"
+    }
+   },
+   "tom-holland": {
+    "title": "Tom Holland",
+    "files": {
+     "poster": "poster/actors/tom-holland.webp",
+     "landscape": "landscape/actors/tom-holland.webp",
+     "square": "square/actors/tom-holland.webp"
+    }
+   },
+   "jenna-ortega": {
+    "title": "Jenna Ortega",
+    "files": {
+     "poster": "poster/actors/jenna-ortega.webp",
+     "landscape": "landscape/actors/jenna-ortega.webp",
+     "square": "square/actors/jenna-ortega.webp"
+    }
+   },
+   "dwayne-johnson": {
+    "title": "Dwayne Johnson",
+    "files": {
+     "poster": "poster/actors/dwayne-johnson.webp",
+     "landscape": "landscape/actors/dwayne-johnson.webp",
+     "square": "square/actors/dwayne-johnson.webp"
+    }
+   },
+   "sydney-sweeney": {
+    "title": "Sydney Sweeney",
+    "files": {
+     "poster": "poster/actors/sydney-sweeney.webp",
+     "landscape": "landscape/actors/sydney-sweeney.webp",
+     "square": "square/actors/sydney-sweeney.webp"
+    }
+   },
+   "timoth-e-chalamet": {
+    "title": "Timoth\u00e9e Chalamet",
+    "files": {
+     "poster": "poster/actors/timoth-e-chalamet.webp",
+     "landscape": "landscape/actors/timoth-e-chalamet.webp",
+     "square": "square/actors/timoth-e-chalamet.webp"
+    }
+   },
+   "emma-stone": {
+    "title": "Emma Stone",
+    "files": {
+     "poster": "poster/actors/emma-stone.webp",
+     "landscape": "landscape/actors/emma-stone.webp",
+     "square": "square/actors/emma-stone.webp"
+    }
+   },
+   "florence-pugh": {
+    "title": "Florence Pugh",
+    "files": {
+     "poster": "poster/actors/florence-pugh.webp",
+     "landscape": "landscape/actors/florence-pugh.webp",
+     "square": "square/actors/florence-pugh.webp"
+    }
+   },
+   "harrison-ford": {
+    "title": "Harrison Ford",
+    "files": {
+     "poster": "poster/actors/harrison-ford.webp",
+     "landscape": "landscape/actors/harrison-ford.webp",
+     "square": "square/actors/harrison-ford.webp"
+    }
+   },
+   "meryl-streep": {
+    "title": "Meryl Streep",
+    "files": {
+     "poster": "poster/actors/meryl-streep.webp",
+     "landscape": "landscape/actors/meryl-streep.webp",
+     "square": "square/actors/meryl-streep.webp"
+    }
+   },
+   "samuel-l-jackson": {
+    "title": "Samuel L. Jackson",
+    "files": {
+     "poster": "poster/actors/samuel-l-jackson.webp",
+     "landscape": "landscape/actors/samuel-l-jackson.webp",
+     "square": "square/actors/samuel-l-jackson.webp"
+    }
+   },
+   "nicole-kidman": {
+    "title": "Nicole Kidman",
+    "files": {
+     "poster": "poster/actors/nicole-kidman.webp",
+     "landscape": "landscape/actors/nicole-kidman.webp",
+     "square": "square/actors/nicole-kidman.webp"
     }
    }
   }
@@ -3141,225 +1238,350 @@
    "marvel-cinematic-universe": {
     "title": "Marvel Cinematic Universe",
     "files": {
-     "landscape": "landscape/franchises/marvel-cinematic-universe.webp",
      "poster": "poster/franchises/marvel-cinematic-universe.webp",
+     "landscape": "landscape/franchises/marvel-cinematic-universe.webp",
      "square": "square/franchises/marvel-cinematic-universe.webp"
     }
    },
    "star-wars": {
     "title": "Star Wars",
     "files": {
-     "landscape": "landscape/franchises/star-wars.webp",
      "poster": "poster/franchises/star-wars.webp",
+     "landscape": "landscape/franchises/star-wars.webp",
      "square": "square/franchises/star-wars.webp"
     }
    },
    "star-trek": {
     "title": "Star Trek",
     "files": {
-     "landscape": "landscape/franchises/star-trek.webp",
      "poster": "poster/franchises/star-trek.webp",
+     "landscape": "landscape/franchises/star-trek.webp",
      "square": "square/franchises/star-trek.webp"
     }
    },
    "dc-heroes": {
     "title": "DC Heroes",
     "files": {
-     "landscape": "landscape/franchises/dc-heroes.webp",
      "poster": "poster/franchises/dc-heroes.webp",
+     "landscape": "landscape/franchises/dc-heroes.webp",
      "square": "square/franchises/dc-heroes.webp"
     }
    },
    "spider-man": {
     "title": "Spider-Man",
     "files": {
-     "landscape": "landscape/franchises/spider-man.webp",
      "poster": "poster/franchises/spider-man.webp",
+     "landscape": "landscape/franchises/spider-man.webp",
      "square": "square/franchises/spider-man.webp"
     }
    },
    "wizarding-world": {
     "title": "Wizarding World",
     "files": {
-     "landscape": "landscape/franchises/wizarding-world.webp",
      "poster": "poster/franchises/wizarding-world.webp",
+     "landscape": "landscape/franchises/wizarding-world.webp",
      "square": "square/franchises/wizarding-world.webp"
     }
    },
    "middle-earth": {
     "title": "Middle-earth",
     "files": {
-     "landscape": "landscape/franchises/middle-earth.webp",
      "poster": "poster/franchises/middle-earth.webp",
+     "landscape": "landscape/franchises/middle-earth.webp",
      "square": "square/franchises/middle-earth.webp"
     }
    },
    "james-bond": {
     "title": "James Bond",
     "files": {
-     "landscape": "landscape/franchises/james-bond.webp",
      "poster": "poster/franchises/james-bond.webp",
+     "landscape": "landscape/franchises/james-bond.webp",
      "square": "square/franchises/james-bond.webp"
     }
    },
    "mission-impossible": {
     "title": "Mission: Impossible",
     "files": {
-     "landscape": "landscape/franchises/mission-impossible.webp",
      "poster": "poster/franchises/mission-impossible.webp",
+     "landscape": "landscape/franchises/mission-impossible.webp",
      "square": "square/franchises/mission-impossible.webp"
     }
    },
    "indiana-jones": {
     "title": "Indiana Jones",
     "files": {
-     "landscape": "landscape/franchises/indiana-jones.webp",
      "poster": "poster/franchises/indiana-jones.webp",
+     "landscape": "landscape/franchises/indiana-jones.webp",
      "square": "square/franchises/indiana-jones.webp"
     }
    },
    "jurassic-park": {
     "title": "Jurassic Park",
     "files": {
-     "landscape": "landscape/franchises/jurassic-park.webp",
      "poster": "poster/franchises/jurassic-park.webp",
+     "landscape": "landscape/franchises/jurassic-park.webp",
      "square": "square/franchises/jurassic-park.webp"
     }
    },
    "fast-furious": {
     "title": "Fast & Furious",
     "files": {
-     "landscape": "landscape/franchises/fast-furious.webp",
      "poster": "poster/franchises/fast-furious.webp",
+     "landscape": "landscape/franchises/fast-furious.webp",
      "square": "square/franchises/fast-furious.webp"
     }
    },
    "john-wick": {
     "title": "John Wick",
     "files": {
-     "landscape": "landscape/franchises/john-wick.webp",
      "poster": "poster/franchises/john-wick.webp",
+     "landscape": "landscape/franchises/john-wick.webp",
      "square": "square/franchises/john-wick.webp"
     }
    },
    "the-matrix": {
     "title": "The Matrix",
     "files": {
-     "landscape": "landscape/franchises/the-matrix.webp",
      "poster": "poster/franchises/the-matrix.webp",
+     "landscape": "landscape/franchises/the-matrix.webp",
      "square": "square/franchises/the-matrix.webp"
     }
    },
    "alien": {
     "title": "Alien",
     "files": {
-     "landscape": "landscape/franchises/alien.webp",
      "poster": "poster/franchises/alien.webp",
+     "landscape": "landscape/franchises/alien.webp",
      "square": "square/franchises/alien.webp"
     }
    },
    "terminator": {
     "title": "Terminator",
     "files": {
-     "landscape": "landscape/franchises/terminator.webp",
      "poster": "poster/franchises/terminator.webp",
+     "landscape": "landscape/franchises/terminator.webp",
      "square": "square/franchises/terminator.webp"
     }
    },
    "dune": {
     "title": "Dune",
     "files": {
-     "landscape": "landscape/franchises/dune.webp",
      "poster": "poster/franchises/dune.webp",
+     "landscape": "landscape/franchises/dune.webp",
      "square": "square/franchises/dune.webp"
     }
    },
    "avatar": {
     "title": "Avatar",
     "files": {
-     "landscape": "landscape/franchises/avatar.webp",
      "poster": "poster/franchises/avatar.webp",
+     "landscape": "landscape/franchises/avatar.webp",
      "square": "square/franchises/avatar.webp"
     }
    },
    "yellowstone-universe": {
     "title": "Yellowstone Universe",
     "files": {
-     "landscape": "landscape/franchises/yellowstone-universe.webp",
      "poster": "poster/franchises/yellowstone-universe.webp",
+     "landscape": "landscape/franchises/yellowstone-universe.webp",
      "square": "square/franchises/yellowstone-universe.webp"
     }
    },
    "walking-dead-universe": {
     "title": "Walking Dead Universe",
     "files": {
-     "landscape": "landscape/franchises/walking-dead-universe.webp",
      "poster": "poster/franchises/walking-dead-universe.webp",
+     "landscape": "landscape/franchises/walking-dead-universe.webp",
      "square": "square/franchises/walking-dead-universe.webp"
     }
    },
    "action-franchises": {
     "title": "Action Franchises",
     "files": {
-     "landscape": "landscape/franchises/action-franchises.webp",
      "poster": "poster/franchises/action-franchises.webp",
+     "landscape": "landscape/franchises/action-franchises.webp",
      "square": "square/franchises/action-franchises.webp"
     }
    },
    "sci-fi-franchises": {
     "title": "Sci-Fi Franchises",
     "files": {
-     "landscape": "landscape/franchises/sci-fi-franchises.webp",
      "poster": "poster/franchises/sci-fi-franchises.webp",
+     "landscape": "landscape/franchises/sci-fi-franchises.webp",
      "square": "square/franchises/sci-fi-franchises.webp"
     }
    },
    "adventure-fantasy-franchises": {
     "title": "Adventure & Fantasy Franchises",
     "files": {
-     "landscape": "landscape/franchises/adventure-fantasy-franchises.webp",
      "poster": "poster/franchises/adventure-fantasy-franchises.webp",
+     "landscape": "landscape/franchises/adventure-fantasy-franchises.webp",
      "square": "square/franchises/adventure-fantasy-franchises.webp"
     }
    },
    "slasher-franchises": {
     "title": "Slasher Franchises",
     "files": {
-     "landscape": "landscape/franchises/slasher-franchises.webp",
      "poster": "poster/franchises/slasher-franchises.webp",
+     "landscape": "landscape/franchises/slasher-franchises.webp",
      "square": "square/franchises/slasher-franchises.webp"
     }
    },
    "supernatural-horror-franchises": {
     "title": "Supernatural Horror Franchises",
     "files": {
-     "landscape": "landscape/franchises/supernatural-horror-franchises.webp",
      "poster": "poster/franchises/supernatural-horror-franchises.webp",
+     "landscape": "landscape/franchises/supernatural-horror-franchises.webp",
      "square": "square/franchises/supernatural-horror-franchises.webp"
     }
    },
    "survival-horror-franchises": {
     "title": "Survival Horror Franchises",
     "files": {
-     "landscape": "landscape/franchises/survival-horror-franchises.webp",
      "poster": "poster/franchises/survival-horror-franchises.webp",
+     "landscape": "landscape/franchises/survival-horror-franchises.webp",
      "square": "square/franchises/survival-horror-franchises.webp"
     }
    },
    "comedy-franchises": {
     "title": "Comedy Franchises",
     "files": {
-     "landscape": "landscape/franchises/comedy-franchises.webp",
      "poster": "poster/franchises/comedy-franchises.webp",
+     "landscape": "landscape/franchises/comedy-franchises.webp",
      "square": "square/franchises/comedy-franchises.webp"
     }
    },
    "crime-sagas": {
     "title": "Crime Sagas",
     "files": {
-     "landscape": "landscape/franchises/crime-sagas.webp",
      "poster": "poster/franchises/crime-sagas.webp",
+     "landscape": "landscape/franchises/crime-sagas.webp",
      "square": "square/franchises/crime-sagas.webp"
+    }
+   }
+  }
+ },
+ "themes": {
+  "title": "Themes",
+  "folders": {
+   "mind-benders": {
+    "title": "Mind-Benders",
+    "files": {
+     "poster": "poster/themes/mind-benders.webp",
+     "landscape": "landscape/themes/mind-benders.webp",
+     "square": "square/themes/mind-benders.webp"
+    }
+   },
+   "heist": {
+    "title": "Heist",
+    "files": {
+     "poster": "poster/themes/heist.webp",
+     "landscape": "landscape/themes/heist.webp",
+     "square": "square/themes/heist.webp"
+    }
+   },
+   "time-travel-loops": {
+    "title": "Time Travel & Loops",
+    "files": {
+     "poster": "poster/themes/time-travel-loops.webp",
+     "landscape": "landscape/themes/time-travel-loops.webp",
+     "square": "square/themes/time-travel-loops.webp"
+    }
+   },
+   "superheroes": {
+    "title": "Superheroes",
+    "files": {
+     "poster": "poster/themes/superheroes.webp",
+     "landscape": "landscape/themes/superheroes.webp",
+     "square": "square/themes/superheroes.webp"
+    }
+   },
+   "zombies": {
+    "title": "Zombies",
+    "files": {
+     "poster": "poster/themes/zombies.webp",
+     "landscape": "landscape/themes/zombies.webp",
+     "square": "square/themes/zombies.webp"
+    }
+   },
+   "apocalypse-dystopia": {
+    "title": "Apocalypse & Dystopia",
+    "files": {
+     "poster": "poster/themes/apocalypse-dystopia.webp",
+     "landscape": "landscape/themes/apocalypse-dystopia.webp",
+     "square": "square/themes/apocalypse-dystopia.webp"
+    }
+   },
+   "serial-killers-true-crime": {
+    "title": "Serial Killers & True Crime",
+    "files": {
+     "poster": "poster/themes/serial-killers-true-crime.webp",
+     "landscape": "landscape/themes/serial-killers-true-crime.webp",
+     "square": "square/themes/serial-killers-true-crime.webp"
+    }
+   },
+   "whodunnits": {
+    "title": "Whodunnits",
+    "files": {
+     "poster": "poster/themes/whodunnits.webp",
+     "landscape": "landscape/themes/whodunnits.webp",
+     "square": "square/themes/whodunnits.webp"
+    }
+   },
+   "horror-deep-cuts": {
+    "title": "Horror Deep Cuts",
+    "files": {
+     "poster": "poster/themes/horror-deep-cuts.webp",
+     "landscape": "landscape/themes/horror-deep-cuts.webp",
+     "square": "square/themes/horror-deep-cuts.webp"
+    }
+   },
+   "outer-space": {
+    "title": "Outer Space",
+    "files": {
+     "poster": "poster/themes/outer-space.webp",
+     "landscape": "landscape/themes/outer-space.webp",
+     "square": "square/themes/outer-space.webp"
+    }
+   },
+   "ai-cyber": {
+    "title": "AI & Cyber",
+    "files": {
+     "poster": "poster/themes/ai-cyber.webp",
+     "landscape": "landscape/themes/ai-cyber.webp",
+     "square": "square/themes/ai-cyber.webp"
+    }
+   },
+   "treasure-high-seas": {
+    "title": "Treasure & High Seas",
+    "files": {
+     "poster": "poster/themes/treasure-high-seas.webp",
+     "landscape": "landscape/themes/treasure-high-seas.webp",
+     "square": "square/themes/treasure-high-seas.webp"
+    }
+   },
+   "myths-dark-fantasy": {
+    "title": "Myths & Dark Fantasy",
+    "files": {
+     "poster": "poster/themes/myths-dark-fantasy.webp",
+     "landscape": "landscape/themes/myths-dark-fantasy.webp",
+     "square": "square/themes/myths-dark-fantasy.webp"
+    }
+   },
+   "tearjerkers": {
+    "title": "Tearjerkers",
+    "files": {
+     "poster": "poster/themes/tearjerkers.webp",
+     "landscape": "landscape/themes/tearjerkers.webp",
+     "square": "square/themes/tearjerkers.webp"
+    }
+   },
+   "nature-animals": {
+    "title": "Nature & Animals",
+    "files": {
+     "poster": "poster/themes/nature-animals.webp",
+     "landscape": "landscape/themes/nature-animals.webp",
+     "square": "square/themes/nature-animals.webp"
     }
    }
   }
@@ -3370,105 +1592,97 @@
    "japanese": {
     "title": "Japanese",
     "files": {
-     "landscape": "landscape/world-cinema/japanese.webp",
      "poster": "poster/world-cinema/japanese.webp",
+     "landscape": "landscape/world-cinema/japanese.webp",
      "square": "square/world-cinema/japanese.webp"
     }
    },
    "korean": {
     "title": "Korean",
     "files": {
-     "landscape": "landscape/world-cinema/korean.webp",
      "poster": "poster/world-cinema/korean.webp",
+     "landscape": "landscape/world-cinema/korean.webp",
      "square": "square/world-cinema/korean.webp"
     }
    },
    "french": {
     "title": "French",
     "files": {
-     "landscape": "landscape/world-cinema/french.webp",
      "poster": "poster/world-cinema/french.webp",
+     "landscape": "landscape/world-cinema/french.webp",
      "square": "square/world-cinema/french.webp"
     }
    },
    "spanish": {
     "title": "Spanish",
     "files": {
-     "landscape": "landscape/world-cinema/spanish.webp",
      "poster": "poster/world-cinema/spanish.webp",
+     "landscape": "landscape/world-cinema/spanish.webp",
      "square": "square/world-cinema/spanish.webp"
     }
    },
    "italian": {
     "title": "Italian",
     "files": {
-     "landscape": "landscape/world-cinema/italian.webp",
      "poster": "poster/world-cinema/italian.webp",
+     "landscape": "landscape/world-cinema/italian.webp",
      "square": "square/world-cinema/italian.webp"
     }
    },
    "chinese": {
     "title": "Chinese",
     "files": {
-     "landscape": "landscape/world-cinema/chinese.webp",
      "poster": "poster/world-cinema/chinese.webp",
+     "landscape": "landscape/world-cinema/chinese.webp",
      "square": "square/world-cinema/chinese.webp"
     }
    },
    "german": {
     "title": "German",
     "files": {
-     "landscape": "landscape/world-cinema/german.webp",
      "poster": "poster/world-cinema/german.webp",
+     "landscape": "landscape/world-cinema/german.webp",
      "square": "square/world-cinema/german.webp"
     }
    },
    "portuguese": {
     "title": "Portuguese",
     "files": {
-     "landscape": "landscape/world-cinema/portuguese.webp",
      "poster": "poster/world-cinema/portuguese.webp",
+     "landscape": "landscape/world-cinema/portuguese.webp",
      "square": "square/world-cinema/portuguese.webp"
     }
    },
    "russian": {
     "title": "Russian",
     "files": {
-     "landscape": "landscape/world-cinema/russian.webp",
      "poster": "poster/world-cinema/russian.webp",
+     "landscape": "landscape/world-cinema/russian.webp",
      "square": "square/world-cinema/russian.webp"
     }
    },
    "turkish": {
     "title": "Turkish",
     "files": {
-     "landscape": "landscape/world-cinema/turkish.webp",
      "poster": "poster/world-cinema/turkish.webp",
+     "landscape": "landscape/world-cinema/turkish.webp",
      "square": "square/world-cinema/turkish.webp"
     }
    },
    "thai": {
     "title": "Thai",
     "files": {
-     "landscape": "landscape/world-cinema/thai.webp",
      "poster": "poster/world-cinema/thai.webp",
+     "landscape": "landscape/world-cinema/thai.webp",
      "square": "square/world-cinema/thai.webp"
     }
    },
    "arabic": {
     "title": "Arabic",
     "files": {
-     "landscape": "landscape/world-cinema/arabic.webp",
      "poster": "poster/world-cinema/arabic.webp",
+     "landscape": "landscape/world-cinema/arabic.webp",
      "square": "square/world-cinema/arabic.webp"
-    }
-   },
-   "k-drama": {
-    "title": "K-Drama",
-    "files": {
-     "landscape": "landscape/world-cinema/k-drama.webp",
-     "poster": "poster/world-cinema/k-drama.webp",
-     "square": "square/world-cinema/k-drama.webp"
     }
    }
   }
@@ -3479,65 +1693,695 @@
    "telugu": {
     "title": "Telugu",
     "files": {
-     "landscape": "landscape/indian-cinema/telugu.webp",
      "poster": "poster/indian-cinema/telugu.webp",
+     "landscape": "landscape/indian-cinema/telugu.webp",
      "square": "square/indian-cinema/telugu.webp"
     }
    },
    "tamil": {
     "title": "Tamil",
     "files": {
-     "landscape": "landscape/indian-cinema/tamil.webp",
      "poster": "poster/indian-cinema/tamil.webp",
+     "landscape": "landscape/indian-cinema/tamil.webp",
      "square": "square/indian-cinema/tamil.webp"
     }
    },
    "malayalam": {
     "title": "Malayalam",
     "files": {
-     "landscape": "landscape/indian-cinema/malayalam.webp",
      "poster": "poster/indian-cinema/malayalam.webp",
+     "landscape": "landscape/indian-cinema/malayalam.webp",
      "square": "square/indian-cinema/malayalam.webp"
     }
    },
    "kannada": {
     "title": "Kannada",
     "files": {
-     "landscape": "landscape/indian-cinema/kannada.webp",
      "poster": "poster/indian-cinema/kannada.webp",
+     "landscape": "landscape/indian-cinema/kannada.webp",
      "square": "square/indian-cinema/kannada.webp"
     }
    },
    "hindi": {
     "title": "Hindi",
     "files": {
-     "landscape": "landscape/indian-cinema/hindi.webp",
      "poster": "poster/indian-cinema/hindi.webp",
+     "landscape": "landscape/indian-cinema/hindi.webp",
      "square": "square/indian-cinema/hindi.webp"
     }
    },
    "pan-india-new-dubbed": {
     "title": "Pan-India New & Dubbed",
     "files": {
-     "landscape": "landscape/indian-cinema/pan-india-new-dubbed.webp",
      "poster": "poster/indian-cinema/pan-india-new-dubbed.webp",
+     "landscape": "landscape/indian-cinema/pan-india-new-dubbed.webp",
      "square": "square/indian-cinema/pan-india-new-dubbed.webp"
     }
    },
    "indian-ott": {
     "title": "Indian OTT",
     "files": {
-     "landscape": "landscape/indian-cinema/indian-ott.webp",
      "poster": "poster/indian-cinema/indian-ott.webp",
+     "landscape": "landscape/indian-cinema/indian-ott.webp",
      "square": "square/indian-cinema/indian-ott.webp"
     }
    },
    "south-indian-by-genre": {
     "title": "South Indian by Genre",
     "files": {
-     "landscape": "landscape/indian-cinema/south-indian-by-genre.webp",
      "poster": "poster/indian-cinema/south-indian-by-genre.webp",
+     "landscape": "landscape/indian-cinema/south-indian-by-genre.webp",
      "square": "square/indian-cinema/south-indian-by-genre.webp"
+    }
+   }
+  }
+ },
+ "anime": {
+  "title": "Anime",
+  "folders": {
+   "new-airing": {
+    "title": "New & Airing",
+    "files": {
+     "poster": "poster/anime/new-airing.webp",
+     "landscape": "landscape/anime/new-airing.webp",
+     "square": "square/anime/new-airing.webp"
+    }
+   },
+   "seasons": {
+    "title": "Seasons",
+    "files": {
+     "poster": "poster/anime/seasons.webp",
+     "landscape": "landscape/anime/seasons.webp",
+     "square": "square/anime/seasons.webp"
+    }
+   },
+   "trending": {
+    "title": "Trending",
+    "files": {
+     "poster": "poster/anime/trending.webp",
+     "landscape": "landscape/anime/trending.webp",
+     "square": "square/anime/trending.webp"
+    }
+   },
+   "popular": {
+    "title": "Popular",
+    "files": {
+     "poster": "poster/anime/popular.webp",
+     "landscape": "landscape/anime/popular.webp",
+     "square": "square/anime/popular.webp"
+    }
+   },
+   "top-rated": {
+    "title": "Top Rated",
+    "files": {
+     "poster": "poster/anime/top-rated.webp",
+     "landscape": "landscape/anime/top-rated.webp",
+     "square": "square/anime/top-rated.webp"
+    }
+   },
+   "anime-movies": {
+    "title": "Anime Movies",
+    "files": {
+     "poster": "poster/anime/anime-movies.webp",
+     "landscape": "landscape/anime/anime-movies.webp",
+     "square": "square/anime/anime-movies.webp"
+    }
+   },
+   "anime-on-streaming": {
+    "title": "Anime on Streaming",
+    "files": {
+     "poster": "poster/anime/anime-on-streaming.webp",
+     "landscape": "landscape/anime/anime-on-streaming.webp",
+     "square": "square/anime/anime-on-streaming.webp"
+    }
+   }
+  }
+ },
+ "anime-by-genre": {
+  "title": "Anime by Genre",
+  "folders": {
+   "action": {
+    "title": "Action",
+    "files": {
+     "poster": "poster/anime-by-genre/action.webp",
+     "landscape": "landscape/anime-by-genre/action.webp",
+     "square": "square/anime-by-genre/action.webp"
+    }
+   },
+   "adventure": {
+    "title": "Adventure",
+    "files": {
+     "poster": "poster/anime-by-genre/adventure.webp",
+     "landscape": "landscape/anime-by-genre/adventure.webp",
+     "square": "square/anime-by-genre/adventure.webp"
+    }
+   },
+   "award-winning": {
+    "title": "Award Winning",
+    "files": {
+     "poster": "poster/anime-by-genre/award-winning.webp",
+     "landscape": "landscape/anime-by-genre/award-winning.webp",
+     "square": "square/anime-by-genre/award-winning.webp"
+    }
+   },
+   "comedy": {
+    "title": "Comedy",
+    "files": {
+     "poster": "poster/anime-by-genre/comedy.webp",
+     "landscape": "landscape/anime-by-genre/comedy.webp",
+     "square": "square/anime-by-genre/comedy.webp"
+    }
+   },
+   "drama": {
+    "title": "Drama",
+    "files": {
+     "poster": "poster/anime-by-genre/drama.webp",
+     "landscape": "landscape/anime-by-genre/drama.webp",
+     "square": "square/anime-by-genre/drama.webp"
+    }
+   },
+   "fantasy": {
+    "title": "Fantasy",
+    "files": {
+     "poster": "poster/anime-by-genre/fantasy.webp",
+     "landscape": "landscape/anime-by-genre/fantasy.webp",
+     "square": "square/anime-by-genre/fantasy.webp"
+    }
+   },
+   "horror": {
+    "title": "Horror",
+    "files": {
+     "poster": "poster/anime-by-genre/horror.webp",
+     "landscape": "landscape/anime-by-genre/horror.webp",
+     "square": "square/anime-by-genre/horror.webp"
+    }
+   },
+   "isekai": {
+    "title": "Isekai",
+    "files": {
+     "poster": "poster/anime-by-genre/isekai.webp",
+     "landscape": "landscape/anime-by-genre/isekai.webp",
+     "square": "square/anime-by-genre/isekai.webp"
+    }
+   },
+   "mecha": {
+    "title": "Mecha",
+    "files": {
+     "poster": "poster/anime-by-genre/mecha.webp",
+     "landscape": "landscape/anime-by-genre/mecha.webp",
+     "square": "square/anime-by-genre/mecha.webp"
+    }
+   },
+   "military": {
+    "title": "Military",
+    "files": {
+     "poster": "poster/anime-by-genre/military.webp",
+     "landscape": "landscape/anime-by-genre/military.webp",
+     "square": "square/anime-by-genre/military.webp"
+    }
+   },
+   "music-idols": {
+    "title": "Music & Idols",
+    "files": {
+     "poster": "poster/anime-by-genre/music-idols.webp",
+     "landscape": "landscape/anime-by-genre/music-idols.webp",
+     "square": "square/anime-by-genre/music-idols.webp"
+    }
+   },
+   "mystery": {
+    "title": "Mystery",
+    "files": {
+     "poster": "poster/anime-by-genre/mystery.webp",
+     "landscape": "landscape/anime-by-genre/mystery.webp",
+     "square": "square/anime-by-genre/mystery.webp"
+    }
+   },
+   "psychological": {
+    "title": "Psychological",
+    "files": {
+     "poster": "poster/anime-by-genre/psychological.webp",
+     "landscape": "landscape/anime-by-genre/psychological.webp",
+     "square": "square/anime-by-genre/psychological.webp"
+    }
+   },
+   "romance": {
+    "title": "Romance",
+    "files": {
+     "poster": "poster/anime-by-genre/romance.webp",
+     "landscape": "landscape/anime-by-genre/romance.webp",
+     "square": "square/anime-by-genre/romance.webp"
+    }
+   },
+   "sci-fi": {
+    "title": "Sci-Fi",
+    "files": {
+     "poster": "poster/anime-by-genre/sci-fi.webp",
+     "landscape": "landscape/anime-by-genre/sci-fi.webp",
+     "square": "square/anime-by-genre/sci-fi.webp"
+    }
+   },
+   "slice-of-life": {
+    "title": "Slice of Life",
+    "files": {
+     "poster": "poster/anime-by-genre/slice-of-life.webp",
+     "landscape": "landscape/anime-by-genre/slice-of-life.webp",
+     "square": "square/anime-by-genre/slice-of-life.webp"
+    }
+   },
+   "sports": {
+    "title": "Sports",
+    "files": {
+     "poster": "poster/anime-by-genre/sports.webp",
+     "landscape": "landscape/anime-by-genre/sports.webp",
+     "square": "square/anime-by-genre/sports.webp"
+    }
+   },
+   "supernatural": {
+    "title": "Supernatural",
+    "files": {
+     "poster": "poster/anime-by-genre/supernatural.webp",
+     "landscape": "landscape/anime-by-genre/supernatural.webp",
+     "square": "square/anime-by-genre/supernatural.webp"
+    }
+   },
+   "suspense": {
+    "title": "Suspense",
+    "files": {
+     "poster": "poster/anime-by-genre/suspense.webp",
+     "landscape": "landscape/anime-by-genre/suspense.webp",
+     "square": "square/anime-by-genre/suspense.webp"
+    }
+   },
+   "historical-samurai": {
+    "title": "Historical & Samurai",
+    "files": {
+     "poster": "poster/anime-by-genre/historical-samurai.webp",
+     "landscape": "landscape/anime-by-genre/historical-samurai.webp",
+     "square": "square/anime-by-genre/historical-samurai.webp"
+    }
+   },
+   "school": {
+    "title": "School",
+    "files": {
+     "poster": "poster/anime-by-genre/school.webp",
+     "landscape": "landscape/anime-by-genre/school.webp",
+     "square": "square/anime-by-genre/school.webp"
+    }
+   },
+   "shounen": {
+    "title": "Shounen",
+    "files": {
+     "poster": "poster/anime-by-genre/shounen.webp",
+     "landscape": "landscape/anime-by-genre/shounen.webp",
+     "square": "square/anime-by-genre/shounen.webp"
+    }
+   },
+   "seinen": {
+    "title": "Seinen",
+    "files": {
+     "poster": "poster/anime-by-genre/seinen.webp",
+     "landscape": "landscape/anime-by-genre/seinen.webp",
+     "square": "square/anime-by-genre/seinen.webp"
+    }
+   },
+   "shoujo-josei": {
+    "title": "Shoujo & Josei",
+    "files": {
+     "poster": "poster/anime-by-genre/shoujo-josei.webp",
+     "landscape": "landscape/anime-by-genre/shoujo-josei.webp",
+     "square": "square/anime-by-genre/shoujo-josei.webp"
+    }
+   }
+  }
+ },
+ "anime-studios": {
+  "title": "Anime Studios",
+  "folders": {
+   "studio-ghibli": {
+    "title": "Studio Ghibli",
+    "files": {
+     "poster": "poster/anime-studios/studio-ghibli.webp",
+     "landscape": "landscape/anime-studios/studio-ghibli.webp",
+     "square": "square/anime-studios/studio-ghibli.webp"
+    }
+   },
+   "kyoto-animation": {
+    "title": "Kyoto Animation",
+    "files": {
+     "poster": "poster/anime-studios/kyoto-animation.webp",
+     "landscape": "landscape/anime-studios/kyoto-animation.webp",
+     "square": "square/anime-studios/kyoto-animation.webp"
+    }
+   },
+   "madhouse": {
+    "title": "Madhouse",
+    "files": {
+     "poster": "poster/anime-studios/madhouse.webp",
+     "landscape": "landscape/anime-studios/madhouse.webp",
+     "square": "square/anime-studios/madhouse.webp"
+    }
+   },
+   "bones": {
+    "title": "Bones",
+    "files": {
+     "poster": "poster/anime-studios/bones.webp",
+     "landscape": "landscape/anime-studios/bones.webp",
+     "square": "square/anime-studios/bones.webp"
+    }
+   },
+   "ufotable": {
+    "title": "ufotable",
+    "files": {
+     "poster": "poster/anime-studios/ufotable.webp",
+     "landscape": "landscape/anime-studios/ufotable.webp",
+     "square": "square/anime-studios/ufotable.webp"
+    }
+   },
+   "wit-studio": {
+    "title": "WIT Studio",
+    "files": {
+     "poster": "poster/anime-studios/wit-studio.webp",
+     "landscape": "landscape/anime-studios/wit-studio.webp",
+     "square": "square/anime-studios/wit-studio.webp"
+    }
+   },
+   "mappa": {
+    "title": "MAPPA",
+    "files": {
+     "poster": "poster/anime-studios/mappa.webp",
+     "landscape": "landscape/anime-studios/mappa.webp",
+     "square": "square/anime-studios/mappa.webp"
+    }
+   },
+   "production-i-g": {
+    "title": "Production I.G",
+    "files": {
+     "poster": "poster/anime-studios/production-i-g.webp",
+     "landscape": "landscape/anime-studios/production-i-g.webp",
+     "square": "square/anime-studios/production-i-g.webp"
+    }
+   },
+   "sunrise": {
+    "title": "Sunrise",
+    "files": {
+     "poster": "poster/anime-studios/sunrise.webp",
+     "landscape": "landscape/anime-studios/sunrise.webp",
+     "square": "square/anime-studios/sunrise.webp"
+    }
+   },
+   "trigger": {
+    "title": "Trigger",
+    "files": {
+     "poster": "poster/anime-studios/trigger.webp",
+     "landscape": "landscape/anime-studios/trigger.webp",
+     "square": "square/anime-studios/trigger.webp"
+    }
+   },
+   "science-saru": {
+    "title": "Science SARU",
+    "files": {
+     "poster": "poster/anime-studios/science-saru.webp",
+     "landscape": "landscape/anime-studios/science-saru.webp",
+     "square": "square/anime-studios/science-saru.webp"
+    }
+   },
+   "cloverworks": {
+    "title": "CloverWorks",
+    "files": {
+     "poster": "poster/anime-studios/cloverworks.webp",
+     "landscape": "landscape/anime-studios/cloverworks.webp",
+     "square": "square/anime-studios/cloverworks.webp"
+    }
+   },
+   "a-1-pictures": {
+    "title": "A-1 Pictures",
+    "files": {
+     "poster": "poster/anime-studios/a-1-pictures.webp",
+     "landscape": "landscape/anime-studios/a-1-pictures.webp",
+     "square": "square/anime-studios/a-1-pictures.webp"
+    }
+   },
+   "shaft": {
+    "title": "Shaft",
+    "files": {
+     "poster": "poster/anime-studios/shaft.webp",
+     "landscape": "landscape/anime-studios/shaft.webp",
+     "square": "square/anime-studios/shaft.webp"
+    }
+   },
+   "toei-animation": {
+    "title": "Toei Animation",
+    "files": {
+     "poster": "poster/anime-studios/toei-animation.webp",
+     "landscape": "landscape/anime-studios/toei-animation.webp",
+     "square": "square/anime-studios/toei-animation.webp"
+    }
+   },
+   "pierrot": {
+    "title": "Pierrot",
+    "files": {
+     "poster": "poster/anime-studios/pierrot.webp",
+     "landscape": "landscape/anime-studios/pierrot.webp",
+     "square": "square/anime-studios/pierrot.webp"
+    }
+   },
+   "white-fox": {
+    "title": "White Fox",
+    "files": {
+     "poster": "poster/anime-studios/white-fox.webp",
+     "landscape": "landscape/anime-studios/white-fox.webp",
+     "square": "square/anime-studios/white-fox.webp"
+    }
+   },
+   "david-production": {
+    "title": "David Production",
+    "files": {
+     "poster": "poster/anime-studios/david-production.webp",
+     "landscape": "landscape/anime-studios/david-production.webp",
+     "square": "square/anime-studios/david-production.webp"
+    }
+   },
+   "orange": {
+    "title": "Orange",
+    "files": {
+     "poster": "poster/anime-studios/orange.webp",
+     "landscape": "landscape/anime-studios/orange.webp",
+     "square": "square/anime-studios/orange.webp"
+    }
+   },
+   "tms-entertainment": {
+    "title": "TMS Entertainment",
+    "files": {
+     "poster": "poster/anime-studios/tms-entertainment.webp",
+     "landscape": "landscape/anime-studios/tms-entertainment.webp",
+     "square": "square/anime-studios/tms-entertainment.webp"
+    }
+   },
+   "p-a-works": {
+    "title": "P.A. Works",
+    "files": {
+     "poster": "poster/anime-studios/p-a-works.webp",
+     "landscape": "landscape/anime-studios/p-a-works.webp",
+     "square": "square/anime-studios/p-a-works.webp"
+    }
+   },
+   "bandai-namco-pictures": {
+    "title": "Bandai Namco Pictures",
+    "files": {
+     "poster": "poster/anime-studios/bandai-namco-pictures.webp",
+     "landscape": "landscape/anime-studios/bandai-namco-pictures.webp",
+     "square": "square/anime-studios/bandai-namco-pictures.webp"
+    }
+   },
+   "gainax": {
+    "title": "Gainax",
+    "files": {
+     "poster": "poster/anime-studios/gainax.webp",
+     "landscape": "landscape/anime-studios/gainax.webp",
+     "square": "square/anime-studios/gainax.webp"
+    }
+   },
+   "studio-deen": {
+    "title": "Studio Deen",
+    "files": {
+     "poster": "poster/anime-studios/studio-deen.webp",
+     "landscape": "landscape/anime-studios/studio-deen.webp",
+     "square": "square/anime-studios/studio-deen.webp"
+    }
+   }
+  }
+ },
+ "anime-by-decade": {
+  "title": "Anime by Decade",
+  "folders": {
+   "1980s": {
+    "title": "1980s",
+    "files": {
+     "poster": "poster/anime-by-decade/1980s.webp",
+     "landscape": "landscape/anime-by-decade/1980s.webp",
+     "square": "square/anime-by-decade/1980s.webp"
+    }
+   },
+   "1990s": {
+    "title": "1990s",
+    "files": {
+     "poster": "poster/anime-by-decade/1990s.webp",
+     "landscape": "landscape/anime-by-decade/1990s.webp",
+     "square": "square/anime-by-decade/1990s.webp"
+    }
+   },
+   "2000s": {
+    "title": "2000s",
+    "files": {
+     "poster": "poster/anime-by-decade/2000s.webp",
+     "landscape": "landscape/anime-by-decade/2000s.webp",
+     "square": "square/anime-by-decade/2000s.webp"
+    }
+   },
+   "2010s": {
+    "title": "2010s",
+    "files": {
+     "poster": "poster/anime-by-decade/2010s.webp",
+     "landscape": "landscape/anime-by-decade/2010s.webp",
+     "square": "square/anime-by-decade/2010s.webp"
+    }
+   },
+   "2020s": {
+    "title": "2020s",
+    "files": {
+     "poster": "poster/anime-by-decade/2020s.webp",
+     "landscape": "landscape/anime-by-decade/2020s.webp",
+     "square": "square/anime-by-decade/2020s.webp"
+    }
+   }
+  }
+ },
+ "anime-franchises": {
+  "title": "Anime Franchises",
+  "folders": {
+   "one-piece": {
+    "title": "One Piece",
+    "files": {
+     "poster": "poster/anime-franchises/one-piece.webp",
+     "landscape": "landscape/anime-franchises/one-piece.webp",
+     "square": "square/anime-franchises/one-piece.webp"
+    }
+   },
+   "pok-mon": {
+    "title": "Pok\u00e9mon",
+    "files": {
+     "poster": "poster/anime-franchises/pok-mon.webp",
+     "landscape": "landscape/anime-franchises/pok-mon.webp",
+     "square": "square/anime-franchises/pok-mon.webp"
+    }
+   },
+   "gundam": {
+    "title": "Gundam",
+    "files": {
+     "poster": "poster/anime-franchises/gundam.webp",
+     "landscape": "landscape/anime-franchises/gundam.webp",
+     "square": "square/anime-franchises/gundam.webp"
+    }
+   },
+   "dragon-ball": {
+    "title": "Dragon Ball",
+    "files": {
+     "poster": "poster/anime-franchises/dragon-ball.webp",
+     "landscape": "landscape/anime-franchises/dragon-ball.webp",
+     "square": "square/anime-franchises/dragon-ball.webp"
+    }
+   },
+   "naruto": {
+    "title": "Naruto",
+    "files": {
+     "poster": "poster/anime-franchises/naruto.webp",
+     "landscape": "landscape/anime-franchises/naruto.webp",
+     "square": "square/anime-franchises/naruto.webp"
+    }
+   },
+   "demon-slayer": {
+    "title": "Demon Slayer",
+    "files": {
+     "poster": "poster/anime-franchises/demon-slayer.webp",
+     "landscape": "landscape/anime-franchises/demon-slayer.webp",
+     "square": "square/anime-franchises/demon-slayer.webp"
+    }
+   },
+   "evangelion": {
+    "title": "Evangelion",
+    "files": {
+     "poster": "poster/anime-franchises/evangelion.webp",
+     "landscape": "landscape/anime-franchises/evangelion.webp",
+     "square": "square/anime-franchises/evangelion.webp"
+    }
+   },
+   "ghost-in-the-shell": {
+    "title": "Ghost in the Shell",
+    "files": {
+     "poster": "poster/anime-franchises/ghost-in-the-shell.webp",
+     "landscape": "landscape/anime-franchises/ghost-in-the-shell.webp",
+     "square": "square/anime-franchises/ghost-in-the-shell.webp"
+    }
+   },
+   "attack-on-titan": {
+    "title": "Attack on Titan",
+    "files": {
+     "poster": "poster/anime-franchises/attack-on-titan.webp",
+     "landscape": "landscape/anime-franchises/attack-on-titan.webp",
+     "square": "square/anime-franchises/attack-on-titan.webp"
+    }
+   },
+   "bleach": {
+    "title": "Bleach",
+    "files": {
+     "poster": "poster/anime-franchises/bleach.webp",
+     "landscape": "landscape/anime-franchises/bleach.webp",
+     "square": "square/anime-franchises/bleach.webp"
+    }
+   }
+  }
+ },
+ "live-tv": {
+  "title": "Live TV",
+  "folders": {
+   "live-now": {
+    "title": "Live Now",
+    "files": {
+     "poster": "poster/live-tv/live-now.webp",
+     "landscape": "landscape/live-tv/live-now.webp",
+     "square": "square/live-tv/live-now.webp"
+    }
+   },
+   "upcoming": {
+    "title": "Upcoming",
+    "files": {
+     "poster": "poster/live-tv/upcoming.webp",
+     "landscape": "landscape/live-tv/upcoming.webp",
+     "square": "square/live-tv/upcoming.webp"
+    }
+   },
+   "tv-channels": {
+    "title": "TV Channels",
+    "files": {
+     "poster": "poster/live-tv/tv-channels.webp",
+     "landscape": "landscape/live-tv/tv-channels.webp",
+     "square": "square/live-tv/tv-channels.webp"
+    }
+   },
+   "live-events": {
+    "title": "Live Events",
+    "files": {
+     "poster": "poster/live-tv/live-events.webp",
+     "landscape": "landscape/live-tv/live-events.webp",
+     "square": "square/live-tv/live-events.webp"
+    }
+   },
+   "indian-tv": {
+    "title": "Indian TV",
+    "files": {
+     "poster": "poster/live-tv/indian-tv.webp",
+     "landscape": "landscape/live-tv/indian-tv.webp",
+     "square": "square/live-tv/indian-tv.webp"
     }
    }
   }
@@ -3545,48 +2389,6 @@
  "sports": {
   "title": "Sports",
   "folders": {
-   "football": {
-    "title": "Football",
-    "files": {
-     "landscape": "landscape/sports/football.webp"
-    }
-   },
-   "basketball": {
-    "title": "Basketball",
-    "files": {
-     "landscape": "landscape/sports/basketball.webp"
-    }
-   },
-   "hockey-baseball": {
-    "title": "Hockey Baseball",
-    "files": {
-     "landscape": "landscape/sports/hockey-baseball.webp"
-    }
-   },
-   "24-7-channels": {
-    "title": "24 7 Channels",
-    "files": {
-     "landscape": "landscape/sports/24-7-channels.webp"
-    }
-   },
-   "american-football": {
-    "title": "American Football",
-    "files": {
-     "landscape": "landscape/sports/american-football.webp"
-    }
-   },
-   "rugby-more": {
-    "title": "Rugby More",
-    "files": {
-     "landscape": "landscape/sports/rugby-more.webp"
-    }
-   },
-   "motorsport": {
-    "title": "Motorsport",
-    "files": {
-     "landscape": "landscape/sports/motorsport.webp"
-    }
-   },
    "live-now": {
     "title": "Live Now",
     "files": {
@@ -3599,22 +2401,10 @@
      "landscape": "landscape/sports/upcoming.webp"
     }
    },
-   "tennis-golf": {
-    "title": "Tennis Golf",
+   "football": {
+    "title": "Football",
     "files": {
-     "landscape": "landscape/sports/tennis-golf.webp"
-    }
-   },
-   "cricket": {
-    "title": "Cricket",
-    "files": {
-     "landscape": "landscape/sports/cricket.webp"
-    }
-   },
-   "replays": {
-    "title": "Replays",
-    "files": {
-     "landscape": "landscape/sports/replays.webp"
+     "landscape": "landscape/sports/football.webp"
     }
    },
    "football-leagues": {
@@ -3623,10 +2413,64 @@
      "landscape": "landscape/sports/football-leagues.webp"
     }
    },
+   "cricket": {
+    "title": "Cricket",
+    "files": {
+     "landscape": "landscape/sports/cricket.webp"
+    }
+   },
+   "basketball": {
+    "title": "Basketball",
+    "files": {
+     "landscape": "landscape/sports/basketball.webp"
+    }
+   },
+   "american-football": {
+    "title": "American Football",
+    "files": {
+     "landscape": "landscape/sports/american-football.webp"
+    }
+   },
+   "motorsport": {
+    "title": "Motorsport",
+    "files": {
+     "landscape": "landscape/sports/motorsport.webp"
+    }
+   },
    "fighting": {
     "title": "Fighting",
     "files": {
      "landscape": "landscape/sports/fighting.webp"
+    }
+   },
+   "tennis-golf": {
+    "title": "Tennis & Golf",
+    "files": {
+     "landscape": "landscape/sports/tennis-golf.webp"
+    }
+   },
+   "hockey-baseball": {
+    "title": "Hockey & Baseball",
+    "files": {
+     "landscape": "landscape/sports/hockey-baseball.webp"
+    }
+   },
+   "rugby-more": {
+    "title": "Rugby & More",
+    "files": {
+     "landscape": "landscape/sports/rugby-more.webp"
+    }
+   },
+   "replays": {
+    "title": "Replays",
+    "files": {
+     "landscape": "landscape/sports/replays.webp"
+    }
+   },
+   "24-7-channels": {
+    "title": "24/7 Channels",
+    "files": {
+     "landscape": "landscape/sports/24-7-channels.webp"
     }
    }
   }
